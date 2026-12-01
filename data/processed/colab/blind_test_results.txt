@@ -1,0 +1,25 @@
+TAHMIN 1: global kayip grubunda ddG_stab yuksek (olcut AUC > 0.8)
+  ddg_stab        AUC=0.91  tek yonlu p=0.003  -> DESTEKLENDI
+  tm_5naf         AUC=0.88  tek yonlu p=0.007  -> DESTEKLENDI
+  tm_af           AUC=0.88  tek yonlu p=0.007  -> DESTEKLENDI
+  consensus_stab  AUC=0.94  tek yonlu p=0.001  -> DESTEKLENDI
+
+TAHMIN 2: secici MeCP2 kaybi grubunda ddG_stab dusuk, ddG_bind yuksek
+  ddg_bind medyani: secici=1.10, diger katlananlar=0.13
+  konsensus ddg_stab medyani: secici=-0.27, global kayip=1.40
+  -> DESTEKLENDI
+
+TAHMIN 3: katlananlarda ddG_bind ile deneysel MeCP2 baglanmasi ters iliskili (rho<0, p<0.05)
+  Spearman rho=-0.61, p=0.027 (n=13) -> DESTEKLENDI
+  (bilgi amacli) ddg_bind ~ SETD5: rho=-0.19, p=0.541
+
+EK KONTROL (RSA kontrollu kismi Spearman, n=18):
+  consensus_stab ~ SETD5 | RSA: rho=-0.53, p=0.023
+  consensus_stab ~ MeCP2 | RSA: rho=-0.44, p=0.066
+
+N-uc mutantlari (yalnizca AlphaFold modeli; ANKRD11 baglanmasi ile birlikte, tanimlayici):
+  F10L   tm_af= 1.51  ANKRD11=0.08  MeCP2=0.95
+  G29D   tm_af= 1.33  ANKRD11=0.05  MeCP2=1.20
+  E63K   tm_af=-0.39  ANKRD11=0.33  MeCP2=1.23
+  G70D   tm_af= 1.22  ANKRD11=0.06  MeCP2=1.12
+  L83Q   tm_af= 1.01  ANKRD11=0.05  MeCP2=1.41

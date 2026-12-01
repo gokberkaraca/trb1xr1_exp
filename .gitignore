@@ -10,3 +10,6 @@ literature/
 
 # Buyuk ham deneysel arsiv ve western blot gorselleri
 data/raw/natcomm2026_sourcedata/
+
+# Ham Drive indirme klasoru (temiz ciktilar data/processed/colab/ icinde)
+tbl1xr1-*/

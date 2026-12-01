@@ -1,0 +1,42 @@
+=== VUS kanit cizelgesi (ACMG siniflamasi degildir) ===
+Toplam VUS: 203
+
+Hat basina VUS sayisi:
+  h_am         91
+  h_yapi       71
+  h_pop       125
+  h_kalinti    12
+  h_olgu        1
+  h_islev       1
+  b_am         89
+  b_pop        16
+  b_islev       0
+
+n_patojenik dagilimi: {0: 48, 1: 64, 2: 47, 3: 33, 4: 11}
+yon: {'belirsiz': 147, 'patojenik yonlu': 44, 'benign yonlu': 12}
+
+gnomAD durumu: {'listede yok': 106, 'AC>=1': 78, 'AC=0': 19}
+
+--- Dogrudan veri olan VUS (3): olgu ve/veya deney ---
+  S366F  n_pat=4 n_ben=0 yon=patojenik yonlu  AM LPath; gomulu/arayuz; gnomAD'da yok; de novo olgu
+         olgu: Ren 2023 | GG, otizm, boy kisaligi
+  F10L   n_pat=4 n_ben=0 yon=patojenik yonlu  AM LPath; gomulu/arayuz; gnomAD'da yok; islev: belirgin kayip
+         olgu: Nishi 2017 | Sizofreni (sporadik)
+  T321S  n_pat=2 n_ben=1 yon=belirsiz         gomulu/arayuz; gnomAD'da yok | benign: AM LBen
+
+--- Ayni kalintida baska P/LP olan VUS (12) ---
+  D287H  <- D287V    AM=1.00 LPath gnomAD=listede yok
+  W252C  <- W252R    AM=1.00 LPath gnomAD=listede yok
+  S283N  <- S283R    AM=1.00 LPath gnomAD=listede yok
+  G485E  <- G485R    AM=1.00 LPath gnomAD=listede yok
+  V445M  <- V445L    AM=1.00 LPath gnomAD=listede yok
+  T242A  <- T242P    AM=0.99 LPath gnomAD=listede yok
+  C334S  <- C334R    AM=0.99 LPath gnomAD=AC=0
+  V172G  <- V172L    AM=0.98 LPath gnomAD=listede yok
+  I394V  <- I394M    AM=0.83 LPath gnomAD=listede yok
+  G70R   <- G70C,G70D AM=1.00 LPath gnomAD=listede yok
+  I84T   <- I84M     AM=0.99 LPath gnomAD=listede yok
+  R166W  <- R166L    AM=0.52 Amb   gnomAD=AC>=1
+
+--- Dogrudan verisi olmayan, >=4 patojenik hatli VUS (9): islevsel test adayi ---
+  D287H, W252C, S283N, G485E, V445M, T242A, C334S, V172G, I394V

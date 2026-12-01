@@ -1,0 +1,50 @@
+=== 1. P/LP vs gnomAD (AC>=1) ayirt edicilik gucu (AUC) ===
+  ddg_stab        AUC=0.808  p=1.2e-13  (PLP=68, gnomAD=168)
+  ddg_bind        AUC=0.675  p=2.6e-05  (PLP=68, gnomAD=168)
+  tm_5naf         AUC=0.745  p=3.6e-09  (PLP=68, gnomAD=168)
+  tm_af           AUC=0.773  p=7.0e-13  (PLP=73, gnomAD=281)
+  consensus_stab  AUC=0.815  p=3.6e-14  (PLP=68, gnomAD=168)
+
+=== 2. Kor Tahmin Testi (Nat Commun 2026, n=18 WD40, sabit 18-mutant z-referansi) ===
+TAHMIN 1 (global kayip ddG_stab yuksek; olcut AUC>0.8; taban RSA=0.88, pLDDT=0.94):
+  ddg_stab        AUC=0.91  tek yonlu p=0.003  -> DESTEKLENDI (RSA ustu: True)
+  tm_5naf         AUC=0.88  tek yonlu p=0.007  -> DESTEKLENDI (RSA ustu: False)
+  tm_af           AUC=0.88  tek yonlu p=0.007  -> DESTEKLENDI (RSA ustu: False)
+  consensus_stab  AUC=0.92  tek yonlu p=0.002  -> DESTEKLENDI (RSA ustu: True)
+
+TAHMIN 2 (cekirdek secici grup: F270L, Y395C, Y446C; Y446D sinirda ayri):
+  ddg_bind medyani: cekirdek=0.52, diger katlananlar=0.32
+  consensus_stab medyani: cekirdek=-0.81, global kayip=1.04
+  -> DESTEKLENDI
+  Y446D (sinirda): ddg_bind=2.39, consensus_stab=0.04
+
+TAHMIN 3 (katlananlarda ddg_bind ~ deneysel MeCP2 ters iliskili, n=13):
+  ddg_bind ~ MeCP2: rho=-0.61, p=0.027 -> DESTEKLENDI
+  (ozgulluk kontrolu) ddg_bind ~ SETD5: rho=-0.19, p=0.541
+
+EK KONTROL (RSA kontrollu kismi Spearman, pearsonr uzerinden df=15):
+  consensus_stab ~ SETD5 | RSA: r=-0.63, p=0.007
+  consensus_stab ~ MeCP2 | RSA: r=-0.54, p=0.025
+
+=== 3. Boltz-2 kompleks modelleri (5 diffusion sample) ===
+  ANKRD11_Nterm_1to1   ipTM=0.426+/-0.080  pLDDT=0.667  conf=0.619
+  ANKRD11_Nterm_2to1   ipTM=0.404+/-0.079  pLDDT=0.662  conf=0.610
+  ANKRD11_Nterm_G70D   ipTM=0.343+/-0.166  pLDDT=0.672  conf=0.606
+  MeCP2_WD40_WT        ipTM=0.907+/-0.007  pLDDT=0.935  conf=0.930
+  MeCP2_WD40_Y446C     ipTM=0.901+/-0.010  pLDDT=0.939  conf=0.932
+  SETD5_WD40_WT        ipTM=0.930+/-0.009  pLDDT=0.925  conf=0.926
+
+=== 4. SETD5 (Boltz-2, >=3/5 model, <=4.5 A) vs MeCP2 (5NAF) WD40 arayuzu ===
+  MeCP2 (n=16): [171, 173, 227, 229, 245, 270, 312, 313, 351, 353, 369, 395, 420, 446, 462, 487]
+  SETD5 >=3/5 (n=24): [171, 173, 226, 227, 229, 245, 266, 267, 268, 270, 286, 312, 327, 350, 351, 353, 369, 393, 395, 420, 444, 446, 462, 487]
+  SETD5 5/5   (n=19): [171, 173, 227, 229, 245, 266, 268, 270, 286, 312, 327, 351, 353, 369, 395, 420, 446, 462, 487]
+  Ortak (n=15): [171, 173, 227, 229, 245, 270, 312, 351, 353, 369, 395, 420, 446, 462, 487]
+  Yalnizca MeCP2: [313]
+  Yalnizca SETD5: [226, 266, 267, 268, 286, 327, 350, 393, 444]
+  SETD5 arayuzu (Boltz-2 >=3/5)          PLP 18/73 (25%)  gnomAD 4/281 (1%)  OR=22.66  p=2.7e-10
+  Yalnizca SETD5 arayuzu (MeCP2 disi)    PLP 5/73 (7%)  gnomAD 2/281 (1%)  OR=10.26  p=4.9e-03
+
+=== 5. VUS entegrasyonu (vus_evidence_with_ddg.csv) ===
+  SETD5 arayuzundeki VUS (n=4): L312S, F420V, T327I, K226N
+  Yalnizca SETD5 (MeCP2'de olmayan) VUS (n=2): T327I, K226N
+  Yalnizca SETD5 arayuzundeki P/LP (n=5): P444L, G267V, P268L, G267C, V286G
