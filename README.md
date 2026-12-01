@@ -5,27 +5,27 @@ TBL1XR1'deki farklı mutasyonların neden farklı klinik tablolara yol açtığ�
 
 **Hipotezler**
 1. Patojenik missense varyantlar, MeCP2 ve SETD5'in bağlandığı WD40 yüzeyinde (NID cebi) ve katlanmayı taşıyan gömülü kalıntılarda zenginleşir. *İlk analizde desteklendi.*
-2. Pierpont varyantları (dominant-negatif olduğundan şüpheleniliyor) proteinin katlanmasını korur, ama bağlanma yüzeyini bozar. Böylece mutant protein kompleksin içine girip onu "zehirler". Pierpont dışı NDD varyantları ise daha çok katlanmayı bozar ve haployetmezlik yapar. *Test edilecek: ΔΔG_stab düşük + ΔΔG_bind yüksek beklenir.*
-3. N-uç (LisH/F-box) varyantları ANKRD11 bağlanmasını bozar (Nat Commun 2026'da G70D için gösterildi). Bu yüzeyin yapısı bilinmiyor; Boltz-2/AF3 ile modellenecek.
+2. Pierpont varyantları (dominant-negatif olduğundan şüpheleniliyor) proteinin katlanmasını korur, ama bağlanma yüzeyini bozar. Böylece mutant protein kompleksin içine girip onu "zehirler". Pierpont dışı NDD varyantları ise daha çok katlanmayı bozar ve haployetmezlik yapar. *Sonuç: genel bir yapısal sınıf olarak desteklenmedi; hesaplanan ΔΔG Pierpont ve Pierpont dışı varyantları ayırmıyor (`notes/OZGUNLUK_DEGERLENDIRMESI_2026-12-01.md`). Yalnızca Y446 hotspot'una özgü bir MeCP2 sinyali var.*
+3. N-uç (LisH/F-box) varyantları ANKRD11 bağlanmasını bozar (Nat Commun 2026'da G70D için gösterildi). Bu yüzeyin yapısı bilinmiyor; Boltz-2/AF3 ile modellenecek. *Sonuç: Boltz-2, ANKRD11 C-ucu (292 aa) + TBLR1 1–150 için güvenilir bir model üretemedi (ipTM 0.34–0.43); hipotez test edilmemiş kalıyor.*
 
 ## Klasör yapısı
 ```
 data/raw/          ham veriler: ClinVar, gnomAD v4, UniProt, AlphaFold, AlphaMissense, PDB 5NAF
 data/processed/    birleşik tablolar, istatistikler, VUS sıralaması
 data/curated/      literatürden derlenen olgu tablosu (phenotype_cases.csv)
-scripts/           01_download → 02_annotate → 03_analysis → 04_literature → 05_natcomm_validation → 06_vus_evidence
+scripts/           01_download → 02_annotate → 03_analysis → 04_literature → 05_natcomm_validation → 06_vus_evidence → 07_colab_integration → 08_expression_and_interface → 09_robustness_checks
 notebooks/         Colab: Rosetta + ThermoMPNN ΔΔG, kör tahmin testi, Boltz-2 (ANKRD11/SETD5/MeCP2)
-notes/             yöntem inceleme ve kontrol notları
+notes/             yöntem inceleme, özgünlük değerlendirmesi ve kontrol notları (yönetici özeti: reports/OZET_RAPOR.md)
 figures/           şekiller
 ```
 
 ## Öncül çalışmalar (mutlaka atıf yapılacak)
 - **Nat Commun 2026 (PMID 42143056):** TBLR1, ANKRD11 ve SETD5'i bağlayan bir iskele (SET3C). 18 WD40 mutantının SETD5/MeCP2 bağlanması deneysel olarak ölçülmüş. MeCP2 ve SETD5 aynı yüzeye bağlanıyor. **Bizim için doğrulama verisi.**
-- Laskowski 2016 (PMID 26740553): 6 DDD varyantıyla WD40 yapısal yorumu.
-- Kruusvee 2017 (PMID 28348241): MeCP2–TBLR1 kristal yapısı (5NAF).
-- Heinen 2016, Lemattre 2018: Pierpont'ta Y446C, Y446H, C325Y; dominant-negatif şüphesi.
+- Laskowski 2016 (PMID 26740553): 6 DDD varyantı ve popülasyon varyasyonuyla WD40 yapısal yorumu: patojenik varyantlar gömülü/hidrojen bağlı "tetrad" kalıntılarında ya da üst yüzde, popülasyon varyantları değil. **"Patojenik varyantlar yapısal olarak ayrışır" kavramı bu çalışmadan geliyor; bizim zenginleşme sonucumuz onun güncel verilerle genişletilmesidir.**
+- Kruusvee 2017 (PMID 28348241): MeCP2–TBLR1 kristal yapısı (5NAF). MeCP2'nin P302'si Y395–F420–Y446 aromatik cebine oturuyor; ID ile ilişkili TBLR1 missense'leri MeCP2 bağlanmasını engelliyor (Y446C ve Pierpont anılmıyor).
+- Heinen 2016, Lemattre 2018: Pierpont'ta Y446C, Y446H, C325Y; dominant-negatif şüphesi. Heinen 2016: Y446C proteini normal ifade ediliyor ve NCoR kompleksine giriyor; sorun "henüz tanımlanmamış bir ortakla etkileşim" olarak bırakılmış.
 
-**Bizim özgün katkımız:** (i) Pierpont ve Pierpont dışı tabloların yapısal ayrımı, (ii) tüm varyantlar için deneysel veriyle kalibre edilmiş hesaplamalı sınıflandırma, (iii) ANKRD11 arayüzünün modellenmesi.
+**Özgünlük (dürüst değerlendirme; ayrıntı: `notes/OZGUNLUK_DEGERLENDIRMESI_2026-12-01.md`):** kesinleşmiş bir keşif yok. Yayımlanmış kaynaklarda bulunamayan adaylar: (i) Pierpont Y446C/D'nin MeCP2 bağlanmasını bozup SETD5'i koruması ve aromatik cep (Y395–F420–Y446) üzerinden F420V testi (hipotez), (ii) 203 VUS için kanıt çizelgesi ve işlevsel test adayları, (iii) arayüz zenginleşmesinin güncel verilerle nicelleştirilmesi (AlphaMissense'ten bağımsız). Pierpont ve Pierpont dışı varyantların yapısal ayrımı ile ANKRD11 arayüz modeli **desteklenmedi**.
 
 ## Bulgular (ön sonuç)
 **Patojenik ve popülasyon varyantlarının karşılaştırması** (`data/processed/stats.txt`, gnomAD `AC≥1`)
@@ -36,18 +36,18 @@ figures/           şekiller
 | AlphaMissense | | | AUC 0.96 |
 
 **Pierpont ve Pierpont dışı varyantlar** (literatürden 35 missense varyant, keşif amaçlı)
-- Pierpont varyantları MeCP2/SETD5 yüzeyine daha yakın: medyan 10.8 Å, Pierpont dışında 13.4 Å (p=0.037). Yalnızca birincil olgu raporlarıyla da sonuç değişmiyor (n=5 ve 16, p=0.023).
+- Pierpont varyantları MeCP2/SETD5 yüzeyine daha yakın: medyan 10.8 Å, Pierpont dışında 13.4 Å (p=0.037). Yalnızca birincil olgu raporlarıyla da sonuç değişmiyor (n=5 ve 16, p=0.023). **Ama Y446C/H/D tek kalıntı sayılınca p=0.19 (n=10 vs 18 kalıntı); sonuç kalıntı düzeyinde dayanıklı değil.**
 - N-uçtaki (LisH/F-box) literatür varyantlarının hiçbiri Pierpont değil.
 - Karşı örnekler: Y395C ve D313A arayüzde ama Pierpont değil. Bunlar açıklanmalı.
 - **Uyarı:** Örneklem çok küçük ve çoklu karşılaştırma düzeltmesi yapılmadı. Nagy 2024 verisi bakım verenin bildirimine dayanıyor ve iki kesici varyantta "Pierpont" bildirilmiş.
 
 **Deneysel bağlanma verisi** (Nat Commun 2026 Source Data, batch bazlı özetleme, `scripts/05_natcomm_validation.py`, `figures/fig3_natcomm_binding.png`)
 - 18 WD40 mutantı iki net gruba ayrılıyor:
-  - **Global kayıp:** L282P, D370N, S417R, S459R, G460D. SETD5 ve MeCP2 bağlanması %5'in altında. 5'i de gömülü (4'ünde RSA=0.00, D370N'de 0.14; medyan 0.00 vs diğerlerinde 0.17, p=0.017). Katlanma/stabilite veya ekspresyon kaybı düşündürüyor (uncropped western input bantlarıyla doğrulanacak) ve haployetmezlik ile uyumlu.
-  - **Seçici MeCP2 kaybı:** F270L, Y395C, Y446C (çekirdek grup) ve sınırda Y446D (batch ortalaması 0.41, ham ortalama 0.52; eşik 0.50; D369E kısmi kayıp). SETD5 bağlanması korunuyor, hatta artıyor; MeCP2 bağlanması düşüyor. Bu mutantlar arayüzde.
-- **Pierpont varyantlarında (Y446C, Y446D) protein katlanıyor ve SETD5'e bağlanıyor**, MeCP2 bağlanması ise azalıyor. Bu, dominant-negatif hipoteziyle uyumlu: mutant protein kompleksin içine girebiliyor.
+  - **Global kayıp:** L282P, D370N, S417R, S459R, G460D. SETD5 ve MeCP2 bağlanması %5'in altında. 5'i de gömülü (4'ünde RSA=0.00, D370N'de 0.14; medyan 0.00 vs diğerlerinde 0.17, p=0.017). Protein düzeyi de düşük (yabanıl tipin 0.33–0.60'ı, diğer 13 mutantın hepsinden düşük), ama bağlanma ifadeden beklenenin yaklaşık 10 kat altında: hem kısmi kararsızlık hem bağlanma yüzeyi bozulması var. Bu düzeyler heterozigot delesyonun %50 dozuna yakın; delesyon taşıyıcıları hafif etkilendiğinden yalnızca doz kaybı (haployetmezlik) açıklaması yetmiyor (Nat Commun 2026 de aynı sonuca varıyor).
+  - **Seçici MeCP2 kaybı:** F270L, Y395C, Y446C (çekirdek grup) ve sınırda Y446D (batch ortalaması 0.41, ham ortalama 0.52; eşik 0.50; D369E kısmi kayıp). SETD5 bağlanması korunuyor (F270L'deki artış protein düzeyinin 2.17× olmasıyla açıklanabilir); MeCP2 bağlanması düşüyor. Bu mutantlar arayüzde.
+- **Pierpont varyantlarında (Y446C, Y446D) protein tam dozda eksprese oluyor (0.92 ve 1.37) ve SETD5'e bağlanıyor, MeCP2 bağlanması ise azalıyor** (0.23 ve 0.41). Dominant-negatif hipoteziyle uyumlu, ama onu kanıtlamaz. Kruusvee 2017'ye göre Y446, MeCP2'nin P302'sini tutan aromatik cebin (Y395–F420–Y446) üyesi; Heinen 2016 Y446C'nin sorununu "henüz tanımlanmamış bir ortakla etkileşim" diye bırakmıştı. Y446C/D'yi MeCP2 bağlanmasına bağlayan bir yayın bulunamadı (Nat Commun metni Y446'ya değinmiyor). **Hipotez, kanıt değil:** veri başkasının, iki varyant var ve Pierpont olmayan Y395C aynı örüntüyü gösteriyor. Test: cebin üçüncü kalıntısındaki VUS **F420V** (AlphaMissense 0.9997, gnomAD'da yok, Rosetta ΔΔG_bind 1.33; aynı cepte 5 P/LP: Y395C, Y446C/D/H/N).
 - **Bu profil Pierpont için yeterli değil.** Y395C aynı profile sahip ama hasta Pierpont değil.
-- **SETD5 ve MeCP2 aynı yüzeye bağlanıyor, ama ayak izleri farklı:** F270L SETD5'i artırırken MeCP2'yi kaybediyor. Yani SETD5 arayüzü ayrıca modellenmeye değer.
+- **SETD5 ve MeCP2 aynı yüzeye bağlanıyor, ama etkileri her mutantta aynı değil:** F270L, Y395C ve Y446C/D SETD5 bağlanmasını korurken MeCP2'yi kaybediyor (F270L'deki SETD5 artışı protein düzeyiyle açıklanabilir). Yani SETD5 arayüzü ayrıca modellenmeye değer (ön sonuç aşağıda).
 - pLDDT, iki bağlanma ölçümüyle de negatif ilişkili (ρ≈−0.6/−0.7). Burada pLDDT bir gömülülük göstergesi gibi davranıyor.
 
 **VUS kanıt tablosu** (`scripts/06_vus_evidence.py` → `data/processed/vus_evidence.csv`; ACMG sınıflaması değil, kanıt çizelgesidir)
@@ -58,22 +58,23 @@ figures/           şekiller
 - Sınırlılık: `gnomad_durum` ilk nükleotid varyantının AC'sine dayanıyor (`01_download.py` aynı aminoasit değişimini veren varyantların AC'sini toplamıyor); "gözlenmemiş" bu yüzden nadiren yanlış olabilir.
 
 **ΔΔG kör tahmin testi ve Boltz-2 sonuçları** (`scripts/07_colab_integration.py` → `data/processed/colab_integration_stats.txt`, `figures/fig4_colab_validation.png`)
-- **Üç kör tahminin üçü de desteklendi** (sabit 18-mutant z-referansı):
-  1. Global kayıp grubunda ΔΔG_stab yüksek: Rosetta **AUC=0.91** (p=0.003), ThermoMPNN **AUC=0.88** (p=0.007), konsensüs **AUC=0.92** (p=0.002; RSA taban çizgisi 0.88'i geçti).
-  2. Çekirdek seçici MeCP2 kaybı grubunda (F270L, Y395C, Y446C) `ddg_bind` medyanı diğer katlananlardan yüksek (0.52 vs 0.32), konsensüs `ddg_stab` medyanı global kayıptan düşük (−0.81 vs +1.04). Sınırda olan Pierpont Y446D ayrı raporlandı (`ddg_bind=2.39`, `consensus_stab=+0.04`).
-  3. Katlanan mutantlarda (n=13) Rosetta `ddg_bind` ~ deneysel MeCP2 bağlanması **ρ=−0.61, p=0.027** (negatif/özgüllük kontrolü: `ddg_bind(MeCP2)` ~ SETD5 anlamsız, ρ=−0.19, p=0.541).
-- **Ek kontrol (RSA kontrollü kısmi Spearman, `df=15`):** `consensus_stab ~ SETD5 | RSA` **r=−0.63 (p=0.007)** ve `~ MeCP2 | RSA` **r=−0.54 (p=0.025)** → ΔΔG, gömülülüğün (RSA) ötesinde anlamlı ek bilgi katıyor.
-- **P/LP vs gnomAD (AC≥1) ayrımı:** Rosetta `ddg_stab` AUC=0.808, ThermoMPNN (`tm_af`) AUC=0.773, konsensüs AUC=0.815 (`p=3.6e-14`).
+- **Üç kör tahminin üçü de formal ölçütlerle desteklendi** (sabit 18-mutant z-referansı; her birinin basit bir taban çizgisi benzer sonuç veriyor, aşağıya bak. Colab çıktısı defterin eski sürümüyle üretildi; `07` aynı ΔΔG'yi güncel tanımlarla yeniden hesaplar):
+  1. Global kayıp grubunda ΔΔG_stab yüksek: Rosetta **AUC=0.91** (p=0.003), ThermoMPNN **AUC=0.88** (p=0.007), konsensüs **AUC=0.92** (p=0.002; ancak yalnızca RSA 0.88, yalnızca pLDDT 0.94 veriyor; fark 1–3 çift düzeyinde, ΔΔG'nin ek katkısı gösterilmedi).
+  2. Çekirdek seçici MeCP2 kaybı grubunda (F270L, Y395C, Y446C) `ddg_bind` medyanı diğer katlananlardan yüksek (0.52 vs 0.32), konsensüs `ddg_stab` medyanı global kayıptan düşük (−0.81 vs +1.04). Sınırda olan Pierpont Y446D ayrı raporlandı (`ddg_bind=2.39`, `consensus_stab=+0.04`). Fark anlamlı değil (MWU p=0.35); Y395C ve F270L hesapta kaçırılıyor, P444R yanlış alarm veriyor.
+  3. Katlanan mutantlarda (n=13) Rosetta `ddg_bind` ~ deneysel MeCP2 bağlanması **ρ=−0.61, p=0.027** (negatif/özgüllük kontrolü: `ddg_bind(MeCP2)` ~ SETD5 anlamsız, ρ=−0.19, p=0.541). **Dayanıklılık:** birini çıkarınca 13 durumun 8'inde p<0.05 kalıyor (en kötü p=0.095); arayüz 0/1 tek başına ρ=−0.54 (p=0.059) veriyor ve mesafe kontrolüyle ddg_bind r=−0.51 (p=0.087) → geometriden ek bilgi kanıtı zayıf.
+- **Ek kontrol (RSA kontrollü kısmi Spearman, `df=15`):** `consensus_stab ~ SETD5 | RSA` **r=−0.63 (p=0.007)** ve `~ MeCP2 | RSA` **r=−0.54 (p=0.025)** → SETD5 için RSA ve pLDDT kontrolüyle anlamlı (r=−0.63/−0.66); MeCP2 için yalnızca RSA kontrolüyle (pLDDT ile p=0.26). Etki 5 global-kayıp noktasından geliyor; katlanan 13 içinde yalnızca Rosetta ΔΔG_stab ~ SETD5 anlamlı (ρ=−0.65, p=0.017; post hoc).
+- **P/LP vs gnomAD (AC≥1) ayrımı:** Rosetta `ddg_stab` AUC=0.808, ThermoMPNN (`tm_af`) AUC=0.773, konsensüs AUC=0.815 (`p=3.6e-14`). Aynı alt kümede RSA 0.73, pLDDT 0.58, AlphaMissense 0.94; AlphaMissense-LPath içinde Rosetta ΔΔG_stab AUC=0.73 (p<0.001), yani ΔΔG ona tamamlayıcı bilgi taşıyor gibi (keşifsel).
 - **Boltz-2 kompleks modelleri (5 diffusion sample):**
-  - **SETD5–WD40 (`SETD5_WD40_WT`):** **ipTM=0.930 ± 0.009**, `complex_plddt=0.925` (kristal yapısı bilinen MeCP2 kontrolünden yüksek: ipTM=0.907). SETD5 (≥3/5 modelde 24 temas kalıntısı), MeCP2'nin 16 kalıntısından 15'ini paylaşıyor ve **9 ek kalıntı** ekliyor (`226, 266, 267, 268, 286, 327, 350, 393, 444`). Yalnızca SETD5'e özgü bu 9 kalıntıda bile P/LP varyantlar **10.3 kat zenginleşmiş** (5/73 vs 2/281, p=4.9e-3; `P444L, G267V, P268L, G267C, V286G`) ve 2 yeni VUS (`T327I, K226N`) doğrudan SETD5 arayüzüne giriyor (`data/processed/vus_evidence_with_ddg.csv`).
+  - **SETD5–WD40 (`SETD5_WD40_WT`):** **ipTM=0.930 ± 0.009**, `complex_plddt=0.925` (kristal yapısı bilinen MeCP2 kontrolünden yüksek: ipTM=0.907). SETD5 (≥3/5 modelde 24 temas kalıntısı), MeCP2'nin 16 kalıntısından 15'ini paylaşıyor ve **9 ek kalıntı** ekliyor (`226, 266, 267, 268, 286, 327, 350, 393, 444`). Yalnızca SETD5'e özgü bu 9 kalıntıda bile P/LP varyantlar **10.3 kat zenginleşmiş** (5/73 vs 2/281, p=4.9e-3; `P444L, G267V, P268L, G267C, V286G`) ve 2 yeni VUS (`T327I, K226N`) doğrudan SETD5 arayüzüne giriyor (`data/processed/vus_evidence_with_ddg.csv`). **Ön bulgu, doğrulanmadı:** SETD5 ayak izi 31 aa'lik Boltz-2 peptidinden, MeCP2 referansı ise kristalde çözülen ~11 aa'den geliyor (yöntem ve peptid uzunluğu farkı); zenginleşme eşiğe duyarlı (≥3/5 model: p=0.005; 5/5 model: 2/73 vs 0/281, p=0.04; pozisyon düzeyi p=0.012/0.055) ve sayılar çok küçük (`scripts/09_robustness_checks.py`). Kontrol: aynı ölçütle MeCP2 Boltz modellerinin (5 model) ayak izi.
   - **ANKRD11–TBLR1 N-uç (1:1 / 2:1 / G70D):** ipTM=0.34–0.43 (düşük/orta güven) → 292 aa'lik C-terminal parça tek başına TBLR1 1–150 ile yüksek güvenli ikili kompleks kurmuyor; muhtemelen NCoR1/GPS2 alt birimleri veya daha geniş C-terminal bölge (1762–2663) gerekiyor.
-- **Deneysel protein düzeyi (Nat Commun 2026 Supp Fig 1e, `scripts/08_expression_and_interface.py`, `figures/fig5_expression_and_interface.png`):** Global kayıp grubundaki 5 mutantın 5'inde de protein bolluğu düşüyor (medyan 0.43, aralık 0.33–0.60) vs diğer 13 WD40 mutantında medyan 1.02 (0.61–2.17) → **AUC=1.000 (`p=0.0001`)**. Pierpont `Y446C` (0.92) ve `Y446D` (1.37) tam dozda eksprese oluyor. Yönetici özeti: `reports/OZET_RAPOR.md`.
+- **Deneysel protein düzeyi (Nat Commun 2026 Supp Fig 1e, `scripts/08_expression_and_interface.py`, `figures/fig5_expression_and_interface.png`):** Global kayıp grubundaki 5 mutantın 5'inde de protein bolluğu düşüyor (medyan 0.43, aralık 0.33–0.60) vs diğer 13 WD40 mutantında medyan 1.02 (0.61–2.17) → **AUC=1.000 (`p=0.0001`)**. Pierpont `Y446C` (0.92) ve `Y446D` (1.37) tam dozda eksprese oluyor. ΔΔG hesapları bu protein düzeyini öngöremiyor (ρ=−0.2…−0.3, anlamsız; yalnızca pLDDT ρ=−0.47, p=0.047). D370N en düşük düzeyli mutant (0.33) ama Rosetta'da 8. sırada. Yönetici özeti: `reports/OZET_RAPOR.md`.
 
 ## ΔΔG hesaplarının güvenilirliği
 - Rosetta/FoldX tipi yöntemler deneysel stabilite verisiyle orta düzeyde uyumlu (r≈0.5–0.7, hata ≈1–1.5 kcal/mol). **Kategorik kullanım** (bozucu / nötr) güvenilir, ince sıralama güvenilir değil. Bağlanma ΔΔG'si daha zayıf.
 - Bizim lehimize olanlar: deneysel kristal yapı (5NAF, 2.5 Å), tekrarlı hesap, aynı protokolden geçen yabanıl tip kontrolü ve iç doğrulama (P/LP–gnomAD AUC).
 - **Plan:** Rosetta'yı ThermoMPNN (derin öğrenme tabanlı ΔΔG) ile birlikte kullanmak (konsensüs), ve Nat Commun 2026'nın 18 deneysel mutantıyla dış doğrulama yapmak.
 - Biyolojik sınırlılık: Pierpont'ta beklenen sinyal "düşük ΔΔG_stab". Yani düşük ΔΔG "zararsız" anlamına gelmeyebilir. Yorum fenotiple birlikte yapılmalı.
+- **Colab sonucu (23 mutant):** ΔΔG grup düzeyinde tutarlı (global kayıp, P/LP–gnomAD) ama taban çizgilerini belirgin biçimde geçmiyor; ince sıralamada zayıf (protein düzeyiyle ilişkisiz, D370N'yi kaçırıyor, C325Y'de Rosetta 56 REU ile ThermoMPNN 0.69 çelişiyor). Büyüklüklere değil sıralara güvenin ve konsensüs kullanın.
 
 ## Çalıştırma
 ```
@@ -87,6 +88,7 @@ python -m venv .venv
 .venv\Scripts\python scripts\06_vus_evidence.py
 .venv\Scripts\python scripts\07_colab_integration.py
 .venv\Scripts\python scripts\08_expression_and_interface.py
+.venv\Scripts\python scripts\09_robustness_checks.py
 ```
 
 **Colab** (`notebooks/tbl1xr1_rosetta_boltz.ipynb`)
@@ -96,8 +98,9 @@ python -m venv .venv
 4. Drive'daki `blind_test_results.txt`, `blind_test_table.csv`, `fig_blind_test.png`, `thermompnn_all.csv` ve `ddg_results.csv` dosyalarını `data/processed/colab/` klasörüne indir.
 
 ## Sonraki adımlar
-1. Literatürden derlenen fenotip tablosunu (`data/curated/phenotype_cases.csv`) tam metinlerle doğrulamak ve western blot input bantlarını kontrol etmek.
+1. Literatürden derlenen fenotip tablosunu (`data/curated/phenotype_cases.csv`) tam metinlerle doğrulamak. (Western input kontrolü yapıldı: protein düzeyi Source Data Supp Fig 1e'den nicelleştirildi.)
 2. ~~Nat Commun 2026 Source Data~~ (yapıldı: `data/processed/natcomm2026_binding.csv`).
-3. ~~Colab ΔΔG (Rosetta + ThermoMPNN) ve kör tahmin testi~~ (yapıldı: 3/3 desteklendi, `data/processed/colab_integration_stats.txt`).
+3. ~~Colab ΔΔG (Rosetta + ThermoMPNN) ve kör tahmin testi~~ (yapıldı: 3/3 formal ölçütle desteklendi; taban çizgileri ve sınırlar yukarıda, `data/processed/colab_integration_stats.txt`).
 4. ~~Boltz-2 kompleks modellemesi~~ (yapıldı: SETD5–WD40 ipTM=0.930; ANKRD11 292 aa tek başına düşük güven ipTM≈0.42 → ileride NCoR1/GPS2 ile genişletilebilir).
 5. VUS kanıt + ΔΔG + SETD5 arayüz tablosu hazır (`data/processed/vus_evidence_with_ddg.csv`). Sıradaki: resmî ACMG puanlaması (genetik uzmanı/danışman hoca), işlevsel test önerisi, preprint.
+6. Özgünlük için: Kruusvee 2017 Tartışma bölümünde ve Nat Commun figür etiketlerinde Y446C kontrolü; MeCP2 Boltz modellerinin (5 model) aynı ölçütle ayak izi; eksik 8 WD40 literatür varyantı için Rosetta (S326N, S244P, C367Y, V489D, A284G, D313A, D370Y, R250K); F420V ve Y446C/D için MeCP2 ve SETD5 ko-IP önerisi.

@@ -116,7 +116,7 @@ def main():
     log(f"TAHMIN 1 (global kayip ddG_stab yuksek; olcut AUC>0.8; taban RSA={rsa_auc:.2f}, pLDDT={plddt_auc:.2f}):")
     for col in ["ddg_stab", "tm_5naf", "tm_af", "consensus_stab"]:
         a, p, _, _ = auc(wd.loc[glob, col], wd.loc[~glob, col], alternative="greater")
-        log(f"  {col:<15} AUC={a:.2f}  tek yonlu p={p:.3f}  -> {'DESTEKLENDI' if a > 0.8 else 'DESTEKLENMEDI'} (RSA ustu: {a > rsa_auc})")
+        log(f"  {col:<15} AUC={a:.2f}  tek yonlu p={p:.3f}  -> {'DESTEKLENDI' if a > 0.8 else 'DESTEKLENMEDI'} (RSA ustu: {a > rsa_auc}; pLDDT ustu: {a > plddt_auc}; 1 cift = 0.015 AUC)")
 
     b_sel, b_oth = wd.loc[sel_core, "ddg_bind"].median(), wd.loc[fold & ~sel_core, "ddg_bind"].median()
     s_sel, s_glob = wd.loc[sel_core, "consensus_stab"].median(), wd.loc[glob, "consensus_stab"].median()
@@ -124,7 +124,8 @@ def main():
     log("\nTAHMIN 2 (cekirdek secici grup: F270L, Y395C, Y446C; Y446D sinirda ayri):")
     log(f"  ddg_bind medyani: cekirdek={b_sel:.2f}, diger katlananlar={b_oth:.2f}")
     log(f"  consensus_stab medyani: cekirdek={s_sel:.2f}, global kayip={s_glob:.2f}")
-    log(f"  -> {'DESTEKLENDI' if (b_sel > b_oth and s_sel < s_glob) else 'DESTEKLENMEDI'}")
+    log(f"  -> {'DESTEKLENDI' if (b_sel > b_oth and s_sel < s_glob) else 'DESTEKLENMEDI'} (ddg_bind farki: MWU tek yonlu p="
+        f"{auc(wd.loc[sel_core, 'ddg_bind'], wd.loc[fold & ~sel_core, 'ddg_bind'], alternative='greater')[1]:.2f})")
     log(f"  Y446D (sinirda): ddg_bind={y446d.ddg_bind:.2f}, consensus_stab={y446d.consensus_stab:.2f}")
 
     rho_m, p_m = spearmanr(wd.loc[fold, "ddg_bind"], wd.loc[fold, "MeCP2_mean"])

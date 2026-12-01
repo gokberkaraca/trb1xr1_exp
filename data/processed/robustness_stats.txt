@@ -1,0 +1,108 @@
+=== 1. Tahmin 1 (global kayip n=5 vs 13): hesap ve taban cizgileri; 1 cift = 0.015 AUC ===
+  Rosetta ddG_stab         AUC=0.91  tek yonlu p=0.003
+  ThermoMPNN 5NAF          AUC=0.88  tek yonlu p=0.007
+  konsensus                AUC=0.92  tek yonlu p=0.002
+  TABAN: RSA (dusuk)       AUC=0.88  tek yonlu p=0.008
+  TABAN: pLDDT             AUC=0.94  tek yonlu p=0.003
+  TABAN: AlphaMissense     AUC=0.75  tek yonlu p=0.056
+  -> hesap, yalniz RSA/pLDDT ile ayni duzeyde; fark 1-3 cift (gurultu duzeyi).
+
+=== 2. Tahmin 2: cekirdek secici grup (F270L, Y395C, Y446C) ===
+  cekirdek           ddg_bind medyan 0.52 vs 0.32; AUC=0.60, tek yonlu p=0.346
+  cekirdek + Y446D   ddg_bind medyan 1.10 vs 0.13; AUC=0.69, tek yonlu p=0.165
+  ddg_bind sirasi (katlanan 13; degisken, ddg_bind, deneysel MeCP2): D369E 4.42/0.08; P444R 4.25/0.61; Y446D 2.39/0.41; Y446C 1.68/0.23; D328H 0.60/0.25; F270L 0.52/0.19; A311P 0.51/0.44; Y395C 0.44/0.13; H441R 0.13/0.37; T321S -0.00/0.78; D328G -0.00/0.58; H213Q -0.03/1.84; Y245C -0.26/0.80
+
+=== 3. Tahmin 3: ddg_bind ~ MeCP2 (katlanan 13) dayanikliligi ===
+  tum 13: rho=-0.61 p=0.027
+  birini cikar: rho [-0.76, -0.50], p [0.004, 0.095] (en zayif: D369E cikinca p=0.095); p<0.05 kalan: 8/13
+  TABAN arayuz(0/1) ~ MeCP2: rho=-0.54 p=0.059 | TABAN mesafe ~ MeCP2: rho=0.46 p=0.114
+  ddg_bind ~ MeCP2 | mesafe (kismi): r=-0.51 p=0.087  -> geometriden ek bilgi kaniti zayif
+
+=== 4. Katlanan 13 icinde Spearman (post hoc, kesifsel) ===
+  ddg_stab          ~ SETD5 rho=-0.65 p=0.017 | ~ MeCP2 rho=-0.24 p=0.426
+  tm_5naf           ~ SETD5 rho=-0.49 p=0.090 | ~ MeCP2 rho=-0.08 p=0.803
+  tm_af             ~ SETD5 rho=-0.38 p=0.201 | ~ MeCP2 rho=+0.07 p=0.817
+  rsa               ~ SETD5 rho=+0.37 p=0.211 | ~ MeCP2 rho=-0.48 p=0.095
+  plddt             ~ SETD5 rho=-0.37 p=0.214 | ~ MeCP2 rho=-0.30 p=0.323
+  am_pathogenicity  ~ SETD5 rho=-0.06 p=0.844 | ~ MeCP2 rho=-0.57 p=0.041
+
+=== 5. Kismi Spearman (n=18): RSA ya da pLDDT kontrolu; global kayip 5 nokta sonucu surer ===
+  cons      ~ SETD5_mean |rsa: r=-0.63 p=0.007  |plddt: r=-0.66 p=0.004
+  cons      ~ MeCP2_mean |rsa: r=-0.54 p=0.025  |plddt: r=-0.29 p=0.261
+  ddg_stab  ~ SETD5_mean |rsa: r=-0.70 p=0.002  |plddt: r=-0.75 p=0.001
+  ddg_stab  ~ MeCP2_mean |rsa: r=-0.58 p=0.015  |plddt: r=-0.44 p=0.077
+  tm_5naf   ~ SETD5_mean |rsa: r=-0.52 p=0.032  |plddt: r=-0.53 p=0.030
+  tm_5naf   ~ MeCP2_mean |rsa: r=-0.42 p=0.091  |plddt: r=-0.20 p=0.448
+
+=== 6. P/LP vs gnomAD (AC>=1) ===
+  ortak alt kume n=236 (P/LP 68, gnomAD 168); AUC:
+    ddg_stab          AUC=0.808
+    tm_5naf           AUC=0.745
+    am_pathogenicity  AUC=0.944
+    rsa               AUC=0.734
+    plddt             AUC=0.583
+  AlphaMissense-LPath icinde (P/LP 68 vs gnomAD 70):
+    ddg_stab  AUC=0.728  p=0.000
+    ddg_bind  AUC=0.653  p=0.002
+    tm_5naf   AUC=0.589  p=0.073
+
+=== 7. H2: Pierpont vs Pierpont disi (literatur varyantlari, hesaplanan ddG) ===
+  [varyant duzeyi, tum kanit]
+    ddg_stab  Pierpont medyan   5.80 (n=8) vs disi  11.93 (n=15)  MWU p=0.294
+    ddg_bind  Pierpont medyan   1.00 (n=8) vs disi   0.12 (n=15)  MWU p=0.131
+    tm_5naf   Pierpont medyan   1.28 (n=12) vs disi   1.21 (n=19)  MWU p=0.792
+    tm_af     Pierpont medyan   1.22 (n=12) vs disi   1.33 (n=23)  MWU p=0.986
+    dist      Pierpont medyan  10.83 (n=12) vs disi  13.37 (n=19)  MWU p=0.037
+  [varyant duzeyi, yalniz birincil olgu (A)]
+    ddg_stab  Pierpont medyan  13.42 (n=4) vs disi   9.87 (n=12)  MWU p=0.862
+    ddg_bind  Pierpont medyan   1.28 (n=4) vs disi   0.15 (n=12)  MWU p=0.379
+    tm_5naf   Pierpont medyan   0.79 (n=5) vs disi   1.28 (n=13)  MWU p=0.387
+    tm_af     Pierpont medyan   1.16 (n=5) vs disi   1.41 (n=16)  MWU p=0.313
+    dist      Pierpont medyan  10.86 (n=5) vs disi  14.17 (n=13)  MWU p=0.023
+  [KALINTI duzeyi (Y446C/H/D tek sayildi)]
+    ddg_stab  Pierpont medyan   8.92 (n=6) vs disi  11.93 (n=15)  MWU p=0.677
+    ddg_bind  Pierpont medyan   0.81 (n=6) vs disi   0.12 (n=15)  MWU p=0.340
+    tm_5naf   Pierpont medyan   1.28 (n=10) vs disi   1.16 (n=18)  MWU p=0.615
+    tm_af     Pierpont medyan   1.22 (n=10) vs disi   1.29 (n=22)  MWU p=0.984
+    dist      Pierpont medyan  10.89 (n=10) vs disi  13.06 (n=18)  MWU p=0.187
+  Rosetta ddG hesaplanmis varyant: 23/35
+
+=== 8. Deneysel protein duzeyi (Nat Commun Supp Fig 1e) ===
+  global kayip: ifade ort 0.47 (aralik 0.33-0.60); diger 13: 0.61-2.17
+  baglanma ort 0.046 -> ifadeden beklenenin ~10 kat altinda (farkli deney sistemleri; buyukluk mertebesi)
+  ddg_stab          ~ ifade (n=18) rho=-0.27 p=0.287
+  tm_5naf           ~ ifade (n=18) rho=-0.23 p=0.349
+  tm_af             ~ ifade (n=18) rho=-0.29 p=0.243
+  rsa               ~ ifade (n=18) rho=+0.37 p=0.132
+  plddt             ~ ifade (n=18) rho=-0.47 p=0.047
+  am_pathogenicity  ~ ifade (n=18) rho=-0.12 p=0.646
+
+=== 9. Arayuz zenginlesmesi: pozisyon duzeyi (AC>=1 kontrol) ===
+  varyant duzeyi                                             P/LP 14/73  gnomAD 2/281  OR=33.1  p=7.3e-09
+  pozisyon duzeyi (benzersiz pozisyonlar)                    P/LP 10/61  gnomAD 2/198  OR=19.2  p=1.3e-05
+  pozisyon duzeyi (gnomAD'dan P/LP pozisyonlari cikarildi)   P/LP 10/61  gnomAD 1/191  OR=37.3  p=3.4e-06
+  155-513: arayuz                                            P/LP 14/68  gnomAD 2/172  OR=22.0  p=5.4e-07
+  155-513, arayuz disi: gomulu                               P/LP 48/54  gnomAD 77/170  OR=9.7  p=5.3e-09
+  AM-LPath icinde, 155-513: arayuz                           P/LP 14/68  gnomAD 2/70  OR=8.8  p=1.1e-03
+  AM-LPath icinde, 155-513: gomulu                           P/LP 53/68  gnomAD 50/70  OR=1.4  p=4.4e-01
+
+=== 10. 'Yalnizca SETD5 arayuzu' kalintilari: esik duyarliligi ===
+  Kalinti listeleri data/processed/colab_integration_stats.txt (07) cikisindan alinmistir.
+  SETD5-ozgun, >=3/5 model (07): kalintilar [226, 266, 267, 268, 286, 327, 350, 393, 444]
+    varyant duzeyi                                           P/LP 5/73  gnomAD 2/281  OR=10.3  p=4.9e-03
+    pozisyon duzeyi                                          P/LP 4/61  gnomAD 1/198  OR=13.8  p=1.2e-02
+  SETD5-ozgun, 5/5 model: kalintilar [266, 268, 286, 327]
+    varyant duzeyi                                           P/LP 2/73  gnomAD 0/281  OR=inf  p=4.2e-02
+    pozisyon duzeyi                                          P/LP 2/61  gnomAD 0/198  OR=inf  p=5.5e-02
+  UYARI: SETD5 ayak izi 31 aa'lik Boltz-2 peptidinden (815-845), MeCP2 referansi ise kristalde cozulen ~11 aa'den (5NAF) gelir; 'SETD5'e ozgun' kalintilar yontem/peptid uzunlugu farkini da yansitabilir. Kontrol: ayni yontemle MeCP2 Boltz modellerinin (5 model) ayak izi.
+
+=== 11. Profil siniflamasi esik taramasi (batch ortalamalari; esikler veriye bakildiktan sonra secilmisti) ===
+  MeCP2 kesimi <0.3: secici = ['F270L', 'Y395C', 'Y446C']
+  MeCP2 kesimi <0.4: secici = ['F270L', 'Y395C', 'Y446C']
+  MeCP2 kesimi <0.5: secici = ['F270L', 'Y395C', 'Y446C', 'Y446D']
+  MeCP2 kesimi <0.6: secici = ['F270L', 'Y395C', 'Y446C', 'Y446D']
+  global kayip esigi 0.1: ['D370N', 'G460D', 'L282P', 'S417R', 'S459R']
+  global kayip esigi 0.15: ['D370N', 'G460D', 'L282P', 'S417R', 'S459R']
+  global kayip esigi 0.2: ['D370N', 'G460D', 'L282P', 'S417R', 'S459R']
+  global kayip esigi 0.3: ['D328H', 'D370N', 'G460D', 'L282P', 'S417R', 'S459R']
+  Y446D MeCP2: batch ortalamasi 0.41, ham ortalama 0.52 (esik 0.50) -> sinirda

@@ -146,7 +146,7 @@ def main():
     axs[1].set_xticks(x, labels, fontsize=8)
     axs[1].set_ylim(0, 1.05)
     axs[1].set_ylabel("Boltz-2 arayuz guveni (ipTM)")
-    axs[1].set_title("B. Boltz-2 kompleks modelleri (5 diffusion sample)\n(SETD5: 24 temas, 9 MeCP2-disi kalintida OR = 10.3)")
+    axs[1].set_title("B. Boltz-2 kompleks modelleri (5 diffusion sample)\n(SETD5 ayak izi: on bulgu)")
     axs[1].spines[["top", "right"]].set_visible(False)
     axs[1].legend(frameon=False, fontsize=8, loc="upper right")
 

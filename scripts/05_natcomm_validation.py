@@ -5,7 +5,8 @@ Girdi:
   data/raw/natcomm2026_sourcedata/extracted/Source data/Source data.xlsx
     Fig 1d: N-uc mutantlari, ANKRD11 ve MeCP2 baglanmasi
     Fig 1f: WD40 mutantlari, SETD5 ve MeCP2 baglanmasi
-  Degerler yabanil tipe (WT=1) normalize edilmis co-IP sinyalleri; her sutun bir tekrar.
+  Degerler yabanil tipe (WT=1) normalize edilmis NanoLuc complementation sinyalleridir (Fig. 1d, 1f; co-IP degil).
+  Fig. 1f legendine gore her sutun bagimsiz bir transfeksiyondur; WT normalizasyonu batch icinde yapilir.
 Cikti:
   data/processed/natcomm2026_binding.csv   mutant basina ortalama, SD, tekrar sayisi + yapisal ozellikler
   data/processed/natcomm2026_stats.txt
@@ -154,7 +155,7 @@ def main():
         ax.annotate(r.variant, (r.SETD5_mean, r.MeCP2_mean), xytext=off.get(r.variant, (5, 4)),
                     textcoords="offset points", fontsize=7.5, color="#52514e")
     gx, gy = w.loc[glob, "SETD5_mean"].max(), w.loc[glob, "MeCP2_mean"].max()
-    ax.annotate("Global kayip (katlanma?):\n" + ", ".join(w.loc[glob].sort_values("pos").variant),
+    ax.annotate("Global kayip:\n" + ", ".join(w.loc[glob].sort_values("pos").variant),
                 (gx, gy), xytext=(14, 14), textcoords="offset points", fontsize=7.5, color="#52514e",
                 arrowprops=dict(arrowstyle="-", color="#9a9994", lw=0.8))
     ax.axhline(1, color="#d6d5d0", lw=1, zorder=0); ax.axvline(1, color="#d6d5d0", lw=1, zorder=0)
