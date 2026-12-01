@@ -43,6 +43,7 @@ Tek-kopya entegre T-REx hücrelerindeki TBLR1 protein bolluğu (`data/processed/
 - **Ayrım:** **AUC = 1.000 (`p = 0.0001`)**.
 - Protein miktarı ~%43'e inerken bağlanma **%4–5'e** düştüğünden, global kayıp grubunda kısmi yıkıma ek olarak katlanma/işlev bozukluğu da söz konusudur.
 - **Pierpont varyantları (`Y446C=0.92`, `Y446D=1.37`)** tam dozda eksprese oluyor, katlanıyor ve SETD5'e bağlanıyor — dominant-negatif hipoteziyle uyumlu. (`F270L`'nin SETD5=1.81 ölçümü, protein düzeyinin **2.17×** olmasıyla açıklanıyor.)
+- **Yöntemsel bulgu (D370N elektrostatik kör noktası):** `D370N` 18 mutant içinde deneysel protein düzeyi en düşük mutant olmasına karşın (`0.33`), Rosetta `ddg_stab` sıralamasında 8. sırada kaldı (`7.8 REU`). `D→N` izosterik bir yük kaybı (sterik çarpışma yok) olduğundan, kuvvet alanı tabanlı ΔΔG yöntemlerinin gömülü tuz köprüsü/polar kayıpları hafife aldığını gösterir. Benzer biçimde `C325Y`'de Rosetta (56 REU) ile ThermoMPNN (0.69) çelişmektedir; konsensüs kullanımı bu nedenle kritiktir.
 
 ### D. Boltz-2 Kompleks Modellemesi: SETD5–WD40 Özgün Bulgusu
 - **`SETD5_WD40_WT` (`PLKKWKS`/W834):** **ipTM = 0.930 ± 0.009**, `complex_plddt = 0.925` (kristal yapılı `MeCP2_WD40_WT` kontrolünden yüksek: `ipTM = 0.907`).
@@ -56,7 +57,7 @@ ACMG sınıflaması değil, şeffaf kanıt tablosudur:
 - **Aynı kalıntıda başka P/LP + AM LPath + gnomAD yok + gömülü (9 işlevsel test adayı):** `D287H, W252C, S283N, G485E, V445M, T242A, C334S, V172G, I394V` (ek olarak N-uçta `G70R`, doğrulanmış `G70D` ile aynı kalıntıda).
 - **Doğrudan veri olanlar:** `S366F` (NDD uyumlu *de novo* olgu, Ren 2023), `F10L` (ANKRD11 kaybı %8 ama tek olgu şizofreni), `T321S` (bağlanma korunmuş ama zayıf benign kanıt; H213Q da korunmuş).
 
-## 3. Açık Sınırlılıklar ve Sonraki Adımlar
-1. **Pierpont özgüllüğü:** Deneysel sette Pierpont yalnızca tek bir kalıntıyla (`Y446C`, `Y446D`) temsil ediliyor; `Y395C` aynı seçici MeCP2 kaybı profiline sahip olmasına karşın Pierpont dışı etiketli (Ren 2023 tam metninden doğrulanmalı).
+## 3. Negatif Sonuçlar, Açık Sınırlılıklar ve Sonraki Adımlar
+1. **Pierpont hipotezi (H2) genel bir yapısal sınıf olarak desteklenmedi:** Pierpont ve Pierpont dışı literatür varyantları hesaplanan ΔΔG'ye göre ayrılmıyor (`ddg_stab p=0.29`, `ddg_bind p=0.13`, ThermoMPNN `p≥0.79`). MeCP2 mesafe farkı (`p=0.037`) `Y446C/H/D` tek kalıntı sayıldığında anlamsızlaşıyor (`p=0.19`). Yüksek `ddg_bind` Pierpont'a özgü değil (`D369E=4.4`, `P444R=4.3` Pierpont dışı). Sinyal büyük ölçüde `Y446` hotspot'una özgüdür; `Y395C` karşı örneği Ren 2023 tam metninden doğrulanmalıdır.
 2. **Literatür tablosu:** `phenotype_cases.csv` içindeki özetten alınmış olguların tam metinle doğrulanması.
-3. **Resmî ACMG & Preprint:** Aday VUS'lar için klinik genetik uzmanı/danışman hoca ile resmî ACMG/AMP puanlaması ve preprint yazımı.
+3. **Resmî ACMG & İleri Analiz:** Aday VUS'lar için klinik genetik uzmanı/danışman hoca ile resmî ACMG/AMP puanlaması; ANKRD11 için NCoR1/GPS2 eklenmiş çok alt birimli kompleks modellemesi.
