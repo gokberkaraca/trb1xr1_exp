@@ -67,6 +67,7 @@ figures/           şekiller
 - **Boltz-2 kompleks modelleri (5 diffusion sample):**
   - **SETD5–WD40 (`SETD5_WD40_WT`):** **ipTM=0.930 ± 0.009**, `complex_plddt=0.925` (kristal yapısı bilinen MeCP2 kontrolünden yüksek: ipTM=0.907). SETD5 (≥3/5 modelde 24 temas kalıntısı), MeCP2'nin 16 kalıntısından 15'ini paylaşıyor ve **9 ek kalıntı** ekliyor (`226, 266, 267, 268, 286, 327, 350, 393, 444`). Yalnızca SETD5'e özgü bu 9 kalıntıda bile P/LP varyantlar **10.3 kat zenginleşmiş** (5/73 vs 2/281, p=4.9e-3; `P444L, G267V, P268L, G267C, V286G`) ve 2 yeni VUS (`T327I, K226N`) doğrudan SETD5 arayüzüne giriyor (`data/processed/vus_evidence_with_ddg.csv`).
   - **ANKRD11–TBLR1 N-uç (1:1 / 2:1 / G70D):** ipTM=0.34–0.43 (düşük/orta güven) → 292 aa'lik C-terminal parça tek başına TBLR1 1–150 ile yüksek güvenli ikili kompleks kurmuyor; muhtemelen NCoR1/GPS2 alt birimleri veya daha geniş C-terminal bölge (1762–2663) gerekiyor.
+- **Deneysel protein düzeyi (Nat Commun 2026 Supp Fig 1e, `scripts/08_expression_and_interface.py`, `figures/fig5_expression_and_interface.png`):** Global kayıp grubundaki 5 mutantın 5'inde de protein bolluğu düşüyor (medyan 0.43, aralık 0.33–0.60) vs diğer 13 WD40 mutantında medyan 1.02 (0.61–2.17) → **AUC=1.000 (`p=0.0001`)**. Pierpont `Y446C` (0.92) ve `Y446D` (1.37) tam dozda eksprese oluyor. Yönetici özeti: `reports/OZET_RAPOR.md`.
 
 ## ΔΔG hesaplarının güvenilirliği
 - Rosetta/FoldX tipi yöntemler deneysel stabilite verisiyle orta düzeyde uyumlu (r≈0.5–0.7, hata ≈1–1.5 kcal/mol). **Kategorik kullanım** (bozucu / nötr) güvenilir, ince sıralama güvenilir değil. Bağlanma ΔΔG'si daha zayıf.
@@ -85,6 +86,7 @@ python -m venv .venv
 .venv\Scripts\python scripts\05_natcomm_validation.py
 .venv\Scripts\python scripts\06_vus_evidence.py
 .venv\Scripts\python scripts\07_colab_integration.py
+.venv\Scripts\python scripts\08_expression_and_interface.py
 ```
 
 **Colab** (`notebooks/tbl1xr1_rosetta_boltz.ipynb`)

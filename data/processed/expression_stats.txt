@@ -1,0 +1,31 @@
+=== Nat Commun 2026 Supp Fig 1e: TBLR1 protein duzeyi (WT = 1) ===
+Global kayip (n=5) medyan=0.43 (aralik 0.33-0.60)
+Diger WD40   (n=13) medyan=1.02 (aralik 0.61-2.17)
+Ayrim AUC=1.000, tek yonlu MWU p=0.0001
+
+ddG_stab ile deneysel protein duzeyi korelasyonu (n=18 WD40):
+  Spearman consensus_stab  ~ expr_mean: rho=-0.22, p=0.381
+  Spearman ddg_stab        ~ expr_mean: rho=-0.27, p=0.287
+  Spearman tm_5naf         ~ expr_mean: rho=-0.23, p=0.349
+  Spearman tm_af           ~ expr_mean: rho=-0.29, p=0.243
+  Spearman rsa             ~ expr_mean: rho=0.37, p=0.132
+
+Mutant bazinda protein duzeyi (sirali):
+  D370N  expr=0.33+/-0.04  cons_stab=-0.18  SETD5=0.05  MeCP2=0.05  Global kayip
+  S459R  expr=0.43+/-0.03  cons_stab= 0.73  SETD5=0.05  MeCP2=0.05  Global kayip
+  G460D  expr=0.43+/-0.07  cons_stab= 1.07  SETD5=0.04  MeCP2=0.05  Global kayip
+  L282P  expr=0.55+/-0.07  cons_stab= 2.18  SETD5=0.04  MeCP2=0.04  Global kayip
+  S417R  expr=0.60+/-0.06  cons_stab= 1.04  SETD5=0.05  MeCP2=0.04  Global kayip
+  D369E  expr=0.61+/-0.02  cons_stab=-1.01  SETD5=0.54  MeCP2=0.08  Kismi kayip
+  H213Q  expr=0.68+/-0.09  cons_stab=-1.06  SETD5=1.17  MeCP2=1.84  Korunmus
+  Y395C  expr=0.74+/-0.48  cons_stab=-0.42  SETD5=0.87  MeCP2=0.13  Secici MeCP2 kaybi
+  Y245C  expr=0.91+/-0.12  cons_stab=-1.07  SETD5=1.19  MeCP2=0.80  Kismi kayip
+  Y446C  expr=0.92+/-0.08  cons_stab=-0.81  SETD5=1.23  MeCP2=0.23  Secici MeCP2 kaybi
+  D328G  expr=0.94+/-0.08  cons_stab= 0.21  SETD5=0.57  MeCP2=0.58  Kismi kayip
+  T321S  expr=1.02+/-0.07  cons_stab=-0.75  SETD5=1.09  MeCP2=0.78  Kismi kayip
+  A311P  expr=1.12+/-0.09  cons_stab=-0.30  SETD5=0.48  MeCP2=0.44  Kismi kayip
+  P444R  expr=1.26+/-0.14  cons_stab=-0.07  SETD5=0.88  MeCP2=0.61  Kismi kayip
+  D328H  expr=1.30+/-0.06  cons_stab= 0.62  SETD5=0.29  MeCP2=0.25  Kismi kayip
+  Y446D  expr=1.37+/-0.19  cons_stab= 0.04  SETD5=1.13  MeCP2=0.41  Secici MeCP2 kaybi
+  H441R  expr=1.41+/-0.12  cons_stab= 0.63  SETD5=0.55  MeCP2=0.37  Kismi kayip
+  F270L  expr=2.17+/-0.40  cons_stab=-0.84  SETD5=1.81  MeCP2=0.19  Secici MeCP2 kaybi
