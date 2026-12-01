@@ -37,7 +37,7 @@
 
 ## 5. Kör tahminler hakkında
 - Tahmin 1 (global kayıp grubunda ΔΔG_stab yüksek, AUC > 0.8) neredeyse kendiliğinden doğrulanacak: grup L282P (β-iplikte prolin) ve gömülü bölgeye yüklü/büyük kalıntı girişlerinden (S417R, S459R, G460D) oluşuyor. n=5'e karşı 13 ile de düşük güçlü. **[Doğrulandı]** Yalnızca RSA AUC=0.88, yalnızca pLDDT 0.94 veriyor (`09`, §1).
-- Daha bilgilendirici test: **ΔΔG, RSA'nın ötesinde bilgi katıyor mu?** (örn. RSA'yı kontrol eden kısmi korelasyon veya iç içe modeller) **[Yapıldı]** SETD5 için RSA ve pLDDT kontrolüyle anlamlı; MeCP2 için yalnızca RSA ile, pLDDT ile değil; etki 5 global-kayıp noktasından geliyor (`09`, §5).
+- Daha bilgilendirici test: **ΔΔG, RSA'nın ötesinde bilgi katıyor mu?** (örn. RSA'yı kontrol eden kısmi korelasyon veya iç içe modeller) **[Yapıldı]** SETD5 için RSA ve pLDDT kontrolüyle anlamlı; MeCP2 için yalnızca RSA ile, pLDDT ile değil. `cons`/`tm_5naf` ve MeCP2 etkilerini 5 global-kayıp noktası sürüyor; buna karşın Rosetta `ddg_stab ~ SETD5` katlanan 13 içinde de anlamlı kalıyor (`r=−0.65 p=0.023 | rsa`; `r=−0.67 p=0.017 | plddt`, `09` §5).
 - Tahmin 3 için katlanan mutant sayısı küçük; sonuç keşif amaçlı raporlanmalı. **[Doğrulandı]** Birini çıkarınca 13'ün 8'inde p<0.05 kalıyor (en kötü 0.095); arayüz 0/1 tek başına ρ=−0.54 (`09`, §3).
 
 ## 6. Olumlu bulgu: arayüz bilgisi AlphaMissense'e yeni şey ekliyor
@@ -48,13 +48,15 @@
 | MeCP2 arayüzü, tüm protein (14/73 vs 2/281) | 33.1 | 7e-9 |
 | MeCP2 arayüzü, yalnızca 5NAF'ta çözülmüş bölge (155–513; 14/68 vs 2/172) | 22.0 | 5e-7 |
 | **MeCP2 arayüzü, yalnızca AlphaMissense LPath içinde (155–513; 14/68 vs 2/70)** | **8.8** | **1e-3** |
-| Gömülü, yalnızca AlphaMissense LPath içinde (155–513; 53/68 vs 50/70) | 1.4 | 0.44 (anlamsız) |
+| MeCP2 arayüzü, AM LPath içinde, pozisyon düzeyi (155–513; 10/57 vs 2/57) | 5.9 | 0.029 |
+| Gömülü, yalnızca AlphaMissense LPath içinde, arayüz dahil (155–513; 53/68 vs 50/70) | 1.4 | 0.44 (arayüz karıştırıcısı) |
+| **Gömülü, yalnızca AlphaMissense LPath içinde, arayüz dışı (155–513; 48/54 vs 49/68)** | **3.1** | **0.025** (pozisyon: OR=2.9, p=0.075) |
 | Gömülü, arayüz dışı (155–513; 48/54 vs 77/170) | 9.7 | 5e-9 |
 
-- Gömülülük AlphaMissense'in zaten yakaladığı bir bilgi. **Arayüz bilgisi ise ondan bağımsız ek kanıt sağlıyor.** Sınır: gnomAD'da yalnızca 2 arayüz varyantı var, güven aralığı geniş.
+- **Arayüz bilgisi AlphaMissense'ten bağımsız ek kanıt sağlıyor** (varyant OR=8.8, pozisyon OR=5.9; sınır: gnomAD'da yalnızca 2 arayüz varyantı var, güven aralığı geniş). Gömülülük arayüz dahil edilince anlamsız görünüyordu (OR=1.4, p=0.44; çünkü arayüz P/LP'lerinin 9/14'ü yüzeyde); arayüz çıkarıldığında gömülülükte de ılımlı ek sinyal kalıyor (OR=3.1, p=0.025; pozisyon düzeyi p=0.075).
 - VUS yorumunda (ACMG PM1/PP3) asıl yapısal katkı arayüzden gelebilir. Makalede öne çıkarılabilir.
 - Not: 73 P/LP varyant yalnızca 61 benzersiz pozisyonda. **[Yapıldı]** Pozisyon düzeyinde de sürüyor: 10/61 vs 2/198, OR=19.2 (p=1e-5).
-- Not: Arayüzdeki VUS sayısı yalnızca 2 (L312S, F420V). SETD5 Boltz-2 ayak iziyle 4'e çıkıyor (T327I, K226N), ama o ayak izi ön bulgu ve doğrulanmadı (`OZGUNLUK_DEGERLENDIRMESI_2026-12-01.md` §2-4).
+- Not: Arayüzdeki VUS sayısı yalnızca 2 (L312S, F420V). SETD5 Boltz-2 ayak izinde görünen 2 ek VUS (T327I, K226N) aynı-yöntem ve uzunluk-eşleştirmeli Boltz-2 kontrolünde desteklenmedi (`09` §10; `OZGUNLUK_DEGERLENDIRMESI_2026-12-01.md` §2-4).
 
 ## 7. Küçük kod notları (`05_natcomm_validation.py`)
 - `lw` (log2 dönüşümlü bağlanma değerleri) hesaplanıyor ama hiç kullanılmıyor. **[Giderildi]** Kaldırıldı.
@@ -68,7 +70,7 @@
 1. ~~Bağlanma tablosunu deney düzeyinde yeniden özetle (deney içi ortalama → deneyler arası ortalama).~~ **Yapıldı** (`scripts/05_natcomm_validation.py` güncellendi; Y446D → Seçici MeCP2 kaybı (sınırda), T321S → Kısmi kayıp).
 2. ~~Western blot input bantlarını kontrol et (ekspresyon mu, bağlanma mı?).~~ **Yapıldı** (Supp Fig 1e nicelleştirmesi; §3).
 3. ~~Nat Commun 2026 tam metnini oku~~ (`literature/fulltext/PMC13385800.xml` mevcut: ANKRD11 C-term 292 aa ve SETD5 `PLKKWKS`/W834 bölgeleri buradan doğrulandı; "2372–2663" aralığı metinde yok, 2663−292+1 ile türetilmiştir).
-4. "Arayüz bilgisi AlphaMissense'e ek kanıt sağlıyor" bulgusunu VUS yorumunun merkezine koy; VUS önceliklendirmesinde gnomAD alel sayısını (203 VUS'un 97'si gnomAD'da mevcut; 3/3 bayraklı 38 VUS'un 4'ü AC=1–2) dahil et.
+4. "Arayüz bilgisi AlphaMissense'e ek kanıt sağlıyor" bulgusunu VUS yorumunun merkezine koy; VUS önceliklendirmesinde gnomAD alel sayısını (203 VUS'un **78'i** gnomAD'da `AC≥1`, **19'u** `AC=0`, **106'sı** listede yok → toplam **125** gözlenmemiş; 3/3 bayraklı 38 VUS'un 4'ü `AC=1–2`) dahil et.
 5. ΔΔG analizinde asıl soruyu "ΔΔG, RSA'ya ek bilgi katıyor mu?" olarak kur (Colab Bölüm C'ye kısmi Spearman kontrolü eklendi).
 
 ## 8. Colab notebook (`tbl1xr1_rosetta_boltz.ipynb`) ve indirme hattı incelemesi + yapılan düzeltmeler

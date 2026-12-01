@@ -26,13 +26,14 @@
   plddt             ~ SETD5 rho=-0.37 p=0.214 | ~ MeCP2 rho=-0.30 p=0.323
   am_pathogenicity  ~ SETD5 rho=-0.06 p=0.844 | ~ MeCP2 rho=-0.57 p=0.041
 
-=== 5. Kismi Spearman (n=18): RSA ya da pLDDT kontrolu; global kayip 5 nokta sonucu surer ===
+=== 5. Kismi Spearman (n=18): RSA ya da pLDDT kontrolu (cons/tm ve MeCP2'yi global kayip 5 nokta surer; ddg_stab ~ SETD5 katlanan 13'te de surer) ===
   cons      ~ SETD5_mean |rsa: r=-0.63 p=0.007  |plddt: r=-0.66 p=0.004
   cons      ~ MeCP2_mean |rsa: r=-0.54 p=0.025  |plddt: r=-0.29 p=0.261
   ddg_stab  ~ SETD5_mean |rsa: r=-0.70 p=0.002  |plddt: r=-0.75 p=0.001
   ddg_stab  ~ MeCP2_mean |rsa: r=-0.58 p=0.015  |plddt: r=-0.44 p=0.077
   tm_5naf   ~ SETD5_mean |rsa: r=-0.52 p=0.032  |plddt: r=-0.53 p=0.030
   tm_5naf   ~ MeCP2_mean |rsa: r=-0.42 p=0.091  |plddt: r=-0.20 p=0.448
+  ddg_stab  ~ SETD5_mean (katlanan 13) |rsa: r=-0.65 p=0.023  |plddt: r=-0.67 p=0.017
 
 === 6. P/LP vs gnomAD (AC>=1) ===
   ortak alt kume n=236 (P/LP 68, gnomAD 168); AUC:
@@ -84,17 +85,28 @@
   155-513: arayuz                                            P/LP 14/68  gnomAD 2/172  OR=22.0  p=5.4e-07
   155-513, arayuz disi: gomulu                               P/LP 48/54  gnomAD 77/170  OR=9.7  p=5.3e-09
   AM-LPath icinde, 155-513: arayuz                           P/LP 14/68  gnomAD 2/70  OR=8.8  p=1.1e-03
-  AM-LPath icinde, 155-513: gomulu                           P/LP 53/68  gnomAD 50/70  OR=1.4  p=4.4e-01
+  AM-LPath icinde, 155-513: arayuz (pozisyon duzeyi)         P/LP 10/57  gnomAD 2/57  OR=5.9  p=2.9e-02
+  AM-LPath icinde, 155-513: gomulu (arayuz dahil)            P/LP 53/68  gnomAD 50/70  OR=1.4  p=4.4e-01
+  AM-LPath icinde, 155-513, arayuz disi: gomulu              P/LP 48/54  gnomAD 49/68  OR=3.1  p=2.5e-02
+  AM-LPath icinde, 155-513, arayuz disi: gomulu (pozisyon)   P/LP 42/47  gnomAD 41/55  OR=2.9  p=7.5e-02
 
-=== 10. 'Yalnizca SETD5 arayuzu' kalintilari: esik duyarliligi ===
-  Kalinti listeleri data/processed/colab_integration_stats.txt (07) cikisindan alinmistir.
-  SETD5-ozgun, >=3/5 model (07): kalintilar [226, 266, 267, 268, 286, 327, 350, 393, 444]
-    varyant duzeyi                                           P/LP 5/73  gnomAD 2/281  OR=10.3  p=4.9e-03
-    pozisyon duzeyi                                          P/LP 4/61  gnomAD 1/198  OR=13.8  p=1.2e-02
-  SETD5-ozgun, 5/5 model: kalintilar [266, 268, 286, 327]
-    varyant duzeyi                                           P/LP 2/73  gnomAD 0/281  OR=inf  p=4.2e-02
-    pozisyon duzeyi                                          P/LP 2/61  gnomAD 0/198  OR=inf  p=5.5e-02
-  UYARI: SETD5 ayak izi 31 aa'lik Boltz-2 peptidinden (815-845), MeCP2 referansi ise kristalde cozulen ~11 aa'den (5NAF) gelir; 'SETD5'e ozgun' kalintilar yontem/peptid uzunlugu farkini da yansitabilir. Kontrol: ayni yontemle MeCP2 Boltz modellerinin (5 model) ayak izi.
+=== 10. 'Yalnizca SETD5 arayuzu' kalintilari: esik, bolge ve ayni-yontem Boltz-2 kontrolu ===
+  Kalinti listeleri data/processed/colab_integration_stats.txt (07) ve boltz_models/*.cif (<=4.5 A) uzerinden hesaplanmistir.
+  SETD5-ozgun vs 5NAF, >=3/5 model (07): kalintilar [226, 266, 267, 268, 286, 327, 350, 393, 444]
+      tum protein, varyant duzeyi                            P/LP 5/73  gnomAD 2/281  OR=10.3  p=4.9e-03
+      tum protein, pozisyon duzeyi                           P/LP 4/61  gnomAD 1/198  OR=13.8  p=1.2e-02
+      WD40 155-513, varyant duzeyi                           P/LP 5/68  gnomAD 2/172  OR=6.7  p=2.1e-02
+      WD40 155-513, pozisyon duzeyi                          P/LP 4/57  gnomAD 1/126  OR=9.4  p=3.3e-02
+  SETD5-ozgun vs 5NAF, 5/5 model: kalintilar [266, 268, 286, 327]
+      tum protein, varyant duzeyi                            P/LP 2/73  gnomAD 0/281  OR=inf  p=4.2e-02
+      tum protein, pozisyon duzeyi                           P/LP 2/61  gnomAD 0/198  OR=inf  p=5.5e-02
+      WD40 155-513, varyant duzeyi                           P/LP 2/68  gnomAD 0/172  OR=inf  p=7.9e-02
+      WD40 155-513, pozisyon duzeyi                          P/LP 2/57  gnomAD 0/126  OR=inf  p=9.6e-02
+  Ayni-yontem Boltz-2 kontrolu (<=4.5 A): MeCP2 model_0 (n=21) 9 'SETD5-ozgun' kalintinin 4/9'una temas eder ([268, 327, 393, 444]); kalan 5: [226, 266, 267, 286, 350]
+      SETD5-ozgun vs Boltz-2 MeCP2 (tum protein, varyant)    P/LP 3/73  gnomAD 2/281  OR=6.0  p=6.1e-02
+      SETD5-ozgun vs Boltz-2 MeCP2 (WD40 155-513, varyant)   P/LP 3/68  gnomAD 2/172  OR=3.9  p=1.4e-01
+  Uzunluk eslestirmeli 23-aa homolog pencere (MeCP2 287-309 vs SETD5 815-837, <=4.5 A): MeCP2 n=21, SETD5 >=3/5 n=19; SETD5-ozgun 1: [350], MeCP2-ozgun 3: [268, 354, 443]
+  SONUC: 9 kalintilik 'SETD5-ozgun' genisleme ayni-yontem Boltz-2 karsilastirmasinda 5'e (zenginlesme anlamsiz), uzunluk eslestirmeli 23-aa pencerede 1'e (N350) duser; gorunen fark peptid uzunlugu ve yontem asimetrisidir.
 
 === 11. Profil siniflamasi esik taramasi (batch ortalamalari; esikler veriye bakildiktan sonra secilmisti) ===
   MeCP2 kesimi <0.3: secici = ['F270L', 'Y395C', 'Y446C']

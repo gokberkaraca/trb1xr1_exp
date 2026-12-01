@@ -11,6 +11,7 @@ Cikti : data/processed/robustness_stats.txt
 """
 from pathlib import Path
 
+from Bio.PDB import MMCIFParser
 import numpy as np
 import pandas as pd
 from scipy import stats
@@ -102,13 +103,15 @@ for col in ("ddg_stab", "tm_5naf", "tm_af", "rsa", "plddt", "am_pathogenicity"):
     log(f"  {col:17s} ~ SETD5 rho={a[0]:+.2f} p={a.pvalue:.3f} | ~ MeCP2 rho={b[0]:+.2f} p={b.pvalue:.3f}")
 
 # ---------------------------------------------------------------- 5
-log("\n=== 5. Kismi Spearman (n=18): RSA ya da pLDDT kontrolu; global kayip 5 nokta sonucu surer ===")
+log("\n=== 5. Kismi Spearman (n=18): RSA ya da pLDDT kontrolu (cons/tm ve MeCP2'yi global kayip 5 nokta surer; ddg_stab ~ SETD5 katlanan 13'te de surer) ===")
 for col in ("cons", "ddg_stab", "tm_5naf"):
     for y in ("SETD5_mean", "MeCP2_mean"):
         s = []
         for z in ("rsa", "plddt"):
             r, p = pspear(w[col], w[y], w[z]); s.append(f"|{z}: r={r:+.2f} p={p:.3f}")
         log(f"  {col:9s} ~ {y:10s} " + "  ".join(s))
+s_f = [f"|{z}: r={r:+.2f} p={p:.3f}" for z in ("rsa", "plddt") for r, p in [pspear(f["ddg_stab"], f["SETD5_mean"], f[z])]]
+log("  ddg_stab  ~ SETD5_mean (katlanan 13) " + "  ".join(s_f))
 
 # ---------------------------------------------------------------- 6
 log("\n=== 6. P/LP vs gnomAD (AC>=1) ===")
@@ -198,24 +201,71 @@ nonif = lambda d: w513(d)[~w513(d).mecp2_interface]
 fisher(nonif(plp), nonif(gn), "buried", "155-513, arayuz disi: gomulu")
 # AlphaMissense'ten bagimsiz ek bilgi: AM-LPath katmani, 5NAF'ta cozulen bolge (155-513), GUNCEL kontrol (AC>=1)
 lp_ = lambda d: d[(d.am_class == "LPath") & d.pos.between(155, 513)]
+lp_nonif = lambda d: lp_(d)[~lp_(d).mecp2_interface]
 fisher(lp_(plp), lp_(gn), "mecp2_interface", "AM-LPath icinde, 155-513: arayuz")
-fisher(lp_(plp), lp_(gn), "buried", "AM-LPath icinde, 155-513: gomulu")
+fisher(lp_(plp).drop_duplicates("pos"), lp_(gn).drop_duplicates("pos"), "mecp2_interface", "AM-LPath icinde, 155-513: arayuz (pozisyon duzeyi)")
+fisher(lp_(plp), lp_(gn), "buried", "AM-LPath icinde, 155-513: gomulu (arayuz dahil)")
+fisher(lp_nonif(plp), lp_nonif(gn), "buried", "AM-LPath icinde, 155-513, arayuz disi: gomulu")
+fisher(lp_nonif(plp).drop_duplicates("pos"), lp_nonif(gn).drop_duplicates("pos"), "buried",
+       "AM-LPath icinde, 155-513, arayuz disi: gomulu (pozisyon)")
 
 # ---------------------------------------------------------------- 10
-log("\n=== 10. 'Yalnizca SETD5 arayuzu' kalintilari: esik duyarliligi ===")
-log("  Kalinti listeleri data/processed/colab_integration_stats.txt (07) cikisindan alinmistir.")
+log("\n=== 10. 'Yalnizca SETD5 arayuzu' kalintilari: esik, bolge ve ayni-yontem Boltz-2 kontrolu ===")
+log("  Kalinti listeleri data/processed/colab_integration_stats.txt (07) ve boltz_models/*.cif (<=4.5 A) uzerinden hesaplanmistir.")
 mecp2_xtal = {171, 173, 227, 229, 245, 270, 312, 313, 351, 353, 369, 395, 420, 446, 462, 487}   # 5NAF
 setd5_3of5 = {171, 173, 226, 227, 229, 245, 266, 267, 268, 270, 286, 312, 327, 350, 351, 353, 369, 393, 395, 420, 444, 446, 462, 487}
 setd5_5of5 = {171, 173, 227, 229, 245, 266, 268, 270, 286, 312, 327, 351, 353, 369, 395, 420, 446, 462, 487}
-for lab, s in [("SETD5-ozgun, >=3/5 model (07)", setd5_3of5 - mecp2_xtal), ("SETD5-ozgun, 5/5 model", setd5_5of5 - mecp2_xtal)]:
-    v2 = v.assign(flag=v.pos.isin(s))
-    a, g_ = v2[v2.group == "PLP"], v2[v2.group == "gnomAD"]
+for lab, s in [("SETD5-ozgun vs 5NAF, >=3/5 model (07)", setd5_3of5 - mecp2_xtal),
+               ("SETD5-ozgun vs 5NAF, 5/5 model", setd5_5of5 - mecp2_xtal)]:
     log(f"  {lab}: kalintilar {sorted(s)}")
-    fisher(a, g_, "flag", "  varyant duzeyi")
-    fisher(a.drop_duplicates("pos"), g_.drop_duplicates("pos"), "flag", "  pozisyon duzeyi")
-log("  UYARI: SETD5 ayak izi 31 aa'lik Boltz-2 peptidinden (815-845), MeCP2 referansi ise kristalde cozulen ~11 aa'den "
-    "(5NAF) gelir; 'SETD5'e ozgun' kalintilar yontem/peptid uzunlugu farkini da yansitabilir. Kontrol: ayni yontemle "
-    "MeCP2 Boltz modellerinin (5 model) ayak izi.")
+    for scope, df_s in [("tum protein", v), ("WD40 155-513", w513(v))]:
+        v2 = df_s.assign(flag=df_s.pos.isin(s))
+        a, g_ = v2[v2.group == "PLP"], v2[v2.group == "gnomAD"]
+        fisher(a, g_, "flag", f"    {scope}, varyant duzeyi")
+        fisher(a.drop_duplicates("pos"), g_.drop_duplicates("pos"), "flag", f"    {scope}, pozisyon duzeyi")
+
+# Ayni-yontem kontrolu: Boltz-2 MeCP2 (25 aa, model_0) vs Boltz-2 SETD5 (31 aa, >=3/5 model), <=4.5 A
+_parser = MMCIFParser(QUIET=True)
+_bm = COLAB / "boltz_models"
+
+
+def _boltz_contacts(cif_path, cutoff=4.5, pep_range=None, wd40_offset=149):
+    st = _parser.get_structure("s", str(cif_path))
+    c_wd, c_pep = sorted(st[0].get_chains(), key=lambda c_: len(list(c_.get_residues())), reverse=True)[:2]
+    pep_atoms = np.array([a.coord for r in c_pep
+                          if (pep_range is None or pep_range[0] <= r.id[1] <= pep_range[1])
+                          for a in r if a.element != "H"])
+    hits = set()
+    for r in c_wd:
+        atoms = np.array([a.coord for a in r if a.element != "H"])
+        if len(atoms) and np.sqrt(((atoms[:, None, :] - pep_atoms[None, :, :]) ** 2).sum(-1)).min() <= cutoff:
+            hits.add(r.id[1] + wd40_offset)
+    return hits
+
+
+mecp2_b0 = _boltz_contacts(_bm / "MeCP2_WD40_WT_model_0.cif", 4.5)
+shared_b = sorted((setd5_3of5 - mecp2_xtal) & mecp2_b0)
+setd5_only_b = setd5_3of5 - mecp2_b0
+log(f"  Ayni-yontem Boltz-2 kontrolu (<=4.5 A): MeCP2 model_0 (n={len(mecp2_b0)}) 9 'SETD5-ozgun' kalintinin "
+    f"{len(shared_b)}/9'una temas eder ({shared_b}); kalan {len(setd5_only_b)}: {sorted(setd5_only_b)}")
+for scope, df_s in [("tum protein", v), ("WD40 155-513", w513(v))]:
+    v2 = df_s.assign(flag=df_s.pos.isin(setd5_only_b))
+    a, g_ = v2[v2.group == "PLP"], v2[v2.group == "gnomAD"]
+    fisher(a, g_, "flag", f"    SETD5-ozgun vs Boltz-2 MeCP2 ({scope}, varyant)")
+
+# Uzunluk eslestirmeli 23-aa homolog pencere: MeCP2 287-309 (peptid 3..25) vs SETD5 815-837 (peptid 1..23)
+mecp2_23 = _boltz_contacts(_bm / "MeCP2_WD40_WT_model_0.cif", 4.5, pep_range=(3, 25))
+_cnt23 = {}
+for i in range(5):
+    for pos_ in _boltz_contacts(_bm / f"SETD5_WD40_WT_model_{i}.cif", 4.5, pep_range=(1, 23)):
+        _cnt23[pos_] = _cnt23.get(pos_, 0) + 1
+setd5_23 = {p_ for p_, k in _cnt23.items() if k >= 3}
+log(f"  Uzunluk eslestirmeli 23-aa homolog pencere (MeCP2 287-309 vs SETD5 815-837, <=4.5 A): "
+    f"MeCP2 n={len(mecp2_23)}, SETD5 >=3/5 n={len(setd5_23)}; "
+    f"SETD5-ozgun {len(setd5_23 - mecp2_23)}: {sorted(setd5_23 - mecp2_23)}, "
+    f"MeCP2-ozgun {len(mecp2_23 - setd5_23)}: {sorted(mecp2_23 - setd5_23)}")
+log("  SONUC: 9 kalintilik 'SETD5-ozgun' genisleme ayni-yontem Boltz-2 karsilastirmasinda 5'e (zenginlesme anlamsiz), "
+    "uzunluk eslestirmeli 23-aa pencerede 1'e (N350) duser; gorunen fark peptid uzunlugu ve yontem asimetrisidir.")
 
 # ---------------------------------------------------------------- 11
 log("\n=== 11. Profil siniflamasi esik taramasi (batch ortalamalari; esikler veriye bakildiktan sonra secilmisti) ===")
