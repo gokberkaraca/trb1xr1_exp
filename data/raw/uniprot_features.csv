@@ -1,0 +1,12 @@
+type,start,end,desc
+Domain,4,36,LisH
+Domain,41,86,F-box-like
+Repeat,167,206,WD 1
+Repeat,223,262,WD 2
+Repeat,264,303,WD 3
+Repeat,306,344,WD 4
+Repeat,347,386,WD 5
+Repeat,389,437,WD 6
+Repeat,440,479,WD 7
+Repeat,481,513,WD 8
+Region,120,139,Disordered

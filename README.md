@@ -1,1 +1,86 @@
-# trb1xr1_exp
+# TBL1XR1 ilişkili bozukluklarda yapısal genotip–fenotip analizi
+
+## Amaç
+TBL1XR1'deki farklı mutasyonların neden farklı klinik tablolara yol açtığını (Pierpont sendromu, zihinsel yetersizlik/MRD41, otizm, West sendromu, Rett ve Angelman benzeri tablolar) proteinin 3B yapısıyla açıklamak. Bu bilgiyle ClinVar'daki 203 VUS'un yorumuna kanıt sağlamak.
+
+**Hipotezler**
+1. Patojenik missense varyantlar, MeCP2 ve SETD5'in bağlandığı WD40 yüzeyinde (NID cebi) ve katlanmayı taşıyan gömülü kalıntılarda zenginleşir. *İlk analizde desteklendi.*
+2. Pierpont varyantları (dominant-negatif olduğundan şüpheleniliyor) proteinin katlanmasını korur, ama bağlanma yüzeyini bozar. Böylece mutant protein kompleksin içine girip onu "zehirler". Pierpont dışı NDD varyantları ise daha çok katlanmayı bozar ve haployetmezlik yapar. *Test edilecek: ΔΔG_stab düşük + ΔΔG_bind yüksek beklenir.*
+3. N-uç (LisH/F-box) varyantları ANKRD11 bağlanmasını bozar (Nat Commun 2026'da G70D için gösterildi). Bu yüzeyin yapısı bilinmiyor; Boltz-2/AF3 ile modellenecek.
+
+## Klasör yapısı
+```
+data/raw/          ham veriler: ClinVar, gnomAD v4, UniProt, AlphaFold, AlphaMissense, PDB 5NAF
+data/processed/    birleşik tablolar, istatistikler, VUS sıralaması
+data/curated/      literatürden derlenen olgu tablosu (phenotype_cases.csv)
+scripts/           01_download → 02_annotate → 03_analysis → 04_literature → 05_natcomm_validation
+notebooks/         Colab: Rosetta + ThermoMPNN ΔΔG, kör tahmin testi, Boltz-2 (ANKRD11/SETD5/MeCP2)
+notes/             yöntem inceleme ve kontrol notları
+figures/           şekiller
+```
+
+## Öncül çalışmalar (mutlaka atıf yapılacak)
+- **Nat Commun 2026 (PMID 42143056):** TBLR1, ANKRD11 ve SETD5'i bağlayan bir iskele (SET3C). 18 WD40 mutantının SETD5/MeCP2 bağlanması deneysel olarak ölçülmüş. MeCP2 ve SETD5 aynı yüzeye bağlanıyor. **Bizim için doğrulama verisi.**
+- Laskowski 2016 (PMID 26740553): 6 DDD varyantıyla WD40 yapısal yorumu.
+- Kruusvee 2017 (PMID 28348241): MeCP2–TBLR1 kristal yapısı (5NAF).
+- Heinen 2016, Lemattre 2018: Pierpont'ta Y446C, Y446H, C325Y; dominant-negatif şüphesi.
+
+**Bizim özgün katkımız:** (i) Pierpont ve Pierpont dışı tabloların yapısal ayrımı, (ii) tüm varyantlar için deneysel veriyle kalibre edilmiş hesaplamalı sınıflandırma, (iii) ANKRD11 arayüzünün modellenmesi.
+
+## Bulgular (ön sonuç)
+**Patojenik ve popülasyon varyantlarının karşılaştırması** (`data/processed/stats.txt`)
+| | P/LP (n=73) | gnomAD (n=563) | |
+|---|---|---|---|
+| MeCP2/SETD5 arayüzünde | %19 | %2 | OR 11.9, p=3e-8 |
+| Gömülü | %73 | %40 | OR 3.9, p=3e-7 |
+| AlphaMissense | | | AUC 0.90 |
+
+**Pierpont ve Pierpont dışı varyantlar** (literatürden 35 missense varyant, keşif amaçlı)
+- Pierpont varyantları MeCP2/SETD5 yüzeyine daha yakın: medyan 10.8 Å, Pierpont dışında 13.4 Å (p=0.037). Yalnızca birincil olgu raporlarıyla da sonuç değişmiyor (n=5 ve 16, p=0.023).
+- N-uçtaki (LisH/F-box) literatür varyantlarının hiçbiri Pierpont değil.
+- Karşı örnekler: Y395C ve D313A arayüzde ama Pierpont değil. Bunlar açıklanmalı.
+- **Uyarı:** Örneklem çok küçük ve çoklu karşılaştırma düzeltmesi yapılmadı. Nagy 2024 verisi bakım verenin bildirimine dayanıyor ve iki kesici varyantta "Pierpont" bildirilmiş.
+
+**Deneysel bağlanma verisi** (Nat Commun 2026 Source Data, batch bazlı özetleme, `scripts/05_natcomm_validation.py`, `figures/fig3_natcomm_binding.png`)
+- 18 WD40 mutantı iki net gruba ayrılıyor:
+  - **Global kayıp:** L282P, D370N, S417R, S459R, G460D. SETD5 ve MeCP2 bağlanması %5'in altında. 5'i de gömülü (4'ünde RSA=0.00, D370N'de 0.14; medyan 0.00 vs diğerlerinde 0.17, p=0.017). Katlanma/stabilite veya ekspresyon kaybı düşündürüyor (uncropped western input bantlarıyla doğrulanacak) ve haployetmezlik ile uyumlu.
+  - **Seçici MeCP2 kaybı:** F270L, Y395C, Y446C, Y446D (batch bazlı ortalamayla; D369E kısmi kayıp). SETD5 bağlanması korunuyor, hatta artıyor; MeCP2 bağlanması düşüyor. Bu mutantlar arayüzde.
+- **Pierpont varyantlarında (Y446C, Y446D) protein katlanıyor ve SETD5'e bağlanıyor**, MeCP2 bağlanması ise azalıyor. Bu, dominant-negatif hipoteziyle uyumlu: mutant protein kompleksin içine girebiliyor.
+- **Bu profil Pierpont için yeterli değil.** Y395C aynı profile sahip ama hasta Pierpont değil.
+- **SETD5 ve MeCP2 aynı yüzeye bağlanıyor, ama ayak izleri farklı:** F270L SETD5'i artırırken MeCP2'yi kaybediyor. Yani SETD5 arayüzü ayrıca modellenmeye değer.
+- pLDDT, iki bağlanma ölçümüyle de negatif ilişkili (ρ≈−0.6/−0.7). Burada pLDDT bir gömülülük göstergesi gibi davranıyor.
+
+**ΔΔG için kör tahminler** (Colab'dan önce yazıldı; sonuç ne çıkarsa çıksın böyle raporlanacak)
+1. Global kayıp grubunda Rosetta/ThermoMPNN ΔΔG_stab diğer 13 mutanttan yüksek olacak (AUC > 0.8).
+2. Seçici MeCP2 kaybı grubunda ΔΔG_stab düşük, ΔΔG_bind(MeCP2) yüksek olacak.
+3. Hesaplanan ΔΔG_bind(MeCP2), deneysel MeCP2 bağlanmasıyla negatif korelasyon gösterecek, ama yalnızca katlanan mutantlarda.
+
+## ΔΔG hesaplarının güvenilirliği
+- Rosetta/FoldX tipi yöntemler deneysel stabilite verisiyle orta düzeyde uyumlu (r≈0.5–0.7, hata ≈1–1.5 kcal/mol). **Kategorik kullanım** (bozucu / nötr) güvenilir, ince sıralama güvenilir değil. Bağlanma ΔΔG'si daha zayıf.
+- Bizim lehimize olanlar: deneysel kristal yapı (5NAF, 2.5 Å), tekrarlı hesap, aynı protokolden geçen yabanıl tip kontrolü ve iç doğrulama (P/LP–gnomAD AUC).
+- **Plan:** Rosetta'yı ThermoMPNN (derin öğrenme tabanlı ΔΔG) ile birlikte kullanmak (konsensüs), ve Nat Commun 2026'nın 18 deneysel mutantıyla dış doğrulama yapmak.
+- Biyolojik sınırlılık: Pierpont'ta beklenen sinyal "düşük ΔΔG_stab". Yani düşük ΔΔG "zararsız" anlamına gelmeyebilir. Yorum fenotiple birlikte yapılmalı.
+
+## Çalıştırma
+```
+python -m venv .venv
+.venv\Scripts\pip install -r requirements.txt
+.venv\Scripts\python scripts\01_download.py
+.venv\Scripts\python scripts\02_annotate.py
+.venv\Scripts\python scripts\03_analysis.py
+.venv\Scripts\python scripts\04_literature.py
+.venv\Scripts\python scripts\05_natcomm_validation.py
+```
+
+**Colab** (`notebooks/tbl1xr1_rosetta_boltz.ipynb`)
+1. Drive'da `MyDrive/tbl1xr1/` klasörüne `data/processed/variants.csv` ve `data/processed/natcomm2026_binding.csv` dosyalarını yükle.
+2. Defteri Colab'da aç (File → Upload notebook). Runtime olarak L4 veya A100 GPU seç, High-RAM'i aç.
+3. Hücreleri sırayla çalıştır: kurulum → A1–A4 (yalnızca 18 doğrulama mutantı) → B (ThermoMPNN) → C (kör tahmin testi + RSA kontrollü kısmi korelasyon). A5 (tüm varyantlar, saatler sürer) ve D (Boltz-2: ANKRD11–N-uç 1:1/2:1/G70D, SETD5–WD40 ve MeCP2–WD40 kontrolü) sonra çalıştırılabilir.
+4. Drive'daki `blind_test_results.txt`, `blind_test_table.csv`, `fig_blind_test.png`, `thermompnn_all.csv` ve `ddg_results.csv` dosyalarını `data/processed/colab/` klasörüne indir.
+
+## Sonraki adımlar
+1. Literatürden derlenen fenotip tablosunu (`data/curated/phenotype_cases.csv`) tam metinlerle doğrulamak ve tamamlamak.
+2. ~~Nat Commun 2026 Source Data~~ (yapıldı: `data/processed/natcomm2026_binding.csv`).
+3. Colab'da ΔΔG hesaplamak (Rosetta + ThermoMPNN) ve yukarıdaki kör tahminleri 18 mutantla test etmek.
+4. ANKRD11–TBLR1 N-uç kompleksini ve SETD5–WD40 kompleksini Boltz-2/AF3 ile modellemek.
+5. VUS yeniden sınıflandırması (ACMG PP3/PM1), danışman hoca, preprint.

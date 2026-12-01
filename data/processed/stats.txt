@@ -1,0 +1,23 @@
+=== Grup sayilari ===
+group
+gnomAD    563
+VUS       203
+PLP        73
+
+=== Bolgesel zenginlesme (Fisher) ===
+WD40 tekrarlari icinde             PLP 67/73 (92%)   gnomAD 387/563 (69%)   OR=5.08  p=1.3e-05
+LisH / F-box-like                  PLP 5/73 (7%)   gnomAD 82/563 (15%)   OR=0.43  p=7.2e-02
+Gomulu (RSA < 0.2)                 PLP 53/73 (73%)   gnomAD 227/563 (40%)   OR=3.92  p=2.8e-07
+MeCP2 arayuzu (5NAF, <=4.5 A)      PLP 14/73 (19%)   gnomAD 11/563 (2%)   OR=11.91  p=3.4e-08
+
+=== Tekil ozelliklerin ayirt edicilik gucu (PLP vs gnomAD, AUC) ===
+AlphaMissense                  AUC=0.895  p=4.7e-28
+pLDDT (AlphaFold guveni)       AUC=0.631  p=2.8e-04
+Gomuluk (1 - RSA)              AUC=0.727  p=2.6e-10
+MeCP2'ye yakinlik              AUC=0.846  p=9.1e-20
+Yapisal skor (egitimsiz)       AUC=0.786  p=1.6e-15
+AlphaMissense vs gnomAD AC>=5 (n=31) AUC=0.977
+
+=== VUS onceliklendirme ===
+Toplam VUS: 203;  3/3 bayrak: 38;  AlphaMissense LPath: 91;  MeCP2 arayuzunde: 2
+MeCP2 arayuzundeki VUS'lar: L312S, F420V

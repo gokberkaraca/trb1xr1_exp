@@ -1,0 +1,204 @@
+variant,domain,am_pathogenicity,am_class,rsa,plddt,mecp2_interface,dist_mecp2,n_flags,traits
+D287H,WD-blade3,1.0,LPath,0.1583597096032114,95.69,False,12.38559627532959,3,Pierpont syndrome
+L312S,WD-blade4,1.0,LPath,0.18616209047503762,97.81,True,6.7959771156311035,3,Inborn genetic diseases
+S366F,WD-blade5,1.0,LPath,0.0,98.88,False,16.07082748413086,3,Pierpont syndrome
+W252C,WD-blade2,0.9999,LPath,0.029661043902734788,98.5,False,21.844802856445312,3,"Intellectual developmental disorder, autosomal dominant 41"
+G187R,WD-blade1,0.9999,LPath,0.0,98.44,False,11.51386547088623,3,"Intellectual developmental disorder, autosomal dominant 41; Pierpont syndrome"
+W316C,WD-blade4,0.9999,LPath,0.08605362411656217,98.75,False,19.337432861328125,3,not provided
+S419F,WD-blade6,0.9999,LPath,0.0,98.19,False,12.318612098693848,3,not provided
+W316S,WD-blade4,0.9999,LPath,0.08605362411656217,98.75,False,19.337432861328125,3,not provided
+H213D,WD40-loop,0.9998,LPath,0.009566598429131433,93.75,False,20.06584930419922,3,not provided
+A458E,WD-blade7,0.9998,LPath,0.0,98.88,False,17.715551376342773,3,Inborn genetic diseases
+S170P,WD-blade1,0.9997,LPath,0.19882495371367323,93.81,False,11.022113800048828,3,not provided
+H213R,WD40-loop,0.9997,LPath,0.009566598429131433,93.75,False,20.06584930419922,3,not provided
+F420V,WD-blade6,0.9997,LPath,0.27780831564331226,97.75,True,10.131200790405273,3,not provided
+H390R,WD-blade6,0.9996,LPath,0.06218288978935431,96.5,False,18.223731994628906,3,not provided
+S283N,WD-blade3,0.9995,LPath,0.0,98.88,False,13.102492332458496,3,not provided
+G485E,WD-blade8,0.9995,LPath,0.04206109241210028,96.12,False,7.993891716003418,3,Inborn genetic diseases
+T327I,WD-blade4,0.999,LPath,0.1753192812644664,97.44,False,9.588117599487305,3,Pierpont syndrome
+L387S,WD40-loop,0.9989,LPath,0.04806480461850413,97.81,False,22.290969848632812,3,Pierpont syndrome
+G403E,WD-blade6,0.9979,LPath,0.02322361953922916,91.56,False,30.54119110107422,3,TBL1XR1-related disorder
+V445M,WD-blade7,0.9977,LPath,0.0,98.44,False,10.416762351989746,3,Pierpont syndrome
+I174N,WD-blade1,0.9966,LPath,0.11647175687694625,98.38,False,9.675071716308594,3,Pierpont syndrome
+F345L,WD40-loop,0.9945,LPath,0.009496196833760987,98.56,False,21.370223999023438,3,not provided
+T242A,WD-blade2,0.9937,LPath,0.0,98.75,False,14.469557762145996,3,Pierpont syndrome
+V424L,WD-blade6,0.9899,LPath,0.0069403920462064155,98.88,False,17.055068969726562,3,Pierpont syndrome
+A449V,WD-blade7,0.9895,LPath,0.09361459039069119,98.81,False,16.366924285888672,3,not provided; Pierpont syndrome
+C334S,WD-blade4,0.9881,LPath,0.007705367370720836,98.81,False,21.585901260375977,3,Pierpont syndrome
+V172G,WD-blade1,0.9839,LPath,0.0,97.81,False,10.06952953338623,3,not provided
+A416T,WD-blade6,0.9776,LPath,0.0,98.81,False,18.31266975402832,3,Pierpont syndrome
+D358V,WD-blade5,0.9718,LPath,0.05551601160946738,97.0,False,23.158035278320312,3,not provided
+D511V,WD-blade8,0.9539,LPath,0.18552683554615593,95.81,False,25.85441780090332,3,not provided
+N234D,WD-blade2,0.9048,LPath,0.03925701958462693,98.5,False,22.525344848632812,3,Pierpont syndrome
+I394V,WD-blade6,0.8312,LPath,0.0,98.19,False,11.956835746765137,3,"Intellectual developmental disorder, autosomal dominant 41"
+A176G,WD-blade1,0.811,LPath,0.159144803664175,98.69,False,16.08853530883789,3,not provided
+C508Y,WD-blade8,0.7767,LPath,0.037104654790062926,96.81,False,18.180620193481445,3,Pierpont syndrome
+I195M,WD-blade1,0.7675,LPath,0.012260184934415394,98.19,False,20.612415313720703,3,not provided
+Q302E,WD-blade3,0.7347,LPath,0.15261253925349727,98.62,False,22.751649856567383,3,not provided
+I375M,WD-blade5,0.638,LPath,0.006130092467207697,98.62,False,22.32300567626953,3,Pierpont syndrome
+I291V,WD-blade3,0.5682,LPath,0.0,98.75,False,17.14850616455078,3,not provided
+A86P,F-box-like,0.9999,LPath,0.13500529278261952,83.19,False,,2,"Intellectual developmental disorder, autosomal dominant 41"
+K226N,WD-blade2,0.9995,LPath,0.3522843558669504,91.31,False,12.028727531433105,2,Pierpont syndrome
+F10L,LisH,0.9994,LPath,0.08554033196949408,95.31,False,,2,Pierpont syndrome
+P310L,WD-blade4,0.9987,LPath,0.2278543803848899,97.56,False,9.21221923828125,2,Inborn genetic diseases
+K392E,WD-blade6,0.9976,LPath,0.2934939753783319,96.5,False,14.070923805236816,2,not provided
+K398E,WD-blade6,0.996,LPath,0.20400118261751213,98.69,False,16.78815460205078,2,not provided
+G263R,WD40-loop,0.9955,LPath,0.43022540594585423,93.88,False,19.5024471282959,2,Pierpont syndrome
+C434Y,WD-blade6,0.9953,LPath,0.26161625991121445,97.94,False,25.57965850830078,2,Pierpont syndrome
+P179R,WD-blade1,0.9898,LPath,0.35503395437994956,97.75,False,24.558334350585938,2,not provided
+P341L,WD-blade4,0.988,LPath,0.27736967422678255,98.44,False,23.449275970458984,2,Pierpont syndrome
+S224I,WD-blade2,0.9863,LPath,0.09677694410889087,84.75,False,13.348159790039062,2,Pierpont syndrome
+A259P,WD-blade2,0.9852,LPath,0.5226312624747188,96.31,False,25.449575424194336,2,not provided
+S224N,WD-blade2,0.9836,LPath,0.09677694410889087,84.75,False,13.348159790039062,2,not provided
+C214R,WD40-loop,0.9779,LPath,0.26433450884578397,90.69,False,22.181928634643555,2,Pierpont syndrome
+A25T,LisH,0.9769,LPath,0.018722918078138237,95.25,False,,2,not provided
+Y13C,LisH,0.9721,LPath,0.18139455641986058,95.75,False,,2,Pierpont syndrome
+V210G,WD40-loop,0.9699,LPath,0.3258704005663543,96.94,False,20.859697341918945,2,Pierpont syndrome
+A48T,F-box-like,0.9693,LPath,0.11039790377656195,92.5,False,,2,Inborn genetic diseases
+R513W,WD-blade8,0.9689,LPath,0.36164918510396926,90.81,False,30.20328712463379,2,Pierpont syndrome; not specified; not provided
+K464T,WD-blade7,0.9551,LPath,0.3670585739014527,97.44,False,11.632518768310547,2,not provided
+D386H,WD-blade5,0.9515,LPath,0.3590199713483987,97.62,False,22.91008758544922,2,"TBL1XR1-related disorder; Intellectual developmental disorder, autosomal dominant 41"
+L336S,WD-blade4,0.94,LPath,0.22415404251690943,98.56,False,25.14678192138672,2,"Intellectual developmental disorder, autosomal dominant 41"
+L81V,F-box-like,0.9126,LPath,0.09739549914844879,76.12,False,,2,Pierpont syndrome
+T238P,WD-blade2,0.862,LPath,0.29478192187163743,98.19,False,26.626522064208984,2,Pierpont syndrome
+T473I,WD-blade7,0.8131,LPath,0.4981855802533111,97.56,False,29.668149948120117,2,Pierpont syndrome; not provided
+D381H,WD-blade5,0.7137,LPath,0.606205299526758,93.5,False,27.328292846679688,2,not provided
+G337E,WD-blade4,0.6738,LPath,0.6008920643606597,98.31,False,27.97922706604004,2,"not provided; Intellectual developmental disorder, autosomal dominant 41; Pierpont syndrome"
+Y99N,linker,0.6668,LPath,0.19123187447144505,75.0,False,,2,not provided
+R481S,WD-blade8,0.6612,LPath,0.35502707469153383,96.88,False,17.222667694091797,2,Pierpont syndrome
+K273R,WD-blade3,0.623,LPath,0.26009059213404007,98.69,False,15.409685134887695,2,Pierpont syndrome
+Y99H,linker,0.6156,LPath,0.19123187447144505,75.0,False,,2,not provided; TBL1XR1-related disorder
+R513Q,WD-blade8,0.5829,LPath,0.36164918510396926,90.81,False,30.20328712463379,2,not provided
+A502S,WD-blade8,0.5171,Amb,0.05616875423441471,97.69,False,11.006117820739746,2,Pierpont syndrome
+N178S,WD-blade1,0.49,Amb,0.010989323323720209,98.44,False,22.6873836517334,2,Pierpont syndrome
+L387M,WD40-loop,0.4811,Amb,0.04806480461850413,97.81,False,22.290969848632812,2,Pierpont syndrome
+N408D,WD-blade6,0.4442,Amb,0.16833136759880818,94.69,False,31.65240478515625,2,not provided
+V448I,WD-blade7,0.3817,Amb,0.0,98.81,False,13.77138900756836,2,Pierpont syndrome
+V498I,WD-blade8,0.3731,Amb,0.0,98.56,False,19.909440994262695,2,not provided
+V429A,WD-blade6,0.347,Amb,0.026196405058651,90.31,False,26.42316246032715,2,TBL1XR1-related disorder
+L426I,WD-blade6,0.3467,Amb,0.0060081005773130166,98.69,False,21.87408447265625,2,not provided
+T471M,WD-blade7,0.3196,LBen,0.056064716375374905,97.88,False,25.42461395263672,2,"not provided; Intellectual developmental disorder, autosomal dominant 41"
+V424I,WD-blade6,0.3036,LBen,0.0069403920462064155,98.88,False,17.055068969726562,2,Pierpont syndrome
+A176S,WD-blade1,0.2779,LBen,0.159144803664175,98.69,False,16.08853530883789,2,Pierpont syndrome; Inborn genetic diseases
+I375V,WD-blade5,0.1376,LBen,0.006130092467207697,98.62,False,22.32300567626953,2,Inborn genetic diseases; Pierpont syndrome
+D496N,WD-blade8,0.1199,LBen,0.17016845177990902,96.31,False,26.536285400390625,2,"TBL1XR1-related disorder; Intellectual developmental disorder, autosomal dominant 41"
+K497R,WD-blade8,0.1167,LBen,0.08409085081663865,97.44,False,23.559595108032227,2,Pierpont syndrome
+T406S,WD-blade6,0.1127,LBen,0.16602718079809045,93.0,False,29.59903335571289,2,Pierpont syndrome; Inborn genetic diseases
+V333I,WD-blade4,0.1094,LBen,0.0,98.88,False,20.82259178161621,2,"Intellectual developmental disorder, autosomal dominant 41; Pierpont syndrome; not provided"
+M414L,WD-blade6,0.1046,LBen,0.12028372872431925,96.75,False,24.587261199951172,2,Pierpont syndrome; Inborn genetic diseases
+T321A,WD-blade4,0.1036,LBen,0.08256573079517301,98.75,False,23.267995834350586,2,not specified; Pierpont syndrome; Cleft lip/palate; Inborn genetic diseases
+T321S,WD-blade4,0.1009,LBen,0.08256573079517301,98.75,False,23.267995834350586,2,TBL1XR1-related disorder
+N470D,WD-blade7,0.0981,LBen,0.1744373348588622,98.12,False,26.05181312561035,2,not provided
+T402A,WD-blade6,0.0938,LBen,0.020271601489200892,95.44,False,27.853139877319336,2,not provided; Pierpont syndrome
+S260C,WD-blade2,0.0913,LBen,0.13924673667733195,96.31,False,24.132902145385742,2,not provided
+Y59C,F-box-like,0.999,LPath,0.5675667225585387,83.94,False,,1,"Intellectual developmental disorder, autosomal dominant 41"
+G70R,F-box-like,0.9982,LPath,0.5196093959733576,58.09,False,,1,"Intellectual developmental disorder, autosomal dominant 41"
+G41D,F-box-like,0.9977,LPath,0.2633645453698994,84.31,False,,1,Pierpont syndrome
+F21L,LisH,0.997,LPath,0.43273344408097003,92.12,False,,1,not provided
+R14G,LisH,0.9957,LPath,0.22642054469085826,94.56,False,,1,"Pierpont syndrome; Intellectual developmental disorder, autosomal dominant 41"
+D6G,LisH,0.9933,LPath,0.2809316328005708,90.62,False,,1,Pierpont syndrome
+I66S,F-box-like,0.9907,LPath,0.4275423741894927,72.0,False,,1,Pierpont syndrome; not provided
+I84T,F-box-like,0.9867,LPath,0.5946189693191466,83.75,False,,1,Pierpont syndrome
+R95G,linker,0.9865,LPath,0.29527416587092187,81.19,False,,1,Pierpont syndrome
+D69Y,F-box-like,0.9755,LPath,0.5950977347860501,68.0,False,,1,Pierpont syndrome
+S82C,F-box-like,0.915,LPath,0.32754115288953095,82.19,False,,1,not provided
+D90G,linker,0.9075,LPath,0.5840164747796853,81.19,False,,1,Pierpont syndrome
+A47T,F-box-like,0.881,LPath,0.3622732682707668,90.75,False,,1,Pierpont syndrome; not provided
+G75D,F-box-like,0.8772,LPath,0.762827149316759,50.81,False,,1,not provided
+D221G,WD40-loop,0.8608,LPath,0.5364418885126644,81.25,False,,1,not provided
+D74G,F-box-like,0.8274,LPath,0.6631719130580765,53.5,False,,1,not provided
+L103P,linker,0.7771,LPath,0.2463321236698337,71.44,False,,1,Pierpont syndrome
+V87I,linker,0.6635,LPath,0.64749567892172,84.06,False,,1,Pierpont syndrome
+G122R,Disordered,0.6413,LPath,0.6613976889029589,35.25,False,,1,Pierpont syndrome
+M149I,linker,0.6164,LPath,0.5806746512300738,47.03,False,,1,Pierpont syndrome
+R76Q,F-box-like,0.587,LPath,0.6213565320842713,53.38,False,,1,not provided
+L258V,WD-blade2,0.5585,Amb,0.4648504928221154,96.62,False,23.919553756713867,1,not provided
+V384A,WD-blade5,0.5102,Amb,0.3559992129810504,97.69,False,26.98613929748535,1,Pierpont syndrome
+P409R,WD-blade6,0.4984,Amb,0.4698175545848297,93.38,False,33.612823486328125,1,Inborn genetic diseases
+V44I,F-box-like,0.4513,Amb,0.1757547038228428,88.75,False,,1,not specified; not provided; Pierpont syndrome; Inborn genetic diseases
+V384F,WD-blade5,0.377,Amb,0.3559992129810504,97.69,False,26.98613929748535,1,TBL1XR1-related disorder; Inborn genetic diseases; Pierpont syndrome; not provided
+R431G,WD-blade6,0.3107,LBen,0.603823142965254,93.0,False,31.217391967773438,1,Inborn genetic diseases; Pierpont syndrome
+D430G,WD-blade6,0.3033,LBen,0.6365956669769213,90.44,False,30.09962272644043,1,not provided
+N391D,WD-blade6,0.2783,LBen,0.5990890237831068,95.56,False,17.784034729003906,1,Pierpont syndrome
+N257K,WD-blade2,0.2696,LBen,0.4600028227502238,97.19,False,25.58087921142578,1,not provided
+T473A,WD-blade7,0.2523,LBen,0.4981855802533111,97.56,False,29.668149948120117,1,Pierpont syndrome
+P409T,WD-blade6,0.2431,LBen,0.4698175545848297,93.38,False,33.612823486328125,1,Pierpont syndrome
+S235N,WD-blade2,0.1545,LBen,0.43686387497964524,97.75,False,25.04408836364746,1,Pierpont syndrome
+M378L,WD-blade5,0.1524,LBen,0.28863208595262896,97.75,False,27.462614059448242,1,Pierpont syndrome
+P409A,WD-blade6,0.1463,LBen,0.4698175545848297,93.38,False,33.612823486328125,1,Pierpont syndrome
+T238A,WD-blade2,0.1456,LBen,0.29478192187163743,98.19,False,26.626522064208984,1,Pierpont syndrome
+N407D,WD-blade6,0.144,LBen,0.7858336042499674,90.94,False,31.635250091552734,1,Pierpont syndrome
+H296R,WD-blade3,0.1392,LBen,0.6912620225286945,95.81,False,27.824962615966797,1,Pierpont syndrome
+Q442E,WD-blade7,0.1356,LBen,0.5130828457144506,96.44,False,14.58126449584961,1,not provided
+N410H,WD-blade6,0.1252,LBen,0.8158905583575802,92.19,False,35.14738845825195,1,Pierpont syndrome
+H296Y,WD-blade3,0.124,LBen,0.6912620225286945,95.81,False,27.824962615966797,1,Pierpont syndrome
+T349M,WD-blade5,0.1217,LBen,0.6205028326781813,97.88,False,16.602811813354492,1,Pierpont syndrome
+S318N,WD-blade4,0.0813,LBen,0.2691761986676664,98.19,False,24.78572654724121,1,Pierpont syndrome; not provided
+A494V,WD-blade8,0.0793,LBen,0.610565755933994,95.62,False,27.916776657104492,1,not provided
+V180I,WD-blade1,0.0792,LBen,0.6126908766691083,97.25,False,27.933637619018555,1,"Intellectual developmental disorder, autosomal dominant 41; Pierpont syndrome"
+I433L,WD-blade6,0.077,LBen,0.33102499322921564,96.31,False,27.971481323242188,1,not provided
+K276R,WD-blade3,0.0757,LBen,0.7520177830010607,97.44,False,24.40574836730957,1,Pierpont syndrome
+R340K,WD-blade4,0.0718,LBen,0.5994562833140977,98.19,False,25.409767150878906,1,Inborn genetic diseases
+S235G,WD-blade2,0.0688,LBen,0.43686387497964524,97.75,False,25.04408836364746,1,Inborn genetic diseases; Pierpont syndrome
+D430E,WD-blade6,0.0659,LBen,0.6365956669769213,90.44,False,30.09962272644043,1,Pierpont syndrome
+S181N,WD-blade1,0.0641,LBen,0.31153054277317294,95.19,False,27.55410385131836,1,Pierpont syndrome
+R455K,WD-blade7,0.0632,LBen,0.5257759833887918,97.0,False,27.055707931518555,1,Pierpont syndrome
+S181T,WD-blade1,0.0631,LBen,0.31153054277317294,95.19,False,27.55410385131836,1,Pierpont syndrome; Inborn genetic diseases
+A494T,WD-blade8,0.0597,LBen,0.610565755933994,95.62,False,27.916776657104492,1,Pierpont syndrome
+T360A,WD-blade5,0.0594,LBen,0.3561803319698651,93.69,False,27.385372161865234,1,Pierpont syndrome
+N412S,WD-blade6,0.0564,LBen,0.5622325676433798,91.88,False,30.51502227783203,1,"Pierpont syndrome; Pierpont syndrome; Intellectual developmental disorder, autosomal dominant 41"
+N320T,WD-blade4,0.0557,LBen,0.3174863891971781,98.31,False,24.96284294128418,1,Pierpont syndrome
+T360S,WD-blade5,0.052,LBen,0.3561803319698651,93.69,False,27.385372161865234,1,Pierpont syndrome
+N362S,WD-blade5,0.0514,LBen,0.46572445239825705,95.5,False,26.829301834106445,1,Pierpont syndrome
+N391S,WD-blade6,0.0407,LBen,0.5990890237831068,95.56,False,17.784034729003906,1,Pierpont syndrome
+G405E,WD-blade6,0.5432,Amb,0.7444233370605701,85.94,False,32.02307891845703,0,Pierpont syndrome
+R166W,linker,0.523,Amb,0.5765371036828321,94.81,False,19.77189826965332,0,not provided
+H33R,LisH,0.4412,Amb,0.4633275823385664,91.81,False,,0,Pierpont syndrome
+T27I,LisH,0.4139,Amb,0.36953487703880394,95.62,False,,0,Pierpont syndrome
+E217Q,WD40-loop,0.411,Amb,0.5245689970855527,73.0,False,25.889493942260742,0,Pierpont syndrome
+S202R,WD-blade1,0.4109,Amb,0.2741009187747543,49.44,False,34.4472541809082,0,Pierpont syndrome
+K125T,Disordered,0.4043,Amb,0.7966432546879739,27.95,False,,0,Pierpont syndrome
+S199R,WD-blade1,0.3585,Amb,0.3633176100286115,86.88,False,29.573787689208984,0,Pierpont syndrome; Inborn genetic diseases
+V164L,linker,0.3493,Amb,0.3341215950645758,95.31,False,21.0174503326416,0,Pierpont syndrome
+E156K,linker,0.3457,Amb,0.446921900222367,95.0,False,24.913755416870117,0,Pierpont syndrome
+A118D,linker,0.3233,LBen,0.585272184644157,70.12,False,,0,Pierpont syndrome
+G122E,Disordered,0.3066,LBen,0.6613976889029589,35.25,False,,0,Pierpont syndrome
+Q106K,linker,0.288,LBen,0.36560732706703125,75.62,False,,0,not provided
+N225S,WD-blade2,0.2617,LBen,0.6273524023679562,88.88,False,10.97305679321289,0,TBL1XR1-related disorder
+Q97E,linker,0.2072,LBen,0.33806759528557057,81.19,False,,0,not provided
+Q93L,linker,0.2051,LBen,0.5085253861211071,83.12,False,,0,Pierpont syndrome; not provided
+Q93E,linker,0.1968,LBen,0.5085253861211071,83.12,False,,0,Pierpont syndrome
+V12I,LisH,0.194,LBen,0.22903293752481174,97.06,False,,0,not provided
+N40S,linker,0.1879,LBen,0.4432353533321688,87.06,False,,0,Pierpont syndrome; not provided
+A110P,linker,0.1419,LBen,0.45254958769569464,78.56,False,,0,not provided
+I78V,F-box-like,0.1373,LBen,0.466867395781755,55.44,False,,0,Pierpont syndrome
+P158T,linker,0.1371,LBen,0.31140098652601617,92.31,False,27.223804473876953,0,"Intellectual developmental disorder, autosomal dominant 41"
+V151L,linker,0.137,LBen,0.2580073049149646,56.44,False,,0,not provided
+P158L,linker,0.1338,LBen,0.31140098652601617,92.31,False,27.223804473876953,0,not provided
+N38S,linker,0.1296,LBen,0.7720467490557859,88.5,False,,0,Pierpont syndrome
+Q107E,linker,0.1243,LBen,0.5038881161117281,79.19,False,,0,not provided
+N132S,Disordered,0.1203,LBen,0.7998431097542648,29.67,False,,0,Pierpont syndrome
+M148K,linker,0.1181,LBen,0.710148211664569,40.81,False,,0,not provided
+M148I,linker,0.1147,LBen,0.710148211664569,40.81,False,,0,Pierpont syndrome
+H145L,linker,0.1143,LBen,0.7325376132084088,31.25,False,,0,Pierpont syndrome
+I52V,F-box-like,0.1135,LBen,0.4930814189814581,92.12,False,,0,"Inborn genetic diseases; Intellectual developmental disorder, autosomal dominant 41"
+A42T,F-box-like,0.1089,LBen,0.7041803463246852,82.44,False,,0,Pierpont syndrome
+A108V,linker,0.105,LBen,0.4599714420424963,79.69,False,,0,not provided; Inborn genetic diseases; Pierpont syndrome
+A114V,linker,0.1014,LBen,0.46085547160315754,77.88,False,,0,Pierpont syndrome
+L103V,linker,0.0956,LBen,0.2463321236698337,71.44,False,,0,Pierpont syndrome
+D101E,linker,0.0936,LBen,0.3762832345897424,78.94,False,,0,Pierpont syndrome
+A117V,linker,0.0878,LBen,0.45254958769569464,69.0,False,,0,Pierpont syndrome
+N160H,linker,0.0825,LBen,0.6542978586685274,92.06,False,28.877084732055664,0,Pierpont syndrome
+A138G,Disordered,0.0729,LBen,0.7866325901294261,26.84,False,,0,Pierpont syndrome
+D147E,linker,0.0708,LBen,0.7228284461188825,33.22,False,,0,"not provided; Pierpont syndrome; Intellectual developmental disorder, autosomal dominant 41"
+S206P,WD-blade1,0.0687,LBen,0.3508811189350537,62.12,False,27.318387985229492,0,Pierpont syndrome
+S119G,linker,0.0652,LBen,0.5587712902632079,62.88,False,,0,Pierpont syndrome
+M148T,linker,0.0645,LBen,0.710148211664569,40.81,False,,0,Pierpont syndrome
+A142T,linker,0.0638,LBen,0.6878788412260906,28.28,False,,0,Pierpont syndrome
+T207A,WD40-loop,0.0634,LBen,0.42887035666803724,77.5,False,27.07276153564453,0,Pierpont syndrome
+N143S,linker,0.06,LBen,0.6932361435400332,27.22,False,,0,not provided
+T130A,Disordered,0.0599,LBen,0.7306234726379904,27.83,False,,0,not provided
+S119T,linker,0.0576,LBen,0.5587712902632079,62.88,False,,0,Pierpont syndrome; not specified
+T146A,linker,0.0562,LBen,0.6851720060302673,30.17,False,,0,Inborn genetic diseases
+S204G,WD-blade1,0.0488,LBen,0.5180311978048143,46.03,False,,0,not provided
+N160S,linker,0.046,LBen,0.6542978586685274,92.06,False,28.877084732055664,0,Inborn genetic diseases

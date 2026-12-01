@@ -1,0 +1,61 @@
+variant,variant_type,pierpont,phenotype,inheritance,n,first_author_year,pmid,evidence,notes
+Y446C,missense,Evet,"Pierpont: GG, ID, plantar yag yastikciklari, boy kisaligi",de novo,6,Heinen 2016,26769062,A,Tam metin tablo 1 (6 hasta)
+Y446C,missense,Evet,Pierpont,de novo,1,Kahlert 2017,28687524,C,Wang 2022 derleme tablosundan; tam metin okunmadi
+Y446C,missense,Evet,"Pierpont, Arnold-Chiari",de novo,1,Slavotinek 2017,28562391,C,Wang 2022 derleme tablosundan
+Y446C,missense,Evet,"Pierpont, stereotipi",de novo,1,Ismaili-Jaha 2021,33936649,A,
+Y446C,missense,Evet,"Pierpont, kucuk hipofiz, CC hipoplazisi",de novo,1,Tesarova 2022,35165208,C,Wang 2022 derleme tablosundan
+Y446C,missense,Evet,"Pierpont, artrogripozis multipleks konjenita (yenidogan)",de novo,1,Rocha 2023,36691917,A,
+Y446C,missense,Evet,"Pierpont, bilateral displastik bobrek, bobrek yetmezligi",bilinmiyor,1,BMC Nephrol 2026,42365304,A,Varyant tam metinden otomatik cikarildi; dogrulanmali
+Y446H,missense,Evet,Pierpont benzeri tipik bulgular,de novo,1,Lemattre 2018,30365874,A,Ozetten; tam metin gerekli
+C325Y,missense,Evet,Pierpont benzeri tipik bulgular,de novo,1,Lemattre 2018,30365874,A,Ozetten; tam metin gerekli
+S326N,missense,Evet,"Pierpont: boy kisaligi, GG, dismorfi, plantar yag yastikciklari",de novo,1,AJMG 2023,36843287,A,Ozetten; ayni kalintida baska varyant MRD41 ile iliskili
+D463Y,missense,Evet,"Pierpont: hafif dismorfi, belirgin GG, beslenme guclugu, hipertoni",de novo,1,BMC Med Genomics 2025,40426223,A,Yazarlar Pierpont tanisi koymus
+G237D,missense,Kismi,"Pierpont ile ortusen bulgular + otizm",de novo,1,Arroyo Carrera 2021,33527360,A,Ozetten; tam Pierpont degil
+F173L,missense,Evet,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,Anket: 'Pierpont tanisi: Evet'
+S244P,missense,Evet,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,
+M329I,missense,Evet,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,
+C367Y,missense,Evet,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,
+Y446D,missense,Evet,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,
+Y446C,missense,Evet,Bakim veren bildirimi,bilinmiyor,3,Nagy 2024,38378692,B,Bir kismi yayimlanmis olgularla ortusuyor olabilir
+S447N,missense,Evet,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,
+V489D,missense,Evet,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,
+N234D,missense,Belirsiz,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,'Emin degil'
+G267V,missense,Belirsiz,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,'Emin degil'
+D370N,missense,Belirsiz,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,'Emin degil'
+G243D,missense,Hayir,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,
+Y245C,missense,Hayir,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,
+R250K,missense,Hayir,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,
+A284G,missense,Hayir,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,
+D313A,missense,Hayir,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,
+V445L,missense,Hayir,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,
+G70D,missense,Hayir,"West sendromu, otistik ozellikler, konusmasiz",de novo,1,Saitsu 2014,25102098,C,Laskowski 2016 ve Wang 2022 tablolarindan
+G29D,missense,Hayir,"West sendromu, hiperaktivite/DEHB",de novo,1,Muir 2019,31394400,A,
+E63K,missense,Hayir,"West sendromu, hipsaritmi",de novo,1,Wang 2022,35611576,A,
+F10L,missense,Hayir,Sizofreni (sporadik),de novo,1,Nishi 2017,28588275,A,
+L282P,missense,Hayir,"Otizm, hafif-orta ID",de novo,1,O'Roak 2012,23160955,A,
+H213Q,missense,Hayir,"GG, otizm",de novo,1,Laskowski 2016 (DDD),26740553,A,
+D328G,missense,Hayir,"GG, konusmasiz",de novo,1,Laskowski 2016 (DDD),26740553,A,
+D370Y,missense,Hayir,"GG, konusmasiz",de novo,1,Laskowski 2016 (DDD),26740553,A,
+H441R,missense,Hayir,GG,de novo,1,Laskowski 2016 (DDD),26740553,A,
+P444R,missense,Hayir,"GG, otizm",de novo,1,Laskowski 2016 (DDD),26740553,A,Y446'ya iki kalinti uzak ama Pierpont degil
+D370N,missense,Hayir,Rett benzeri bulgular,de novo,1,Zaghlula 2018,29777588,C,Wang 2022 derleme tablosundan
+D370N,missense,Hayir,"GG, hipovitaminoz D, boy kisaligi, hiponatremi",de novo,1,Ren 2023,37683765,A,Ozetten
+Y395C,missense,Hayir,"GG, irkilme yatkinligi",de novo,1,Ren 2023,37683765,A,Ozetten; ClinVar'da 'Pierpont' etiketi var
+S366F,missense,Hayir,"GG, otizm, boy kisaligi",de novo,1,Ren 2023,37683765,A,Ozetten; ClinVar'da hala VUS
+C334R,missense,Hayir,Angelman benzeri,de novo,1,Aguilera 2021,34653234,A,
+H348R,missense,Hayir,Angelman benzeri,de novo,1,Aguilera 2021,34653234,A,
+V314F,missense,Hayir,"GG, ID, dil gecikmesi, nobet (MRD41)",de novo,1,BMC Med Genomics 2025,40426223,A,
+D369E,missense,Hayir,Cornelia de Lange benzeri,de novo,1,CdLS WGS 2025,40677927,A,Yazarlar katkisinin belirsiz oldugunu belirtiyor
+V314del,inframe,Hayir,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,
+D315del,inframe,Hayir,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,
+S326del,inframe,Hayir,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,
+R100*,truncating,Evet,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,Kesici varyantta Pierpont bildirimi: dominant-negatif hipoteziyle celisiyor; dogrulanmali
+C508*,truncating,Evet,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,Son ekzonda olabilir (NMD'den kacis?) - kontrol edilmeli
+Q120Sfs*35,truncating,Hayir,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,
+T532fs,truncating,Hayir,Bakim veren bildirimi,bilinmiyor,1,Nagy 2024,38378692,B,Kanonik izoformun disinda pozisyon; transkript kontrol edilmeli
+I269Yfs*8,truncating,Hayir,"GG, otizm",de novo,1,Laskowski 2016 (DDD),26740553,A,
+I397Sfs*19,truncating,Hayir,Otizm,de novo,1,O'Roak 2012,23160955,A,
+T130Sfs*14,truncating,Hayir,Otizm,de novo,1,Quan 2020,32524419,A,Ozetten
+R431*,truncating,Hayir,"NDD (ASXL3 varyanti ile birlikte), babadan kalitim, baba hafif etkilenmis",paternal,1,Ann Child Neurol Soc 2024,42563881,A,
+S400Tfs*4,truncating,Hayir,"NDD, distoni, ataksi (61 yasinda)",bilinmiyor,1,Tremor 2026,42699641,A,
+D463Gfs*6,truncating,Hayir,"NDD, nobet",de novo,1,Int J Dev Neurosci 2026,42281549,A,Ozetten

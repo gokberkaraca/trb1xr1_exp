@@ -1,0 +1,40 @@
+WD40 mutantlari: n=18; N-uc mutantlari: n=5
+
+Mutant profilleri:
+  F10L   SETD5=  nan  MeCP2= 0.95  ANKRD11= 0.08  RSA=0.09  dMeCP2=  nan  arayuz=False  AM=1.00  Pierpont disi  N-uc (ANKRD11)
+  G29D   SETD5=  nan  MeCP2= 1.20  ANKRD11= 0.05  RSA=0.09  dMeCP2=  nan  arayuz=False  AM=1.00  Pierpont disi  N-uc (ANKRD11)
+  E63K   SETD5=  nan  MeCP2= 1.23  ANKRD11= 0.33  RSA=0.46  dMeCP2=  nan  arayuz=False  AM=1.00  Pierpont disi  N-uc (ANKRD11)
+  G70D   SETD5=  nan  MeCP2= 1.12  ANKRD11= 0.06  RSA=0.52  dMeCP2=  nan  arayuz=False  AM=1.00  Pierpont disi  N-uc (ANKRD11)
+  L83Q   SETD5=  nan  MeCP2= 1.41  ANKRD11= 0.05  RSA=0.42  dMeCP2=  nan  arayuz=False  AM=1.00  Bilinmiyor     N-uc (ANKRD11)
+  H213Q  SETD5= 1.17  MeCP2= 1.84  ANKRD11=  nan  RSA=0.01  dMeCP2= 20.1  arayuz=False  AM=1.00  Pierpont disi  Korunmus
+  Y245C  SETD5= 1.19  MeCP2= 0.80  ANKRD11=  nan  RSA=0.24  dMeCP2=  9.1  arayuz=True   AM=1.00  Pierpont disi  Kismi kayip
+  F270L  SETD5= 1.81  MeCP2= 0.19  ANKRD11=  nan  RSA=0.31  dMeCP2=  5.6  arayuz=True   AM=1.00  Bilinmiyor     Secici MeCP2 kaybi
+  L282P  SETD5= 0.04  MeCP2= 0.04  ANKRD11=  nan  RSA=0.00  dMeCP2= 16.3  arayuz=False  AM=1.00  Pierpont disi  Global kayip
+  A311P  SETD5= 0.48  MeCP2= 0.44  ANKRD11=  nan  RSA=0.00  dMeCP2=  9.4  arayuz=False  AM=1.00  Bilinmiyor     Kismi kayip
+  T321S  SETD5= 1.09  MeCP2= 0.78  ANKRD11=  nan  RSA=0.08  dMeCP2= 23.3  arayuz=False  AM=0.10  Bilinmiyor     Kismi kayip
+  D328G  SETD5= 0.57  MeCP2= 0.58  ANKRD11=  nan  RSA=0.13  dMeCP2= 13.4  arayuz=False  AM=1.00  Pierpont disi  Kismi kayip
+  D328H  SETD5= 0.29  MeCP2= 0.25  ANKRD11=  nan  RSA=0.13  dMeCP2= 13.4  arayuz=False  AM=1.00  Bilinmiyor     Kismi kayip
+  D369E  SETD5= 0.54  MeCP2= 0.08  ANKRD11=  nan  RSA=0.22  dMeCP2= 10.4  arayuz=True   AM=1.00  Pierpont disi  Kismi kayip
+  D370N  SETD5= 0.05  MeCP2= 0.05  ANKRD11=  nan  RSA=0.14  dMeCP2= 14.2  arayuz=False  AM=1.00  Pierpont disi  Global kayip
+  Y395C  SETD5= 0.87  MeCP2= 0.13  ANKRD11=  nan  RSA=0.38  dMeCP2=  9.0  arayuz=True   AM=1.00  Pierpont disi  Secici MeCP2 kaybi
+  S417R  SETD5= 0.05  MeCP2= 0.04  ANKRD11=  nan  RSA=0.00  dMeCP2= 15.8  arayuz=False  AM=1.00  Bilinmiyor     Global kayip
+  H441R  SETD5= 0.55  MeCP2= 0.37  ANKRD11=  nan  RSA=0.04  dMeCP2= 15.9  arayuz=False  AM=1.00  Pierpont disi  Kismi kayip
+  P444R  SETD5= 0.88  MeCP2= 0.61  ANKRD11=  nan  RSA=0.19  dMeCP2=  9.2  arayuz=False  AM=1.00  Pierpont disi  Kismi kayip
+  Y446D  SETD5= 1.13  MeCP2= 0.41  ANKRD11=  nan  RSA=0.17  dMeCP2=  7.4  arayuz=True   AM=1.00  Pierpont       Secici MeCP2 kaybi
+  Y446C  SETD5= 1.23  MeCP2= 0.23  ANKRD11=  nan  RSA=0.17  dMeCP2=  7.4  arayuz=True   AM=1.00  Pierpont       Secici MeCP2 kaybi
+  S459R  SETD5= 0.05  MeCP2= 0.05  ANKRD11=  nan  RSA=0.00  dMeCP2= 14.9  arayuz=False  AM=1.00  Bilinmiyor     Global kayip
+  G460D  SETD5= 0.04  MeCP2= 0.05  ANKRD11=  nan  RSA=0.00  dMeCP2= 12.1  arayuz=False  AM=1.00  Bilinmiyor     Global kayip
+Spearman dist_mecp2 ~ SETD5_mean: rho=-0.50, p=0.036
+Spearman dist_mecp2 ~ MeCP2_mean: rho=-0.07, p=0.782
+Spearman rsa ~ SETD5_mean: rho=0.68, p=0.002
+Spearman rsa ~ MeCP2_mean: rho=0.25, p=0.312
+Spearman plddt ~ SETD5_mean: rho=-0.70, p=0.001
+Spearman plddt ~ MeCP2_mean: rho=-0.65, p=0.004
+Spearman am_pathogenicity ~ SETD5_mean: rho=-0.38, p=0.123
+Spearman am_pathogenicity ~ MeCP2_mean: rho=-0.56, p=0.015
+
+Global kayip (n=5) RSA medyan 0.00 vs digerleri (n=13) 0.17; MWU p=0.017
+Gomulu orani: global kayip 100% vs digerleri 69%
+
+Secicilik log2(SETD5/MeCP2), Pierpont varyantlari: Y446C=2.43, Y446D=1.48
+Pierpont disi: D328G=-0.03, D369E=2.81, D370N=0.20, H213Q=-0.65, H441R=0.58, L282P=0.12, P444R=0.54, Y245C=0.58, Y395C=2.70

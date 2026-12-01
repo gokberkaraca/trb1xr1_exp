@@ -1,0 +1,297 @@
+clinvar_id,title,wt,pos,mut,classification,review_status,traits,accession
+5037646,NM_024665.7(TBL1XR1):c.778A>T (p.Ser260Cys),S,260,C,Uncertain significance,"criteria provided, single submitter",not provided,VCV005037646
+5030527,NM_024665.7(TBL1XR1):c.1019G>A (p.Arg340Lys),R,340,K,Uncertain significance,"criteria provided, single submitter",Inborn genetic diseases,VCV005030527
+5030525,NM_024665.7(TBL1XR1):c.1226C>G (p.Pro409Arg),P,409,R,Uncertain significance,"criteria provided, single submitter",Inborn genetic diseases,VCV005030525
+5030524,NM_024665.7(TBL1XR1):c.479A>G (p.Asn160Ser),N,160,S,Uncertain significance,"criteria provided, single submitter",Inborn genetic diseases,VCV005030524
+5016788,NM_024665.7(TBL1XR1):c.1051G>A (p.Glu351Lys),E,351,K,Likely pathogenic,"criteria provided, single submitter",not provided,VCV005016788
+4978383,NM_024665.7(TBL1XR1):c.1286T>C (p.Val429Ala),V,429,A,Uncertain significance,"criteria provided, single submitter",TBL1XR1-related disorder,VCV004978383
+4976623,NM_024665.7(TBL1XR1):c.740G>A (p.Gly247Glu),G,247,E,Likely pathogenic,"criteria provided, single submitter",not provided,VCV004976623
+4965051,NM_024665.7(TBL1XR1):c.443T>A (p.Met148Lys),M,148,K,Uncertain significance,"criteria provided, single submitter",not provided,VCV004965051
+4965049,NM_024665.7(TBL1XR1):c.848G>A (p.Ser283Asn),S,283,N,Uncertain significance,"criteria provided, single submitter",not provided,VCV004965049
+4965048,NM_024665.7(TBL1XR1):c.920A>T (p.His307Leu),H,307,L,Likely pathogenic,"criteria provided, single submitter",TBL1XR1-related disorder,VCV004965048
+4965043,NM_024665.7(TBL1XR1):c.1289A>G (p.Asp430Gly),D,430,G,Uncertain significance,"criteria provided, single submitter",not provided,VCV004965043
+4856204,NM_024665.7(TBL1XR1):c.962C>G (p.Thr321Ser),T,321,S,Uncertain significance,"criteria provided, single submitter",TBL1XR1-related disorder,VCV004856204
+4855722,NM_024665.7(TBL1XR1):c.1208G>A (p.Gly403Glu),G,403,E,Uncertain significance,"criteria provided, single submitter",TBL1XR1-related disorder,VCV004855722
+4823043,NM_024665.7(TBL1XR1):c.1324C>G (p.Gln442Glu),Q,442,E,Uncertain significance,"criteria provided, single submitter",not provided,VCV004823043
+4818999,NM_024665.7(TBL1XR1):c.256G>C (p.Ala86Pro),A,86,P,Uncertain significance,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41",VCV004818999
+4811854,NM_024665.7(TBL1XR1):c.616T>C (p.Ser206Pro),S,206,P,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV004811854
+4801772,NM_024665.7(TBL1XR1):c.80C>T (p.Thr27Ile),T,27,I,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV004801772
+4801771,NM_024665.7(TBL1XR1):c.251T>C (p.Ile84Thr),I,84,T,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV004801771
+4801770,NM_024665.7(TBL1XR1):c.269A>G (p.Asp90Gly),D,90,G,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV004801770
+4801769,NM_024665.7(TBL1XR1):c.364G>A (p.Gly122Arg),G,122,R,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV004801769
+4801768,NM_024665.7(TBL1XR1):c.374A>C (p.Lys125Thr),K,125,T,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV004801768
+4801767,NM_024665.7(TBL1XR1):c.640T>C (p.Cys214Arg),C,214,R,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV004801767
+4801765,NM_024665.7(TBL1XR1):c.980C>T (p.Thr327Ile),T,327,I,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV004801765
+4771736,NM_024665.7(TBL1XR1):c.1270G>C (p.Val424Leu),V,424,L,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV004771736
+4733413,NM_024665.7(TBL1XR1):c.466G>A (p.Glu156Lys),E,156,K,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV004733413
+4733080,NM_024665.7(TBL1XR1):c.1443G>T (p.Arg481Ser),R,481,S,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV004733080
+4716276,NM_024665.7(TBL1XR1):c.1504G>T (p.Ala502Ser),A,502,S,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV004716276
+4695515,NM_024665.7(TBL1XR1):c.1490A>G (p.Lys497Arg),K,497,R,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV004695515
+4689811,NM_024665.7(TBL1XR1):c.820T>A (p.Trp274Arg),W,274,R,Pathogenic,"criteria provided, single submitter",not provided,VCV004689811
+4686223,NM_024665.7(TBL1XR1):c.34G>A (p.Val12Ile),V,12,I,Uncertain significance,"criteria provided, single submitter",not provided,VCV004686223
+4686096,NM_024665.7(TBL1XR1):c.221A>G (p.Asp74Gly),D,74,G,Uncertain significance,"criteria provided, single submitter",not provided,VCV004686096
+4685083,NM_024665.7(TBL1XR1):c.245C>G (p.Ser82Cys),S,82,C,Uncertain significance,"criteria provided, single submitter",not provided,VCV004685083
+4685046,NM_024665.7(TBL1XR1):c.904C>G (p.Gln302Glu),Q,302,E,Uncertain significance,"criteria provided, single submitter",not provided,VCV004685046
+4632769,NM_024665.7(TBL1XR1):c.142G>A (p.Ala48Thr),A,48,T,Uncertain significance,"criteria provided, single submitter",Inborn genetic diseases,VCV004632769
+4538742,NM_024665.7(TBL1XR1):c.775G>C (p.Ala259Pro),A,259,P,Uncertain significance,"criteria provided, single submitter",not provided,VCV004538742
+4536235,NM_024665.7(TBL1XR1):c.551T>G (p.Leu184Arg),L,184,R,Likely pathogenic,"criteria provided, single submitter",not provided,VCV004536235
+4523991,NM_024665.7(TBL1XR1):c.925G>A (p.Ala309Thr),A,309,T,,,,VCV004523991
+4523989,NM_024665.7(TBL1XR1):c.974G>T (p.Cys325Phe),C,325,F,,,,VCV004523989
+4523986,NM_024665.7(TBL1XR1):c.1107C>A (p.Asp369Glu),D,369,E,,,,VCV004523986
+4523985,NM_024665.7(TBL1XR1):c.1127G>T (p.Trp376Leu),W,376,L,,,,VCV004523985
+4523980,NM_024665.7(TBL1XR1):c.1519G>T (p.Val507Phe),V,507,F,,,,VCV004523980
+4293214,NM_024665.7(TBL1XR1):c.674A>G (p.Asn225Ser),N,225,S,Uncertain significance,"criteria provided, single submitter",TBL1XR1-related disorder,VCV004293214
+4293069,NM_024665.7(TBL1XR1):c.1480G>A (p.Ala494Thr),A,494,T,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV004293069
+4293000,NM_024665.7(TBL1XR1):c.1412C>T (p.Thr471Met),T,471,M,Uncertain significance,"criteria provided, multiple submitters, no conflicts","not provided; Intellectual developmental disorder, autosomal dominant 41",VCV004293000
+4282436,NM_024665.7(TBL1XR1):c.965T>C (p.Phe322Ser),F,322,S,Pathogenic,"criteria provided, single submitter",not provided,VCV004282436
+4278150,NM_024665.7(TBL1XR1):c.154A>G (p.Ile52Val),I,52,V,Uncertain significance,"criteria provided, multiple submitters, no conflicts","Inborn genetic diseases; Intellectual developmental disorder, autosomal dominant 41",VCV004278150
+4181126,NM_024665.7(TBL1XR1):c.860A>T (p.Asp287Val),D,287,V,Likely pathogenic,"criteria provided, single submitter",Inborn genetic diseases,VCV004181126
+4075194,NM_024665.7(TBL1XR1):c.252A>G (p.Ile84Met),I,84,M,Likely pathogenic,"criteria provided, single submitter",Intellectual disability,VCV004075194
+4072774,NM_024665.7(TBL1XR1):c.1141G>C (p.Asp381His),D,381,H,Uncertain significance,"criteria provided, single submitter",not provided,VCV004072774
+4072012,NM_024665.7(TBL1XR1):c.1195T>C (p.Trp399Arg),W,399,R,Pathogenic,"criteria provided, single submitter",Pierpont syndrome,VCV004072012
+4056855,NM_024665.7(TBL1XR1):c.508T>C (p.Ser170Pro),S,170,P,Uncertain significance,"criteria provided, single submitter",not provided,VCV004056855
+4056394,NM_024665.7(TBL1XR1):c.689C>A (p.Ser230Tyr),S,230,Y,Likely pathogenic,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41",VCV004056394
+3910437,NM_024665.7(TBL1XR1):c.1379G>A (p.Gly460Asp),G,460,D,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",not provided,VCV003910437
+3769771,NM_024665.7(TBL1XR1):c.428A>G (p.Asn143Ser),N,143,S,Uncertain significance,"criteria provided, single submitter",not provided,VCV003769771
+3767538,NM_024665.7(TBL1XR1):c.771C>A (p.Asn257Lys),N,257,K,Uncertain significance,"criteria provided, single submitter",not provided,VCV003767538
+3765891,NM_024665.7(TBL1XR1):c.737A>G (p.Asp246Gly),D,246,G,Likely pathogenic,"criteria provided, single submitter",TBL1XR1-related disorder,VCV003765891
+3708860,NM_024665.7(TBL1XR1):c.424G>A (p.Ala142Thr),A,142,T,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV003708860
+3676698,NM_024665.7(TBL1XR1):c.1078A>G (p.Thr360Ala),T,360,A,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV003676698
+3665439,NM_024665.7(TBL1XR1):c.1123A>G (p.Ile375Val),I,375,V,Uncertain significance,"criteria provided, multiple submitters, no conflicts",Inborn genetic diseases; Pierpont syndrome,VCV003665439
+3639988,NM_024665.7(TBL1XR1):c.886C>T (p.His296Tyr),H,296,Y,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV003639988
+3635805,NM_024665.7(TBL1XR1):c.444G>T (p.Met148Ile),M,148,I,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV003635805
+3635804,NM_024665.7(TBL1XR1):c.649G>C (p.Glu217Gln),E,217,Q,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV003635804
+3635803,NM_024665.7(TBL1XR1):c.859G>C (p.Asp287His),D,287,H,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV003635803
+3635802,NM_024665.7(TBL1XR1):c.1000T>A (p.Cys334Ser),C,334,S,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV003635802
+3635801,NM_024665.7(TBL1XR1):c.1078A>T (p.Thr360Ser),T,360,S,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV003635801
+3635800,NM_024665.7(TBL1XR1):c.1132A>T (p.Met378Leu),M,378,L,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV003635800
+3635799,NM_024665.7(TBL1XR1):c.1159T>A (p.Leu387Met),L,387,M,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV003635799
+3621247,NM_024665.7(TBL1XR1):c.1214G>A (p.Gly405Glu),G,405,E,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV003621247
+3600838,NM_024665.7(TBL1XR1):c.451G>C (p.Val151Leu),V,151,L,Uncertain significance,"criteria provided, single submitter",not provided,VCV003600838
+3588945,NM_024665.7(TBL1XR1):c.538G>A (p.Val180Ile),V,180,I,Uncertain significance,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41; Pierpont syndrome",VCV003588945
+3588944,NM_024665.7(TBL1XR1):c.922T>C (p.Ser308Pro),S,308,P,Likely pathogenic,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41; Pierpont syndrome",VCV003588944
+3572432,NM_024665.7(TBL1XR1):c.61T>C (p.Phe21Leu),F,21,L,Uncertain significance,"criteria provided, single submitter",not provided,VCV003572432
+3453736,NM_024665.7(TBL1XR1):c.793C>A (p.His265Asn),H,265,N,Likely pathogenic,"criteria provided, single submitter",Inborn genetic diseases,VCV003453736
+3383964,NM_024665.7(TBL1XR1):c.1091T>G (p.Leu364Trp),L,364,W,Likely pathogenic,"criteria provided, single submitter",TBL1XR1-related neurodevelopmental disorder,VCV003383964
+3382188,NM_024665.7(TBL1XR1):c.853G>A (p.Gly285Arg),G,285,R,Likely pathogenic,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41; Pierpont syndrome",VCV003382188
+3381462,NM_024665.7(TBL1XR1):c.1073A>T (p.Asp358Val),D,358,V,Uncertain significance,"criteria provided, single submitter",not provided,VCV003381462
+3375946,NM_024665.7(TBL1XR1):c.1391A>C (p.Lys464Thr),K,464,T,Uncertain significance,"criteria provided, single submitter",not provided,VCV003375946
+3370762,NM_024665.7(TBL1XR1):c.319C>G (p.Gln107Glu),Q,107,E,Uncertain significance,"criteria provided, single submitter",not provided,VCV003370762
+3369638,NM_024665.7(TBL1XR1):c.496C>T (p.Arg166Trp),R,166,W,Uncertain significance,"criteria provided, single submitter",not provided,VCV003369638
+3368343,NM_024665.7(TBL1XR1):c.610A>G (p.Ser204Gly),S,204,G,Uncertain significance,"criteria provided, single submitter",not provided,VCV003368343
+3367786,NM_024665.7(TBL1XR1):c.388A>G (p.Thr130Ala),T,130,A,Uncertain significance,"criteria provided, single submitter",not provided,VCV003367786
+3343353,NM_024665.7(TBL1XR1):c.224G>A (p.Gly75Asp),G,75,D,Uncertain significance,"criteria provided, single submitter",not provided,VCV003343353
+3342808,NM_024665.7(TBL1XR1):c.985A>G (p.Met329Val),M,329,V,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",not provided; Pierpont syndrome,VCV003342808
+3340594,NM_024665.7(TBL1XR1):c.557C>T (p.Ser186Leu),S,186,L,Pathogenic,"criteria provided, single submitter",not provided,VCV003340594
+3340353,NM_024665.7(TBL1XR1):c.953G>A (p.Ser318Asn),S,318,N,Uncertain significance,"criteria provided, multiple submitters, no conflicts",Pierpont syndrome; not provided,VCV003340353
+3255074,NM_024665.7(TBL1XR1):c.1180A>G (p.Ile394Val),I,394,V,Uncertain significance,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41",VCV003255074
+3254814,NM_024665.7(TBL1XR1):c.1331C>T (p.Pro444Leu),P,444,L,Pathogenic,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41",VCV003254814
+3252918,NM_024665.7(TBL1XR1):c.1532A>T (p.Asp511Val),D,511,V,Uncertain significance,"criteria provided, single submitter",not provided,VCV003252918
+3236762,NM_024665.7(TBL1XR1):c.176A>G (p.Tyr59Cys),Y,59,C,Uncertain significance,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41",VCV003236762
+3220861,NM_024665.7(TBL1XR1):c.1379G>T (p.Gly460Val),G,460,V,Likely pathogenic,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41",VCV003220861
+3174822,NM_024665.7(TBL1XR1):c.935T>C (p.Leu312Ser),L,312,S,Uncertain significance,"criteria provided, single submitter",Inborn genetic diseases,VCV003174822
+3068347,NM_024665.7(TBL1XR1):c.1010G>A (p.Gly337Glu),G,337,E,Uncertain significance,"criteria provided, multiple submitters, no conflicts","not provided; Intellectual developmental disorder, autosomal dominant 41; Pierpont syndrome",VCV003068347
+3031631,NM_024665.7(TBL1XR1):c.568G>T (p.Asp190Tyr),D,190,Y,Likely pathogenic,no assertion criteria provided,TBL1XR1-related disorder,VCV003031631
+3021487,NM_024665.7(TBL1XR1):c.703A>G (p.Ser235Gly),S,235,G,Uncertain significance,"criteria provided, multiple submitters, no conflicts",Inborn genetic diseases; Pierpont syndrome,VCV003021487
+3013772,NM_024665.7(TBL1XR1):c.712A>G (p.Thr238Ala),T,238,A,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV003013772
+2896930,NM_024665.7(TBL1XR1):c.434A>T (p.His145Leu),H,145,L,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002896930
+2892945,NM_024665.7(TBL1XR1):c.1022C>T (p.Pro341Leu),P,341,L,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002892945
+2880374,NM_024665.7(TBL1XR1):c.887A>G (p.His296Arg),H,296,R,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002880374
+2878545,NM_024665.7(TBL1XR1):c.365G>A (p.Gly122Glu),G,122,E,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002878545
+2850020,NM_024665.7(TBL1XR1):c.1333G>A (p.Val445Met),V,445,M,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002850020
+2842574,NM_024665.7(TBL1XR1):c.671G>T (p.Ser224Ile),S,224,I,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002842574
+2841006,NM_024665.7(TBL1XR1):c.629T>G (p.Val210Gly),V,210,G,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002841006
+2820009,NM_024665.7(TBL1XR1):c.959A>C (p.Asn320Thr),N,320,T,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002820009
+2819963,NM_024665.7(TBL1XR1):c.533A>G (p.Asn178Ser),N,178,S,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002819963
+2772384,NM_024665.7(TBL1XR1):c.1385T>C (p.Phe462Ser),F,462,S,Likely pathogenic,"criteria provided, single submitter",Pierpont syndrome,VCV002772384
+2772237,NM_024665.7(TBL1XR1):c.1346C>T (p.Ala449Val),A,449,V,Uncertain significance,"criteria provided, multiple submitters, no conflicts",not provided; Pierpont syndrome,VCV002772237
+2766844,NM_024665.7(TBL1XR1):c.395A>G (p.Asn132Ser),N,132,S,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002766844
+2760864,NM_024665.7(TBL1XR1):c.526G>T (p.Ala176Ser),A,176,S,Uncertain significance,"criteria provided, multiple submitters, no conflicts",Pierpont syndrome; Inborn genetic diseases,VCV002760864
+2743187,NM_024665.7(TBL1XR1):c.124G>A (p.Ala42Thr),A,42,T,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002743187
+2729164,NM_024665.7(TBL1XR1):c.1046C>T (p.Thr349Met),T,349,M,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002729164
+2719189,NM_024665.7(TBL1XR1):c.277C>G (p.Gln93Glu),Q,93,E,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002719189
+2695182,NM_024665.7(TBL1XR1):c.678G>C (p.Lys226Asn),K,226,N,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002695182
+2661943,NM_024665.7(TBL1XR1):c.585A>G (p.Ile195Met),I,195,M,Uncertain significance,"criteria provided, single submitter",not provided,VCV002661943
+2628582,NM_024665.7(TBL1XR1):c.208G>T (p.Gly70Cys),G,70,C,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",TBL1XR1-related disorder; Pierpont syndrome,VCV002628582
+2627906,NM_024665.7(TBL1XR1):c.1106A>G (p.Asp369Gly),D,369,G,Likely pathogenic,"criteria provided, single submitter",TBL1XR1-related neurodevelopmental disorder,VCV002627906
+2584514,NM_024665.7(TBL1XR1):c.680A>G (p.Asp227Gly),D,227,G,Likely pathogenic,"criteria provided, single submitter",TBL1XR1-related disorder,VCV002584514
+2579577,NM_024665.7(TBL1XR1):c.1297A>T (p.Ile433Leu),I,433,L,Uncertain significance,"criteria provided, single submitter",not provided,VCV002579577
+2574732,NM_024665.7(TBL1XR1):c.1276T>A (p.Leu426Ile),L,426,I,Uncertain significance,"criteria provided, single submitter",not provided,VCV002574732
+2572833,NM_024665.7(TBL1XR1):c.724A>C (p.Thr242Pro),T,242,P,Pathogenic,"criteria provided, single submitter",not provided,VCV002572833
+2571629,NM_024665.7(TBL1XR1):c.809T>G (p.Phe270Cys),F,270,C,Likely pathogenic,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41",VCV002571629
+2536597,NM_024665.7(TBL1XR1):c.542G>C (p.Ser181Thr),S,181,T,Uncertain significance,"criteria provided, multiple submitters, no conflicts",Pierpont syndrome; Inborn genetic diseases,VCV002536597
+2501310,NM_024665.7(TBL1XR1):c.665T>A (p.Val222Asp),V,222,D,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",TBL1XR1-related disorder; not provided; Pierpont syndrome,VCV002501310
+2498942,NM_024665.7(TBL1XR1):c.847A>C (p.Ser283Arg),S,283,R,Likely pathogenic,"criteria provided, single submitter",not provided,VCV002498942
+2494686,NM_024665.7(TBL1XR1):c.595A>C (p.Ser199Arg),S,199,R,Uncertain significance,"criteria provided, multiple submitters, no conflicts",Pierpont syndrome; Inborn genetic diseases,VCV002494686
+2446302,NM_024665.7(TBL1XR1):c.289C>G (p.Gln97Glu),Q,97,E,Uncertain significance,"criteria provided, single submitter",not provided,VCV002446302
+2443985,NM_024665.7(TBL1XR1):c.697T>A (p.Trp233Arg),W,233,R,Pathogenic,no assertion criteria provided,"Intellectual developmental disorder, autosomal dominant 41",VCV002443985
+2436981,NM_024665.7(TBL1XR1):c.871A>G (p.Ile291Val),I,291,V,Uncertain significance,"criteria provided, single submitter",not provided,VCV002436981
+2436980,NM_024665.7(TBL1XR1):c.638A>G (p.His213Arg),H,213,R,Uncertain significance,"criteria provided, single submitter",not provided,VCV002436980
+2430948,NM_024665.7(TBL1XR1):c.1538G>A (p.Arg513Gln),R,513,Q,Uncertain significance,"criteria provided, single submitter",not provided,VCV002430948
+2419645,NM_024665.7(TBL1XR1):c.1150G>T (p.Val384Phe),V,384,F,Uncertain significance,"criteria provided, multiple submitters, no conflicts",TBL1XR1-related disorder; Inborn genetic diseases; Pierpont syndrome; not provided,VCV002419645
+2329611,NM_024665.7(TBL1XR1):c.436A>G (p.Thr146Ala),T,146,A,Uncertain significance,"criteria provided, single submitter",Inborn genetic diseases,VCV002329611
+2200612,NM_024665.7(TBL1XR1):c.355A>G (p.Ser119Gly),S,119,G,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002200612
+2151345,NM_024665.7(TBL1XR1):c.619A>G (p.Thr207Ala),T,207,A,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002151345
+2133764,NM_024665.7(TBL1XR1):c.1171A>G (p.Asn391Asp),N,391,D,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002133764
+2133217,NM_024665.7(TBL1XR1):c.307C>G (p.Leu103Val),L,103,V,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002133217
+2124963,NM_024665.7(TBL1XR1):c.704G>A (p.Ser235Asn),S,235,N,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002124963
+2118460,NM_024665.7(TBL1XR1):c.1240A>C (p.Met414Leu),M,414,L,Uncertain significance,"criteria provided, multiple submitters, no conflicts",Pierpont syndrome; Inborn genetic diseases,VCV002118460
+2115401,NM_024665.7(TBL1XR1):c.1290C>A (p.Asp430Glu),D,430,E,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002115401
+2106130,NM_024665.7(TBL1XR1):c.1417A>G (p.Thr473Ala),T,473,A,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002106130
+2105778,NM_024665.7(TBL1XR1):c.724A>G (p.Thr242Ala),T,242,A,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002105778
+2105770,NM_024665.7(TBL1XR1):c.818A>G (p.Lys273Arg),K,273,R,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002105770
+2101009,NM_024665.7(TBL1XR1):c.827A>G (p.Lys276Arg),K,276,R,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002101009
+2081079,NM_024665.7(TBL1XR1):c.1085A>G (p.Asn362Ser),N,362,S,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002081079
+2077164,NM_024665.7(TBL1XR1):c.1219A>G (p.Asn407Asp),N,407,D,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV002077164
+2061380,NM_024665.7(TBL1XR1):c.1537C>T (p.Arg513Trp),R,513,W,Uncertain significance,"criteria provided, multiple submitters, no conflicts",Pierpont syndrome; not specified; not provided,VCV002061380
+1971391,NM_024665.7(TBL1XR1):c.1364G>A (p.Arg455Lys),R,455,K,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001971391
+1929355,NM_024665.7(TBL1XR1):c.977G>A (p.Ser326Asn),S,326,N,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications","Pierpont syndrome; Intellectual developmental disorder, autosomal dominant 41; Pierpont syndrome",VCV001929355
+1902761,NM_024665.7(TBL1XR1):c.350C>T (p.Ala117Val),A,117,V,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001902761
+1810637,NM_024665.7(TBL1XR1):c.1169A>G (p.His390Arg),H,390,R,Uncertain significance,"criteria provided, single submitter",not provided,VCV001810637
+1805580,NM_024665.7(TBL1XR1):c.1007T>C (p.Leu336Ser),L,336,S,Uncertain significance,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41",VCV001805580
+1805524,NM_024665.7(TBL1XR1):c.472C>A (p.Pro158Thr),P,158,T,Uncertain significance,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41",VCV001805524
+1804067,NM_024665.7(TBL1XR1):c.524G>A (p.Cys175Tyr),C,175,Y,Likely pathogenic,"criteria provided, multiple submitters, no conflicts","TBL1XR1-related disorder; Intellectual developmental disorder, autosomal dominant 41",VCV001804067
+1802079,NM_024665.7(TBL1XR1):c.1258T>G (p.Phe420Val),F,420,V,Uncertain significance,"criteria provided, single submitter",not provided,VCV001802079
+1723667,NM_024665.7(TBL1XR1):c.1108G>C (p.Asp370His),D,370,H,Pathogenic,"criteria provided, single submitter",not provided,VCV001723667
+1723654,NM_024665.7(TBL1XR1):c.278A>T (p.Gln93Leu),Q,93,L,Uncertain significance,"criteria provided, multiple submitters, no conflicts",Pierpont syndrome; not provided,VCV001723654
+1721158,NM_024665.7(TBL1XR1):c.241C>G (p.Leu81Val),L,81,V,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001721158
+1714096,NM_024665.7(TBL1XR1):c.1225C>A (p.Pro409Thr),P,409,T,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001714096
+1708492,NM_024665.7(TBL1XR1):c.937G>A (p.Asp313Asn),D,313,N,Likely pathogenic,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41; Pierpont syndrome",VCV001708492
+1703940,NM_024665.7(TBL1XR1):c.671G>A (p.Ser224Asn),S,224,N,Uncertain significance,"criteria provided, single submitter",not provided,VCV001703940
+1703320,NM_024665.7(TBL1XR1):c.527C>G (p.Ala176Gly),A,176,G,Uncertain significance,"criteria provided, single submitter",not provided,VCV001703320
+1700377,NM_024665.7(TBL1XR1):c.637C>G (p.His213Asp),H,213,D,Uncertain significance,"criteria provided, single submitter",not provided,VCV001700377
+1699151,NM_024665.7(TBL1XR1):c.970T>G (p.Ser324Ala),S,324,A,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications","Intellectual developmental disorder, autosomal dominant 41",VCV001699151
+1698509,NM_024665.7(TBL1XR1):c.356G>C (p.Ser119Thr),S,119,T,Uncertain significance,"criteria provided, multiple submitters, no conflicts",Pierpont syndrome; not specified,VCV001698509
+1695586,NM_024665.7(TBL1XR1):c.328G>C (p.Ala110Pro),A,110,P,Uncertain significance,"criteria provided, single submitter",not provided,VCV001695586
+1686654,NM_024665.7(TBL1XR1):c.187G>A (p.Glu63Lys),E,63,K,Likely pathogenic,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41",VCV001686654
+1686249,NM_024665.7(TBL1XR1):c.1340G>A (p.Ser447Asn),S,447,N,Pathogenic,"criteria provided, single submitter",Pierpont syndrome,VCV001686249
+1679792,NM_024665.7(TBL1XR1):c.756G>T (p.Trp252Cys),W,252,C,Uncertain significance,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41",VCV001679792
+1678678,NM_024665.7(TBL1XR1):c.119A>G (p.Asn40Ser),N,40,S,Uncertain significance,"criteria provided, multiple submitters, no conflicts",Pierpont syndrome; not provided,VCV001678678
+1520981,NM_024665.7(TBL1XR1):c.303T>G (p.Asp101Glu),D,101,E,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001520981
+1503042,NM_024665.7(TBL1XR1):c.490G>C (p.Val164Leu),V,164,L,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001503042
+1477821,NM_024665.7(TBL1XR1):c.122G>A (p.Gly41Asp),G,41,D,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001477821
+1477010,NM_024665.7(TBL1XR1):c.1523G>A (p.Cys508Tyr),C,508,Y,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001477010
+1468887,NM_024665.7(TBL1XR1):c.1151T>C (p.Val384Ala),V,384,A,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001468887
+1468034,NM_024665.7(TBL1XR1):c.413C>G (p.Ala138Gly),A,138,G,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001468034
+1434301,NM_024665.7(TBL1XR1):c.113A>G (p.Asn38Ser),N,38,S,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001434301
+1432291,NM_024665.7(TBL1XR1):c.787G>A (p.Gly263Arg),G,263,R,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001432291
+1413930,NM_024665.7(TBL1XR1):c.283A>G (p.Arg95Gly),R,95,G,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001413930
+1413829,NM_024665.7(TBL1XR1):c.1301G>A (p.Cys434Tyr),C,434,Y,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001413829
+1403806,NM_024665.7(TBL1XR1):c.961A>G (p.Thr321Ala),T,321,A,Uncertain significance,"criteria provided, multiple submitters, no conflicts",not specified; Pierpont syndrome; Cleft lip/palate; Inborn genetic diseases,VCV001403806
+1402791,NM_024665.7(TBL1XR1):c.38A>G (p.Tyr13Cys),Y,13,C,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001402791
+1401712,NM_024665.7(TBL1XR1):c.478A>C (p.Asn160His),N,160,H,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001401712
+1396467,NM_024665.7(TBL1XR1):c.259G>A (p.Val87Ile),V,87,I,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001396467
+1388662,NM_024665.7(TBL1XR1):c.1160T>C (p.Leu387Ser),L,387,S,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001388662
+1385699,NM_024665.7(TBL1XR1):c.1182T>G (p.Ile394Met),I,394,M,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",not provided; Pierpont syndrome,VCV001385699
+1378869,NM_024665.7(TBL1XR1):c.308T>C (p.Leu103Pro),L,103,P,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001378869
+1362446,NM_024665.7(TBL1XR1):c.1097C>T (p.Ser366Phe),S,366,F,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001362446
+1361535,NM_024665.7(TBL1XR1):c.1225C>G (p.Pro409Ala),P,409,A,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001361535
+1360758,NM_024665.7(TBL1XR1):c.205G>T (p.Asp69Tyr),D,69,Y,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001360758
+1356241,NM_024665.7(TBL1XR1):c.712A>C (p.Thr238Pro),T,238,P,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001356241
+1352047,NM_024665.7(TBL1XR1):c.1125A>G (p.Ile375Met),I,375,M,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001352047
+1343406,NM_024665.7(TBL1XR1):c.851C>G (p.Ala284Gly),A,284,G,not provided,no classification provided,Neurodevelopmental disorder,VCV001343406
+1335547,NM_024665.7(TBL1XR1):c.1481C>T (p.Ala494Val),A,494,V,Uncertain significance,"criteria provided, single submitter",not provided,VCV001335547
+1333317,NM_024665.7(TBL1XR1):c.1270G>A (p.Val424Ile),V,424,I,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001333317
+1329758,NM_024665.7(TBL1XR1):c.295T>A (p.Tyr99Asn),Y,99,N,Uncertain significance,"criteria provided, single submitter",not provided,VCV001329758
+1320803,NM_024665.7(TBL1XR1):c.316C>A (p.Gln106Lys),Q,106,K,Uncertain significance,"criteria provided, single submitter",not provided,VCV001320803
+1315240,NM_024665.7(TBL1XR1):c.295T>C (p.Tyr99His),Y,99,H,Uncertain significance,"criteria provided, multiple submitters, no conflicts",not provided; TBL1XR1-related disorder,VCV001315240
+1312264,NM_024665.7(TBL1XR1):c.800G>T (p.Gly267Val),G,267,V,Likely pathogenic,"criteria provided, single submitter",not provided,VCV001312264
+1311325,NM_024665.7(TBL1XR1):c.1035C>A (p.Phe345Leu),F,345,L,Uncertain significance,"criteria provided, single submitter",not provided,VCV001311325
+1310592,NM_024665.7(TBL1XR1):c.473C>T (p.Pro158Leu),P,158,L,Uncertain significance,"criteria provided, single submitter",not provided,VCV001310592
+1310066,NM_024665.7(TBL1XR1):c.227G>A (p.Arg76Gln),R,76,Q,Uncertain significance,"criteria provided, single submitter",not provided,VCV001310066
+1309317,NM_024665.7(TBL1XR1):c.1408A>G (p.Asn470Asp),N,470,D,Uncertain significance,"criteria provided, single submitter",not provided,VCV001309317
+1308424,NM_024665.7(TBL1XR1):c.1222A>G (p.Asn408Asp),N,408,D,Uncertain significance,"criteria provided, single submitter",not provided,VCV001308424
+1306433,NM_024665.7(TBL1XR1):c.772C>G (p.Leu258Val),L,258,V,Uncertain significance,"criteria provided, single submitter",not provided,VCV001306433
+1306214,NM_024665.7(TBL1XR1):c.515T>G (p.Val172Gly),V,172,G,Uncertain significance,"criteria provided, single submitter",not provided,VCV001306214
+1304910,NM_024665.7(TBL1XR1):c.1192A>G (p.Lys398Glu),K,398,E,Uncertain significance,"criteria provided, single submitter",not provided,VCV001304910
+1302534,NM_024665.7(TBL1XR1):c.536C>G (p.Pro179Arg),P,179,R,Uncertain significance,"criteria provided, single submitter",not provided,VCV001302534
+1300134,NM_024665.7(TBL1XR1):c.679G>A (p.Asp227Asn),D,227,N,Likely pathogenic,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41; Pierpont syndrome",VCV001300134
+1285586,NM_024665.7(TBL1XR1):c.559G>C (p.Gly187Arg),G,187,R,Uncertain significance,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41; Pierpont syndrome",VCV001285586
+1285415,NM_024665.7(TBL1XR1):c.728G>A (p.Gly243Asp),G,243,D,Likely pathogenic,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41",VCV001285415
+1228378,NM_024665.7(TBL1XR1):c.1453G>A (p.Gly485Arg),G,485,R,Likely pathogenic,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41",VCV001228378
+1220231,NM_024665.7(TBL1XR1):c.1333G>C (p.Val445Leu),V,445,L,Pathogenic,"criteria provided, single submitter",not provided,VCV001220231
+1219740,NM_024665.7(TBL1XR1):c.948G>T (p.Trp316Cys),W,316,C,Uncertain significance,"criteria provided, single submitter",not provided,VCV001219740
+1216723,NM_024665.7(TBL1XR1):c.441T>G (p.Asp147Glu),D,147,E,Uncertain significance,"criteria provided, multiple submitters, no conflicts","not provided; Pierpont syndrome; Intellectual developmental disorder, autosomal dominant 41",VCV001216723
+1203906,NM_024665.7(TBL1XR1):c.1204A>G (p.Thr402Ala),T,402,A,Uncertain significance,"criteria provided, multiple submitters, no conflicts",not provided; Pierpont syndrome,VCV001203906
+1201030,NM_024665.7(TBL1XR1):c.356G>A (p.Ser119Asn),S,119,N,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",not provided; Pierpont syndrome,VCV001201030
+1195243,NM_024665.7(TBL1XR1):c.73G>A (p.Ala25Thr),A,25,T,Uncertain significance,"criteria provided, single submitter",not provided,VCV001195243
+1188842,NM_024665.7(TBL1XR1):c.1378G>A (p.Gly460Ser),G,460,S,Likely pathogenic,no assertion criteria provided,"Intellectual developmental disorder, autosomal dominant 41",VCV001188842
+1176162,NM_024665.7(TBL1XR1):c.1336T>A (p.Tyr446Asn),Y,446,N,Likely pathogenic,"criteria provided, single submitter",not provided,VCV001176162
+1064771,NM_024665.7(TBL1XR1):c.803C>T (p.Pro268Leu),P,268,L,Likely pathogenic,"criteria provided, single submitter",Neurodevelopmental disorder,VCV001064771
+1064006,NM_024665.7(TBL1XR1):c.604A>C (p.Ser202Arg),S,202,R,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001064006
+1028838,NM_024665.7(TBL1XR1):c.1486G>A (p.Asp496Asn),D,496,N,Uncertain significance,"criteria provided, multiple submitters, no conflicts","TBL1XR1-related disorder; Intellectual developmental disorder, autosomal dominant 41",VCV001028838
+1028837,NM_024665.7(TBL1XR1):c.1156G>C (p.Asp386His),D,386,H,Uncertain significance,"criteria provided, multiple submitters, no conflicts","TBL1XR1-related disorder; Intellectual developmental disorder, autosomal dominant 41",VCV001028837
+1020842,NM_024665.7(TBL1XR1):c.1342G>A (p.Val448Ile),V,448,I,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001020842
+1020695,NM_024665.7(TBL1XR1):c.521T>A (p.Ile174Asn),I,174,N,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001020695
+1017393,NM_024665.7(TBL1XR1):c.98A>G (p.His33Arg),H,33,R,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001017393
+1007986,NM_024665.7(TBL1XR1):c.1220A>G (p.Asn407Ser),N,407,S,Likely benign,"criteria provided, multiple submitters, no conflicts",Pierpont syndrome; not specified,VCV001007986
+1007385,NM_024665.7(TBL1XR1):c.1228A>C (p.Asn410His),N,410,H,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV001007385
+996874,NM_024665.7(TBL1XR1):c.40A>G (p.Arg14Gly),R,14,G,Uncertain significance,"criteria provided, multiple submitters, no conflicts","Pierpont syndrome; Intellectual developmental disorder, autosomal dominant 41",VCV000996874
+992834,NM_024665.7(TBL1XR1):c.503A>G (p.His168Arg),H,168,R,Likely pathogenic,"criteria provided, single submitter",not provided,VCV000992834
+988425,NM_024665.7(TBL1XR1):c.1103C>T (p.Ser368Phe),S,368,F,Likely pathogenic,"criteria provided, single submitter",not provided,VCV000988425
+986272,NM_024665.7(TBL1XR1):c.1454G>A (p.Gly485Glu),G,485,E,Uncertain significance,"criteria provided, single submitter",Inborn genetic diseases,VCV000986272
+985764,NM_024665.7(TBL1XR1):c.929C>T (p.Pro310Leu),P,310,L,Uncertain significance,"criteria provided, single submitter",Inborn genetic diseases,VCV000985764
+985131,NM_024665.7(TBL1XR1):c.1373C>A (p.Ala458Glu),A,458,E,Uncertain significance,"criteria provided, single submitter",Inborn genetic diseases,VCV000985131
+981405,NM_024665.7(TBL1XR1):c.920A>G (p.His307Arg),H,307,R,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications","Intellectual developmental disorder, autosomal dominant 41; Intellectual disability; not provided",VCV000981405
+981391,NM_024665.7(TBL1XR1):c.1496G>A (p.Gly499Glu),G,499,E,Likely pathogenic,"criteria provided, single submitter",Intellectual disability,VCV000981391
+978153,NM_024665.7(TBL1XR1):c.997G>A (p.Val333Ile),V,333,I,Uncertain significance,"criteria provided, multiple submitters, no conflicts","Intellectual developmental disorder, autosomal dominant 41; Pierpont syndrome; not provided",VCV000978153
+976267,NM_024665.7(TBL1XR1):c.1172A>G (p.Asn391Ser),N,391,S,Uncertain significance,"criteria provided, multiple submitters, no conflicts",Pierpont syndrome,VCV000976267
+976171,NM_024665.7(TBL1XR1):c.208G>C (p.Gly70Arg),G,70,R,Uncertain significance,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41",VCV000976171
+964722,NM_024665.7(TBL1XR1):c.353C>T (p.Ala118Val),A,118,V,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",not provided; Pierpont syndrome; Inborn genetic diseases; not specified,VCV000964722
+955489,NM_024665.7(TBL1XR1):c.443T>C (p.Met148Thr),M,148,T,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV000955489
+949384,NM_024665.7(TBL1XR1):c.447G>T (p.Met149Ile),M,149,I,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV000949384
+940428,NM_024665.7(TBL1XR1):c.28T>C (p.Phe10Leu),F,10,L,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV000940428
+936037,NM_024665.7(TBL1XR1):c.197T>G (p.Ile66Ser),I,66,S,Uncertain significance,"criteria provided, multiple submitters, no conflicts",Pierpont syndrome; not provided,VCV000936037
+917885,NM_024665.7(TBL1XR1):c.710G>A (p.Gly237Asp),G,237,D,Likely pathogenic,"criteria provided, single submitter",Pierpont syndrome,VCV000917885
+916473,NM_024665.7(TBL1XR1):c.662A>G (p.Asp221Gly),D,221,G,Uncertain significance,"criteria provided, single submitter",not provided,VCV000916473
+863350,NM_024665.7(TBL1XR1):c.232A>G (p.Ile78Val),I,78,V,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV000863350
+861996,NM_024665.7(TBL1XR1):c.700A>G (p.Asn234Asp),N,234,D,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV000861996
+850719,NM_024665.7(TBL1XR1):c.353C>A (p.Ala118Asp),A,118,D,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV000850719
+842022,NM_024665.7(TBL1XR1):c.514G>C (p.Val172Leu),V,172,L,Likely pathogenic,"criteria provided, single submitter",Pierpont syndrome,VCV000842022
+809565,NM_024665.7(TBL1XR1):c.139G>A (p.Ala47Thr),A,47,T,Uncertain significance,"criteria provided, multiple submitters, no conflicts",Pierpont syndrome; not provided,VCV000809565
+807509,NM_024665.7(TBL1XR1):c.799G>T (p.Gly267Cys),G,267,C,Pathogenic,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41",VCV000807509
+805624,NM_024665.7(TBL1XR1):c.1174A>G (p.Lys392Glu),K,392,E,Uncertain significance,"criteria provided, multiple submitters, no conflicts",not provided,VCV000805624
+802021,NM_024665.7(TBL1XR1):c.1100G>T (p.Cys367Phe),C,367,F,Likely pathogenic,"criteria provided, single submitter",Pierpont syndrome,VCV000802021
+802020,NM_024665.7(TBL1XR1):c.1184A>G (p.Tyr395Cys),Y,395,C,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",Pierpont syndrome; not provided,VCV000802020
+666259,NM_024665.7(TBL1XR1):c.1043A>G (p.His348Arg),H,348,R,Likely pathogenic,"criteria provided, multiple submitters, no conflicts","Intellectual developmental disorder, autosomal dominant 41; See cases",VCV000666259
+666258,NM_024665.7(TBL1XR1):c.1000T>C (p.Cys334Arg),C,334,R,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts","Pierpont syndrome; Intellectual developmental disorder, autosomal dominant 41",VCV000666258
+658205,NM_024665.7(TBL1XR1):c.542G>A (p.Ser181Asn),S,181,N,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV000658205
+656204,NM_024665.7(TBL1XR1):c.1217C>G (p.Thr406Ser),T,406,S,Uncertain significance,"criteria provided, multiple submitters, no conflicts",Pierpont syndrome; Inborn genetic diseases,VCV000656204
+652238,NM_024665.7(TBL1XR1):c.17A>G (p.Asp6Gly),D,6,G,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV000652238
+650025,NM_024665.7(TBL1XR1):c.1246G>A (p.Ala416Thr),A,416,T,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV000650025
+633507,NM_024665.7(TBL1XR1):c.517T>C (p.Phe173Leu),F,173,L,Likely pathogenic,"criteria provided, single submitter",not provided,VCV000633507
+627550,NM_024665.7(TBL1XR1):c.1336T>C (p.Tyr446His),Y,446,H,Likely pathogenic,"criteria provided, single submitter","Intellectual developmental disorder, autosomal dominant 41",VCV000627550
+626177,NM_024665.7(TBL1XR1):c.343G>A (p.Ala115Thr),A,115,T,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications","Pierpont syndrome; Inborn genetic diseases; not provided; Pierpont syndrome; Intellectual developmental disorder, autosomal dominant 41; not specified",VCV000626177
+590051,NM_024665.7(TBL1XR1):c.1291C>G (p.Arg431Gly),R,431,G,Uncertain significance,"criteria provided, multiple submitters, no conflicts",Inborn genetic diseases; Pierpont syndrome,VCV000590051
+589860,NM_024665.7(TBL1XR1):c.1145A>G (p.Asn382Ser),N,382,S,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",Pierpont syndrome; Inborn genetic diseases,VCV000589860
+586782,NM_024665.7(TBL1XR1):c.1418C>T (p.Thr473Ile),T,473,I,Uncertain significance,"criteria provided, multiple submitters, no conflicts",Pierpont syndrome; not provided,VCV000586782
+582829,NM_024665.7(TBL1XR1):c.341C>T (p.Ala114Val),A,114,V,Uncertain significance,"criteria provided, single submitter",Pierpont syndrome,VCV000582829
+571087,NM_024665.7(TBL1XR1):c.323C>T (p.Ala108Val),A,108,V,Uncertain significance,"criteria provided, multiple submitters, no conflicts",not provided; Inborn genetic diseases; Pierpont syndrome,VCV000571087
+569007,NM_024665.7(TBL1XR1):c.1387G>A (p.Asp463Asn),D,463,N,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",Pierpont syndrome,VCV000569007
+559571,NM_024665.7(TBL1XR1):c.1336T>G (p.Tyr446Asp),Y,446,D,Pathogenic,"criteria provided, single submitter",not provided,VCV000559571
+546174,NM_024665.7(TBL1XR1):c.926C>T (p.Ala309Val),A,309,V,Likely pathogenic,"criteria provided, single submitter",not provided,VCV000546174
+545441,NM_024665.7(TBL1XR1):c.974G>A (p.Cys325Tyr),C,325,Y,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts","Intellectual developmental disorder, autosomal dominant 41; not provided",VCV000545441
+536409,NM_024665.7(TBL1XR1):c.1235A>G (p.Asn412Ser),N,412,S,Uncertain significance,"criteria provided, multiple submitters, no conflicts","Pierpont syndrome; Pierpont syndrome; Intellectual developmental disorder, autosomal dominant 41",VCV000536409
+521890,NM_024665.7(TBL1XR1):c.1341T>G (p.Ser447Arg),S,447,R,Likely pathogenic,"criteria provided, single submitter",Inborn genetic diseases,VCV000521890
+521844,NM_024665.7(TBL1XR1):c.130G>A (p.Val44Ile),V,44,I,Uncertain significance,"criteria provided, multiple submitters, no conflicts",not specified; not provided; Pierpont syndrome; Inborn genetic diseases,VCV000521844
+521292,NM_024665.7(TBL1XR1):c.991A>T (p.Ile331Phe),I,331,F,Likely pathogenic,"criteria provided, single submitter",Inborn genetic diseases,VCV000521292
+521029,NM_024665.7(TBL1XR1):c.689C>T (p.Ser230Phe),S,230,F,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts","not provided; Pierpont syndrome; Intellectual developmental disorder, autosomal dominant 41",VCV000521029
+468536,NM_024665.7(TBL1XR1):c.346G>T (p.Ala116Ser),A,116,S,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",not provided; not specified; Pierpont syndrome; Inborn genetic diseases,VCV000468536
+450828,NM_024665.7(TBL1XR1):c.1256C>T (p.Ser419Phe),S,419,F,Uncertain significance,"criteria provided, single submitter",not provided,VCV000450828
+450269,NM_024665.7(TBL1XR1):c.497G>T (p.Arg166Leu),R,166,L,Likely pathogenic,"criteria provided, single submitter",not provided,VCV000450269
+445776,NM_024665.7(TBL1XR1):c.1424C>T (p.Ala475Val),A,475,V,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",Pierpont syndrome; Inborn genetic diseases; not provided,VCV000445776
+432185,NM_024665.7(TBL1XR1):c.1109A>G (p.Asp370Gly),D,370,G,Likely pathogenic,"criteria provided, single submitter",not provided,VCV000432185
+431083,NM_024665.7(TBL1XR1):c.977G>T (p.Ser326Ile),S,326,I,Likely pathogenic,no assertion criteria provided,"Intellectual developmental disorder, autosomal dominant 41",VCV000431083
+426833,NM_024665.7(TBL1XR1):c.947G>C (p.Trp316Ser),W,316,S,Uncertain significance,"criteria provided, single submitter",not provided,VCV000426833
+423486,NM_024665.7(TBL1XR1):c.1492G>A (p.Val498Ile),V,498,I,Uncertain significance,"criteria provided, single submitter",not provided,VCV000423486
+422143,NM_024665.7(TBL1XR1):c.1126T>C (p.Trp376Arg),W,376,R,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",not provided; Pierpont syndrome,VCV000422143
+422081,NM_024665.7(TBL1XR1):c.754T>C (p.Trp252Arg),W,252,R,Pathogenic,"criteria provided, single submitter",not provided,VCV000422081
+421408,NM_024665.7(TBL1XR1):c.857T>G (p.Val286Gly),V,286,G,Pathogenic,"criteria provided, single submitter",not provided,VCV000421408
+392060,NM_024665.7(TBL1XR1):c.987G>A (p.Met329Ile),M,329,I,Pathogenic,"criteria provided, single submitter",not provided,VCV000392060
+372904,NM_024665.7(TBL1XR1):c.248T>A (p.Leu83Gln),L,83,Q,Likely pathogenic,"criteria provided, single submitter",not provided,VCV000372904
+372701,NM_024665.7(TBL1XR1):c.1108G>A (p.Asp370Asn),D,370,N,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts","Pierpont syndrome; Inborn genetic diseases; Intellectual disability; not provided; Intellectual developmental disorder, autosomal dominant 41",VCV000372701
+252742,NM_024665.7(TBL1XR1):c.86G>A (p.Gly29Asp),G,29,D,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications","TBL1XR1-related neurodevelopmental disorders, including Pierpont syndrome; not specified",VCV000252742
+225874,NM_024665.7(TBL1XR1):c.1337A>G (p.Tyr446Cys),Y,446,C,Pathogenic,"criteria provided, multiple submitters, no conflicts",not provided; TBL1XR1-related disorder; Pierpont syndrome,VCV000225874
+225873,NM_024665.7(TBL1XR1):c.734A>G (p.Tyr245Cys),Y,245,C,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts","Intellectual developmental disorder, autosomal dominant 41; Pierpont syndrome; Pierpont syndrome; not provided",VCV000225873
+225871,NM_024665.7(TBL1XR1):c.845T>C (p.Leu282Pro),L,282,P,Likely pathogenic,"criteria provided, single submitter",TBL1XR1-related neurodevelopmental disorder,VCV000225871
+191371,NM_024665.7(TBL1XR1):c.209G>A (p.Gly70Asp),G,70,D,Likely pathogenic,"criteria provided, single submitter",not provided,VCV000191371

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Makale listesi, tam metin XML ve PDF'ler (telif / boyut nedeniyle repo disinda tutulur)
+literature/
+
+# Buyuk ham deneysel arsiv ve western blot gorselleri
+data/raw/natcomm2026_sourcedata/
