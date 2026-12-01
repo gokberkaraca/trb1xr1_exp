@@ -82,6 +82,7 @@ def variant_table(res):
     plp = cv[cls.str.contains("athogenic") & ~cls.str.contains("Conflict")].assign(group="PLP")
     vus = cv[cls.eq("Uncertain significance")].assign(group="VUS")
     gn = pd.read_csv(RAW / "gnomad_v4_missense.csv")
+    gn = gn[gn.ac >= 1]  # AC=0 siteleri (hic alel sayilmamis) kontrol grubunu kirletir; cikarilir
     key = lambda d: d.wt + d.pos.astype(str) + d.mut
     gn = gn[~key(gn).isin(set(key(plp)))].assign(group="gnomAD")
     cols = ["wt", "pos", "mut", "group"]

@@ -1,21 +1,21 @@
 === Grup sayilari ===
 group
-gnomAD    563
+gnomAD    281
 VUS       203
 PLP        73
 
 === Bolgesel zenginlesme (Fisher) ===
-WD40 tekrarlari icinde             PLP 67/73 (92%)   gnomAD 387/563 (69%)   OR=5.08  p=1.3e-05
-LisH / F-box-like                  PLP 5/73 (7%)   gnomAD 82/563 (15%)   OR=0.43  p=7.2e-02
-Gomulu (RSA < 0.2)                 PLP 53/73 (73%)   gnomAD 227/563 (40%)   OR=3.92  p=2.8e-07
-MeCP2 arayuzu (5NAF, <=4.5 A)      PLP 14/73 (19%)   gnomAD 11/563 (2%)   OR=11.91  p=3.4e-08
+WD40 tekrarlari icinde             PLP 67/73 (92%)   gnomAD 170/281 (60%)   OR=7.29  p=5.9e-08
+LisH / F-box-like                  PLP 5/73 (7%)   gnomAD 26/281 (9%)   OR=0.72  p=6.5e-01
+Gomulu (RSA < 0.2)                 PLP 53/73 (73%)   gnomAD 85/281 (30%)   OR=6.11  p=6.8e-11
+MeCP2 arayuzu (5NAF, <=4.5 A)      PLP 14/73 (19%)   gnomAD 2/281 (1%)   OR=33.10  p=7.3e-09
 
 === Tekil ozelliklerin ayirt edicilik gucu (PLP vs gnomAD, AUC) ===
-AlphaMissense                  AUC=0.895  p=4.7e-28
-pLDDT (AlphaFold guveni)       AUC=0.631  p=2.8e-04
-Gomuluk (1 - RSA)              AUC=0.727  p=2.6e-10
-MeCP2'ye yakinlik              AUC=0.846  p=9.1e-20
-Yapisal skor (egitimsiz)       AUC=0.786  p=1.6e-15
+AlphaMissense                  AUC=0.961  p=7.5e-34
+pLDDT (AlphaFold guveni)       AUC=0.715  p=1.5e-08
+Gomuluk (1 - RSA)              AUC=0.794  p=8.7e-15
+MeCP2'ye yakinlik              AUC=0.914  p=2.2e-23
+Yapisal skor (egitimsiz)       AUC=0.847  p=6.9e-20
 AlphaMissense vs gnomAD AC>=5 (n=31) AUC=0.977
 
 === VUS onceliklendirme ===

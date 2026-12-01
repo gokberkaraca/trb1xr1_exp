@@ -28,12 +28,12 @@ figures/           şekiller
 **Bizim özgün katkımız:** (i) Pierpont ve Pierpont dışı tabloların yapısal ayrımı, (ii) tüm varyantlar için deneysel veriyle kalibre edilmiş hesaplamalı sınıflandırma, (iii) ANKRD11 arayüzünün modellenmesi.
 
 ## Bulgular (ön sonuç)
-**Patojenik ve popülasyon varyantlarının karşılaştırması** (`data/processed/stats.txt`)
-| | P/LP (n=73) | gnomAD (n=563) | |
+**Patojenik ve popülasyon varyantlarının karşılaştırması** (`data/processed/stats.txt`, gnomAD `AC≥1`)
+| | P/LP (n=73) | gnomAD AC≥1 (n=281) | |
 |---|---|---|---|
-| MeCP2/SETD5 arayüzünde | %19 | %2 | OR 11.9, p=3e-8 |
-| Gömülü | %73 | %40 | OR 3.9, p=3e-7 |
-| AlphaMissense | | | AUC 0.90 |
+| MeCP2/SETD5 arayüzünde | %19 | %1 | OR 33.1, p=7e-9 |
+| Gömülü | %73 | %30 | OR 6.1, p=7e-11 |
+| AlphaMissense | | | AUC 0.96 |
 
 **Pierpont ve Pierpont dışı varyantlar** (literatürden 35 missense varyant, keşif amaçlı)
 - Pierpont varyantları MeCP2/SETD5 yüzeyine daha yakın: medyan 10.8 Å, Pierpont dışında 13.4 Å (p=0.037). Yalnızca birincil olgu raporlarıyla da sonuç değişmiyor (n=5 ve 16, p=0.023).
@@ -44,7 +44,7 @@ figures/           şekiller
 **Deneysel bağlanma verisi** (Nat Commun 2026 Source Data, batch bazlı özetleme, `scripts/05_natcomm_validation.py`, `figures/fig3_natcomm_binding.png`)
 - 18 WD40 mutantı iki net gruba ayrılıyor:
   - **Global kayıp:** L282P, D370N, S417R, S459R, G460D. SETD5 ve MeCP2 bağlanması %5'in altında. 5'i de gömülü (4'ünde RSA=0.00, D370N'de 0.14; medyan 0.00 vs diğerlerinde 0.17, p=0.017). Katlanma/stabilite veya ekspresyon kaybı düşündürüyor (uncropped western input bantlarıyla doğrulanacak) ve haployetmezlik ile uyumlu.
-  - **Seçici MeCP2 kaybı:** F270L, Y395C, Y446C, Y446D (batch bazlı ortalamayla; D369E kısmi kayıp). SETD5 bağlanması korunuyor, hatta artıyor; MeCP2 bağlanması düşüyor. Bu mutantlar arayüzde.
+  - **Seçici MeCP2 kaybı:** F270L, Y395C, Y446C (çekirdek grup) ve sınırda Y446D (batch ortalaması 0.41, ham ortalama 0.52; eşik 0.50; D369E kısmi kayıp). SETD5 bağlanması korunuyor, hatta artıyor; MeCP2 bağlanması düşüyor. Bu mutantlar arayüzde.
 - **Pierpont varyantlarında (Y446C, Y446D) protein katlanıyor ve SETD5'e bağlanıyor**, MeCP2 bağlanması ise azalıyor. Bu, dominant-negatif hipoteziyle uyumlu: mutant protein kompleksin içine girebiliyor.
 - **Bu profil Pierpont için yeterli değil.** Y395C aynı profile sahip ama hasta Pierpont değil.
 - **SETD5 ve MeCP2 aynı yüzeye bağlanıyor, ama ayak izleri farklı:** F270L SETD5'i artırırken MeCP2'yi kaybediyor. Yani SETD5 arayüzü ayrıca modellenmeye değer.

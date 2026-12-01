@@ -26,7 +26,7 @@ FIG = ROOT / "figures"
 
 
 def parse_block(df, title):
-    """'title' satirindan sonraki blokta 'Normalized' basligindan sonraki sutunlari batch bazinda okur."""
+    """'title' satirindan sonraki blokta 'Normalized' sutunlarini hem ham hem batch bazinda okur."""
     start = df.index[df[0].astype(str).str.strip().str.upper() == title.upper()][0]
     hdr = df.loc[start + 1]
     ncol = [c for c in df.columns if str(hdr[c]).strip() == "Normalized"][0]
@@ -38,9 +38,10 @@ def parse_block(df, title):
         assert str(df.loc[r, ncol - 1]).strip() == str(df.loc[r, 0]).strip(), (title, r)
         vals = pd.to_numeric(df.loc[r, ncol:], errors="coerce").values
         t = pd.DataFrame({"batch": batches, "val": vals}).dropna(subset=["val"])
-        # Teknik tekrarlari once ayni batch icinde ortala, sonra bagimsiz batch'ler arasinda ozetle
+        # Fig. 1f legendine gore her sutun bagimsiz transfeksiyon; ancak WT normalizasyonu batch icinde
+        # yapildigindan hem ham ortalama hem de once batch ici sonra batch'ler arasi ortalama tutulur.
         bmeans = t.groupby("batch", sort=False)["val"].mean().values
-        rows[str(df.loc[r, 0]).strip()] = (bmeans, len(t))
+        rows[str(df.loc[r, 0]).strip()] = (bmeans, t["val"].values)
         r += 1
     return rows
 
@@ -51,11 +52,13 @@ def load():
     for sheet, blocks in [("Fig 1d", ["ANKRD11", "MECP2"]), ("Fig 1f", ["SETD5", "MeCP2"])]:
         df = pd.read_excel(x, sheet, header=None)
         for b in blocks:
-            for mut, (v, n_rep) in parse_block(df, b).items():
+            for mut, (bm, raw) in parse_block(df, b).items():
                 out.append({"variant": mut, "partner": b.upper().replace("MECP2", "MeCP2"),
-                            "sheet": sheet, "mean": float(np.mean(v)),
-                            "sd": float(np.std(v, ddof=1)) if len(v) > 1 else np.nan,
-                            "median": float(np.median(v)), "n": len(v), "n_rep": n_rep})
+                            "sheet": sheet, "mean": float(np.mean(bm)),
+                            "raw_mean": float(np.mean(raw)),
+                            "min": float(np.min(bm)), "max": float(np.max(bm)),
+                            "sd": float(np.std(bm, ddof=1)) if len(bm) > 1 else np.nan,
+                            "median": float(np.median(bm)), "n": len(bm), "n_rep": len(raw)})
     long = pd.DataFrame(out)
     # MeCP2 iki sayfada da var: Fig 1f daha cok tekrar iceriyor ve N-uc mutantlarini da kapsiyor
     long = long[~((long.partner == "MeCP2") & (long.sheet == "Fig 1d"))]
@@ -64,7 +67,8 @@ def load():
 
 def main():
     long = load()
-    wide = long.pivot(index="variant", columns="partner", values=["mean", "sd", "n", "n_rep"])
+    wide = long.pivot(index="variant", columns="partner",
+                      values=["mean", "raw_mean", "min", "max", "sd", "n", "n_rep"])
     wide.columns = [f"{p}_{s}" for s, p in wide.columns]
     wide = wide.reset_index()
     wide = wide[wide.variant != "WT"]
@@ -137,8 +141,10 @@ def main():
     fig, ax = plt.subplots(figsize=(6.4, 5.6), dpi=200)
     for k, (c, m) in sty.items():
         s = w[w.phenotype == k]
-        ax.errorbar(s.SETD5_mean, s.MeCP2_mean, xerr=s.SETD5_sd, yerr=s.MeCP2_sd, fmt="none",
-                    ecolor=c, alpha=0.35, lw=1)
+        # Log eksende dogrusal SD yerine her mutantin batch ortalamalari araligi (min-max) cizilir
+        for _, r in s.iterrows():
+            ax.plot([r.SETD5_min, r.SETD5_max], [r.MeCP2_mean, r.MeCP2_mean], color=c, alpha=0.35, lw=1.2)
+            ax.plot([r.SETD5_mean, r.SETD5_mean], [r.MeCP2_min, r.MeCP2_max], color=c, alpha=0.35, lw=1.2)
         ax.scatter(s.SETD5_mean, s.MeCP2_mean, c=c, marker=m, s=60, edgecolor="#fcfcfb",
                    linewidth=1.5, label=f"{k} (n={len(s)})", zorder=3)
     off = {"A311P": (-34, 4), "H441R": (6, -10), "T321S": (-12, 8), "P444R": (-36, 4),

@@ -70,12 +70,14 @@ log(f"AlphaMissense vs gnomAD AC>=5 (n={len(common)}) AUC={a:.3f}")
 
 # --- VUS onceliklendirme ---
 q = vus.copy()
+gn_ac = gn.set_index("variant")["ac"].to_dict()
+q["gnomad_ac"] = q.variant.map(gn_ac).fillna(0).astype(int)
 q["flag_am"] = q.am_class.eq("LPath")
 q["flag_struct"] = q.buried | q.mecp2_interface
 q["flag_wd40_conf"] = q.in_wd40 & (q.plddt >= 90)
 q["n_flags"] = q[["flag_am", "flag_struct", "flag_wd40_conf"]].sum(axis=1)
 q = q.sort_values(["n_flags", "am_pathogenicity"], ascending=False)
-q[["variant", "domain", "am_pathogenicity", "am_class", "rsa", "plddt", "mecp2_interface",
+q[["variant", "domain", "am_pathogenicity", "am_class", "gnomad_ac", "rsa", "plddt", "mecp2_interface",
    "dist_mecp2", "n_flags", "traits"]].to_csv(P / "vus_prioritized.csv", index=False)
 log("\n=== VUS onceliklendirme ===")
 log(f"Toplam VUS: {len(q)};  3/3 bayrak: {(q.n_flags == 3).sum()};  AlphaMissense LPath: {q.flag_am.sum()};"

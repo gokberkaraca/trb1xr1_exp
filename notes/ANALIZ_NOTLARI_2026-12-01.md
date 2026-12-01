@@ -1,6 +1,6 @@
-# Bağımsız yöntem incelemesi (2026-12-01)
+# Bağımsız yöntem incelemesi ve güncellemeler (2026-12-01)
 
-Bu not, mevcut pipeline'ın (01→05) dosyalara dokunulmadan yapılan bir incelemesidir. Hiçbir script veya veri değiştirilmedi. Kontrol scriptleri proje dışında (Antigravity scratch klasörü) çalıştırıldı.
+İlk inceleme (§1–7) dosyalara dokunulmadan yapılmış, ardından çapraz inceleme bulgularıyla birlikte §8 ve düzeltmeler uygulanmıştır.
 
 ## Genel değerlendirme
 - Yaklaşım doğru yönde ve şeffaf: eğitimsiz yapısal skor, referans aminoasit kontrolü, kör tahminler (pre-registration), sınırlılıklar README'de yazılı.
@@ -45,8 +45,8 @@ Bu not, mevcut pipeline'ın (01→05) dosyalara dokunulmadan yapılan bir incele
 |---|---|---|
 | MeCP2 arayüzü, tüm protein | 11.9 | 3e-8 |
 | MeCP2 arayüzü, yalnızca 5NAF'ta çözülmüş bölge (155–514) | 8.96 | 8e-7 |
-| **MeCP2 arayüzü, yalnızca AlphaMissense LPath (>0.564) içinde** | **5.0** | **2e-4** |
-| Gömülü, yalnızca AlphaMissense LPath içinde | 1.2 | 0.63 (anlamsız) |
+| **MeCP2 arayüzü, yalnızca AlphaMissense LPath (>0.564) içinde (5NAF 155–514)** | **5.0** | **2e-4** |
+| Gömülü, yalnızca AlphaMissense LPath içinde (5NAF 155–514) | 1.2 | 0.63 (anlamsız) |
 | Gömülü, arayüz dışı (155–514) | 6.8 | 3e-7 |
 
 - Gömülülük AlphaMissense'in zaten yakaladığı bir bilgi. **Arayüz bilgisi ise ondan bağımsız ek kanıt sağlıyor.**
@@ -73,5 +73,6 @@ Bu not, mevcut pipeline'ın (01→05) dosyalara dokunulmadan yapılan bir incele
 - **z-skor ölçeği:** Bölüm C'de `z_ros` ve `z_tm` artık her iki yöntemde de hesaplanan **ortak varyant kümesi** üzerinden standardize ediliyor.
 - **PyRosetta `fork`/kısıtlama/SD:** `init_worker()` içine `os.getpid()` tabanlı RNG seed eklendi; `_minimize_shell` koordinat kısıtlamasıyla (`coordinate_constraint=1.0`) çalışıyor; `ddg_stab_sd` ve `ddg_bind_sd` WT+mutant kombine SD olarak düzeltildi.
 - **Boltz-2 hedefleri:** Bölüm D'ye asıl özgün hedefler eklendi: `ANKRD11_Nterm_1to1`, `ANKRD11_Nterm_2to1` (LisH homodimeri), `ANKRD11_Nterm_G70D`, `SETD5_WD40_WT` ve kontrol olarak `MeCP2_WD40_WT/Y446C`.
-- **İndirme hattı notu (henüz dokunulmadı):** `01_download.py` gnomAD'da `drop_duplicates(["wt", "pos", "mut"])` yapıyor; aynı aminoasit değişimini veren farklı nükleotid varyantlarında `ac` toplanmalı.
+- **İndirme hattı / gnomAD AC=0 düzeltmesi:** gnomAD kontrol grubunun 282/563'ü `AC=0` (hiç alel sayılmamış siteler; %75.5'i AlphaMissense LPath) idi. `02_annotate.py` içine `ac >= 1` filtresi eklendi (`n=281`); MeCP2 arayüzü OR 11.9 → **33.1 (`p=7.3e-9`)**, gömülü OR 3.9 → **6.1**, AlphaMissense AUC 0.90 → **0.96**. `vus_prioritized.csv` tablosuna `gnomad_ac` eklendi.
+- **Çapraz inceleme düzeltmeleri (uygulandı):** `ddg_results.csv` sabit kolon listesi (`COLS`), `to_uniprot` UniProt `Q9BZK7` doğrulaması, Bölüm C sabit 18-mutant z-skor referansı + RSA/pLDDT taban çizgisi + `Y446D` ayrı raporlama + `pearsonr`/`df=n-3` kısmi Spearman, `05_natcomm_validation.py`'de hem ham hem batch özeti ve log eksende batch min–max aralığı, Boltz-2 metninde ANKRD11 292 aa doğrudan bağlanma ifadesinin hipotez olarak düzeltilmesi.
 
